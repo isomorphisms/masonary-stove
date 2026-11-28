@@ -1,0 +1,19 @@
+# Combustion
+
+Wood heating involves moisture evaporation, thermal decomposition of fuel, combustion of released gases, and oxidation of char. These phases overlap. Chemical energy released is distinct from useful heat delivered.
+
+## Compare the sources
+
+- [Murray-Smith](sources/murray-smith-rocket.md) emphasizes enclosing the hot reaction and retaining volatile fuel gases rather than letting them escape. Historical and numerical claims remain unverified.
+- [Elpel](sources/elpel-overview.md) describes a vigorous firing period followed by slow discharge of heat from masonry, contrasting it with prolonged smoldering.
+- [Greenhill first build](sources/greenhill-al_UNeEeaQw.md) combines air staging, an internal baffle and preheated secondary air. [Rocket modifications](sources/greenhill-yi_7CBsXkoo.md) pursue improved mixing and higher temperature. [Insulated stove](sources/greenhill-pfWMZuctbXM.md) attempts to preserve combustion temperature while delivering heat elsewhere.
+- [Suburban Biology](sources/suburban-full-build.md) assigns high-temperature combustion to an insulated rocket core; [Radical Gastronomy](sources/radical-no-barrel.md) also identifies high-temperature burning as central.
+- [Double M Innovations](sources/double-m-heat-recovery.md) reports reducing and insulating the combustion region in an existing stove.
+- [Penn State](sources/psu-efficient-stove.md) describes secondary-air, baffle and catalytic approaches; [EPA](sources/epa-practices.md) emphasizes suitable dry fuel and avoiding smoldering.
+- [Greenhill fire-starting test](sources/greenhill-9QdCqXs7Kng.md) compares ignition arrangements using comparable fuel masses. A cleaner-looking startup in the accessible excerpt is not an emissions measurement.
+
+## Mechanism and limits
+
+Temperature, oxygen supply, mixing and time in the reactive zone interact. Insulation and a firebox baffle may help sustain conditions for oxidation, while inappropriate air supply can quench combustion or leave fuel gases unburned. A downstream heat exchanger has a different job. A bright flame, high local temperature or clear-looking chimney exhaust is not proof that CO and particulate emissions are acceptably low.
+
+Greenhill's design goal of 85–90% combustion efficiency is not a result. The claimed temperatures in the videos concern particular experimental locations, not a verified combustion energy balance. Use [efficiency](efficiency.md) for quantitative comparisons, [airflow](airflow.md) for flow and [fuels](fuels.md) for feedstock.
