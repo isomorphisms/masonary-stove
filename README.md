@@ -4,6 +4,8 @@ A growing comparative study of wood-fired heating: how to burn fuel cleanly, whe
 
 The collection covers 46 source records (34 in the original collection and twelve supplementary references). [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents rather than claiming an independently tested design.
 
+**Browse the [YouTube video summaries](sources/video-coverage.md).** Each entry links to its source note and states how much of the video has been reviewed.
+
 ## The central distinction: burning, recovering, and delivering heat
 
 The sources repeatedly separate three functions that a conventional stove combines in one enclosure:
@@ -99,6 +101,6 @@ The source notes distinguish measured results, author explanations, proposed des
 | [Water](water.md) | Experimental exchangers, boilers and hydronic loads |
 | [Safety](safety.md) | Hazards and unresolved validation |
 
-[SOURCES.md](SOURCES.md) is the complete source register. [sources/index.tsv](sources/index.tsv) is the corresponding structured index. [Greenhill playlist inventory](playlists/greenhill-forge-woodstoves-etc.tsv) retains all 22 entries.
+[SOURCES.md](SOURCES.md) is the readable bibliography; [sources/index.tsv](sources/index.tsv) is the authoritative source registry. [Video summary coverage](sources/video-coverage.md) links to the individual video notes and records review limits. The [Greenhill playlist inventory](playlists/greenhill-forge-woodstoves-etc.tsv) retains all 22 entries in playlist order.
 
 [AGENTS.md](AGENTS.md) establishes the repeatable process: add and review sources, write individual summaries, revise topic comparisons, check evidence and links, and only then revise this README. Future sources may change these conclusions; preserve disagreements and explain revisions.

@@ -2,6 +2,10 @@
 
 This is the bibliography for the synthesis, not an activity log. The scope column describes what was available to review, not any person's viewing or reading history. The initial collection has 34 entries; twelve additional companion/reference sources are distinguished below. A playlist and condensed versions are not independent tests.
 
+This bibliography is the human-readable view of [sources/index.tsv](sources/index.tsv), the authoritative source registry. Each linked source note records the reviewed evidence and precise access limits.
+
+[Individual YouTube summary coverage](sources/video-coverage.md): 29 indexed videos; 28 caption-based summaries and one companion-based time-lapse summary awaiting visual review.
+
 | Source | Creator | Review scope | Origin |
 |---|---|---|---|
 | [The Masonry Stove or Russian Fireplace — A Brief Overview](sources/elpel-overview.md) | Thomas J. Elpel | article | Initial collection |
@@ -61,5 +65,3 @@ This is the bibliography for the synthesis, not an activity log. The scope colum
 - collection: bibliographic container, not additional technical evidence.
 
 Only sources used for the synthesis or retained in the initial corpus are listed; incidental search hits are not evidence. Missing information is not disagreement. Follow [AGENTS.md](AGENTS.md) for each subsequent addition.
-
-[Individual YouTube summary coverage](sources/video-coverage.md): 29 indexed videos; 28 caption-based summaries and one companion-based time-lapse summary awaiting visual review.
