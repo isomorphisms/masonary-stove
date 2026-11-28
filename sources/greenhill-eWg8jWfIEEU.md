@@ -11,6 +11,18 @@
 
 The author combines the insulated woodstove with an internal water coil and compares it to earlier conventional and rocket arrangements. He reports a 22-minute heat-up of 28 gallons and an approximate 31% water recovery based on initial fuel loading, while noting that substantial fuel remained. He argues that a short exchanger suits slower exhaust better than very fast rocket flow. He expressly excludes the internal-coil experiment from indoor use.
 
-## Evidence and limits
+## Evidence and limits (initial review)
 
 Transcript excerpt and [test page](greenhill-water-test-4.md) reviewed. The transcript has conflicting endpoint temperatures and an implausible temperature transcription; the page gives 19 lb of loaded wood while the transcript says about 5 lb. Do not resolve those discrepancies by guessing or rank the efficiency quantitatively until the video/figures are checked.
+
+## Expanded caption review
+
+Public caption excerpts: https://youtu.be/eWg8jWfIEEU. These notes supplement the initial review; complete audiovisual review is not claimed.
+
+This test combines the insulated firebox from the reimagined series with the earlier internal copper-coil exchanger. The creator reports heating 28 gallons to 110°F in 22 minutes without reloading the initial wood charge. He attributes improvement to hotter gases than a conventional stove combined with slower flow than the rocket stove, and contrasts faster internal-coil heat exchange with easier-cleaning external coils. He reiterates concerns about internal coils indoors and suggests moving toward water jackets.
+
+**Limits and follow-up:** Measures water heating, not total stove efficiency. The companion page reports a 19 lb load that continued burning after the target temperature, so loaded fuel and fuel consumed must be distinguished.
+
+Verify exact figures and timestamps against the original; caption recognition errors remain possible.
+
+Related source: https://greenhillforge.com/blogs/resources/wood-stove-water-heater-new-test-new-winner

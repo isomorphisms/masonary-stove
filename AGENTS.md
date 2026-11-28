@@ -10,3 +10,7 @@ This repository is an expandable technical literature review of masonry heaters,
 6. Only after source notes and topic comparisons are updated, revise README.md as the final synthesis of the entire collection. Link to topic documents and SOURCES.md; state contradictions, uncertainty, and changes in conclusions, rather than merely listing resources. If the research is incomplete, label it clearly. Keep references and review scope in sync.
 
 Manual, reviewable Markdown and TSV are sufficient for now. Do not add build scripts, scrapers, collation automation, model pipelines or other code unless requested. This workflow is meant to be repeated when new sources are added. Retain prior sources and conclusions unless superseded with explicit reasons.
+
+## Video-specific coverage
+
+Every indexed YouTube video, including each playlist member, must have its own substantive original summary in the canonical `sources/<source_id>.md` note (or an explicitly marked unresolved access gap), with public URL and review scope. Titles or links alone are not summaries. Prefer actual captions and visual review to descriptions; preserve the distinction between excerpts and complete review. Only store full transcripts with a clear right to redistribute them. Reconcile unique video IDs, playlist membership and note paths; keep [sources/video-coverage.md](sources/video-coverage.md) current. For a non-narrated build, document whether its visuals were actually examined. Do not count related edits as independent evidence.

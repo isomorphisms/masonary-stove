@@ -12,16 +12,16 @@ This is the bibliography for the synthesis, not an activity log. The scope colum
 | [World's most efficient stove!!!! Made of DIRT!!!](sources/suburban-full-build.md) | SuburbanBiology | partial-transcript | Initial collection |
 | [1742 The Rocket Stove - Explained and Demystified #rocketstove](sources/murray-smith-rocket.md) | Robert Murray-Smith | partial-transcript | Initial collection |
 | [Using an old wood stove as the core of a masonry heater. Why don't more people do this?](sources/stoveadvice-iron-core.md) | stoveadvice | partial-transcript | Initial collection |
-| [3 ways I improved wood stove heating.](sources/double-m-heat-recovery.md) | Double M Innovations | description | Initial collection |
-| [Full Build of a Rocket Mass Heater with No Barrel! with @StefanoCreatini and @irahouseweart](sources/radical-no-barrel.md) | Radical Gastronomy | description | Initial collection |
+| [3 ways I improved wood stove heating.](sources/double-m-heat-recovery.md) | Double M Innovations | partial-transcript | Initial collection |
+| [Full Build of a Rocket Mass Heater with No Barrel! with @StefanoCreatini and @irahouseweart](sources/radical-no-barrel.md) | Radical Gastronomy | partial-transcript | Initial collection |
 | [Woodstoves Etc](sources/greenhill-playlist.md) | Greenhill Forge | collection | Initial collection |
 | [Woodstove Specs and Dimensions](sources/greenhill-specs.md) | Greenhill Forge | article | Initial collection |
 | [What I Learned Building a Super Efficient DIY Woodstove](sources/greenhill-al_UNeEeaQw.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Surprising Science that Supercharges Your Fire - Bernoulli’s Principle in Action](sources/greenhill-fNLjG3oAdUM.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Repairing a Cracked Cast Iron Woodstove](sources/greenhill-BVZ2whTnBmo.md) | Greenhill Forge | partial-transcript | Initial collection |
-| [Wood Stove Water Heater Experiment - Surprising Results! Part 1](sources/greenhill--i28W_xx2mw.md) | Greenhill Forge | description | Initial collection |
+| [Wood Stove Water Heater Experiment - Surprising Results! Part 1](sources/greenhill--i28W_xx2mw.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Addressing Your Questions \| Woodstove Water Heater](sources/greenhill-pP_2A5Wdvqg.md) | Greenhill Forge | partial-transcript | Initial collection |
-| [Rocket Stove Water Heater Experiment Pt2 -TOO Powerful?](sources/greenhill-G7k_CatVFM4.md) | Greenhill Forge | description | Initial collection |
+| [Rocket Stove Water Heater Experiment Pt2 -TOO Powerful?](sources/greenhill-G7k_CatVFM4.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Supercharged RocketStove Mods: Crazy Heat Boost & Forge Conversion](sources/greenhill-yi_7CBsXkoo.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Woodstove Efficiency Reimagined \| A Whole New Approach](sources/greenhill-pfWMZuctbXM.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Swiss vs Box Fire - Best Fire Starting Method Tested](sources/greenhill-9QdCqXs7Kng.md) | Greenhill Forge | partial-transcript | Initial collection |
@@ -34,7 +34,7 @@ This is the bibliography for the synthesis, not an activity log. The scope colum
 | [Dream Grill Build: BBQ + Smoker + Rotisserie + MORE](sources/greenhill-y0GB0pSuA7o.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Building a DIY Firewood Kiln: Solar-Powered Small Scale Portable Off-Grid System](sources/greenhill-eMI40iFx8KE.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [DIY Woodstove Boiler: Ultimate In-Floor Heating Solution](sources/greenhill-hoZTJnfipiE.md) | Greenhill Forge | partial-transcript | Initial collection |
-| [Homemade In-Floor Heating: Woodstove Boiler Install & Custom Heat Leak Design](sources/greenhill-8CGFP4Ou848.md) | Greenhill Forge | description | Initial collection |
+| [Homemade In-Floor Heating: Woodstove Boiler Install & Custom Heat Leak Design](sources/greenhill-8CGFP4Ou848.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [I Built a 6kW Sawdust Wood Stove \| Heat from Waste](sources/greenhill-uVT4jgqO-co.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Building a Wood Fired Shower w/ Automatic Temperature Regulation](sources/greenhill-s8t4q-mKD-4.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Wood Fired Shower w/ Automatic Temperature Regulation (Condensed Version)](sources/greenhill-sSValWMlBpU.md) | Greenhill Forge | partial-transcript | Initial collection |
@@ -58,3 +58,5 @@ This is the bibliography for the synthesis, not an activity log. The scope colum
 - collection: bibliographic container, not additional technical evidence.
 
 Only sources used for the synthesis or retained in the initial corpus are listed; incidental search hits are not evidence. Missing information is not disagreement. Follow [AGENTS.md](AGENTS.md) for each subsequent addition.
+
+[Individual YouTube summary coverage](sources/video-coverage.md): 29 indexed videos; 28 caption-based summaries and one companion-based time-lapse summary awaiting visual review.
