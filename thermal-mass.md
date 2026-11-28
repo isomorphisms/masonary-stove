@@ -24,7 +24,7 @@ For a nonuniform mass, the same idea must be integrated over its volume. Usable 
 
 A high-mass heater can make a short burn useful for many hours. If the fire is already burning cleanly and all heat would otherwise be delivered usefully, mass does not multiply energy. If storage enables a cleaner batch burn or captures energy that would otherwise be lost, or matches the occupancy schedule better, system-level useful efficiency can change. These statements reconcile rather than contradict Murray-Smith's distinction and the mass-heater builders' goals.
 
-For workshop use, distinguish warmth at the working position from later radiant and direct-contact warmth at a heated seat. Storage is an explicit design objective in a combined radiant heater and thermal bench, not merely a penalty for slow warm-up. The relevant comparisons include charging time, duration of usable seat temperatures, heat remaining between sessions and loss to wind or cold ground. The source accounts do not establish a universally optimal mass or warm-up time.
+For workshop use, thermal mass is a design objective independent of its shape or secondary uses. Compare charging time, duration of useful warmth, heat remaining between sessions and loss to wind or cold ground. A heated seat is one optional application of stored heat; it is not a design requirement. The source accounts do not establish a universally optimal mass or warm-up time.
 
 ## Measurement gaps
 
