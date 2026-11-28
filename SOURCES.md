@@ -1,6 +1,6 @@
 # Sources considered
 
-This is the bibliography for the synthesis, not an activity log. The scope column describes what was available to review, not any person's viewing or reading history. The initial collection has 34 entries; nine additional companion/reference sources are distinguished below. A playlist and condensed versions are not independent tests.
+This is the bibliography for the synthesis, not an activity log. The scope column describes what was available to review, not any person's viewing or reading history. The initial collection has 34 entries; eleven additional companion/reference sources are distinguished below. A playlist and condensed versions are not independent tests.
 
 | Source | Creator | Review scope | Origin |
 |---|---|---|---|
@@ -47,6 +47,8 @@ This is the bibliography for the synthesis, not an activity log. The scope colum
 | [Wood-Burning Installation and Maintenance](sources/epa-installation.md) | US EPA | excerpt | Supplementary reference |
 | [Using Your Wood Stove Efficiently and Effectively](sources/psu-efficient-stove.md) | Penn State Extension | excerpt | Supplementary reference |
 | [Rocket Stove Core Designs & Innovations](sources/walker-innovations.md) | Walker Stoves | excerpt | Supplementary reference |
+| [Ten Commandments of Combustion: Rocket Stove Principles](sources/winiarski-rocket-principles.md) | Larry Winiarski | article | Supplementary reference |
+| [Design Principles for Wood Burning Cook Stoves](sources/aprovecho-cookstove-principles.md) | Aprovecho Research Center | excerpt | Supplementary reference |
 
 ## Review scope vocabulary
 

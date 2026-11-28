@@ -2,7 +2,7 @@
 
 A growing comparative study of wood-fired heating: how to burn fuel cleanly, where to transfer the resulting heat, what to store it in, and how the different architectures behave over a firing cycle.
 
-The first review covers 43 source records (34 in the original collection and nine supplementary references). [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents rather than claiming an independently tested design.
+The collection covers 45 source records (34 in the original collection and eleven supplementary references). [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents rather than claiming an independently tested design.
 
 ## The central distinction: burning, recovering, and delivering heat
 
@@ -37,6 +37,8 @@ The differences concern heat-delivery timing, fabrication, temperature-rated mat
 Elpel's exhaust passages and Greenhill's separate radiator are primarily heat exchangers; Greenhill's internal firebox baffle and secondary-air supply are intended to support more complete combustion. The stoveadvice proposal to remove an original stove baffle is therefore not merely another version of the same heat-exchange geometry.
 
 A hot combustion region and a cooler downstream region can be beneficial in their respective roles, but they remain connected through the pressure and temperature conditions of the gas path. Extra bends, longer paths and greater cooling do not automatically improve a system. The available draft must overcome flow resistance, including during cold startup; deposit formation and cleaning access matter. The present sources establish neither a universal minimum exhaust temperature nor an optimal baffle count.
+
+[Winiarski's rocket-stove principles](sources/winiarski-rocket-principles.md) and the [Aprovecho handbook](sources/aprovecho-cookstove-principles.md) explicitly distinguish preserving combustion temperature from downstream heat delivery. Their flow-area heuristic provides a counterpoint to a contracting pyramidal firebox: a contraction can accelerate local flow without increasing total draft. The insulated riser and taper address different mechanisms; no reviewed source ranks these firebox geometries experimentally.
 
 See [baffles](baffles.md), [airflow](airflow.md) and [safety](safety.md).
 

@@ -16,6 +16,8 @@ A baffle can improve combustion, transfer heat downstream, or do both. These fun
 
 ## Compare mechanisms
 
+[Winiarski's tenth principle](sources/winiarski-rocket-principles.md) and the [Aprovecho handbook, ch. 3](sources/aprovecho-cookstove-principles.md) frame the exchanger as a draft/heat-transfer compromise. A baffle is not automatically useful just because it increases residence time: its placement, mixing, temperature and pressure loss determine its role.
+
 The internal firebox baffle in Greenhill's first build concerns the conditions for chemical reaction; Elpel's refractory flue and Greenhill's external radiator primarily concern exchange of energy already released. A longer hot path may help burn volatiles, while a long cool path can instead create deposits and impede draft. Simply counting bends conflates these goals.
 
 Elpel explicitly recognizes the cold-start limitation of a long exhaust path. The radiator's adjustable route addresses a related problem in another way, but the recovered material does not establish operating limits. The stoveadvice proposal is especially important as a contrast: it removes a component that Greenhill and Penn State assign a combustion function. The new downstream chamber is not evidence that this function has been preserved.

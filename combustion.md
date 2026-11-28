@@ -4,6 +4,7 @@ Wood heating involves moisture evaporation, thermal decomposition of fuel, combu
 
 ## Compare the sources
 
+- [Winiarski](sources/winiarski-rocket-principles.md) identifies thermal insulation, metered fuel and air through the coals as complementary measures; the [Aprovecho handbook](sources/aprovecho-cookstove-principles.md) distinguishes intermittent feeding from batch firing.
 - [Murray-Smith](sources/murray-smith-rocket.md) emphasizes enclosing the hot reaction and retaining volatile fuel gases rather than letting them escape. Historical and numerical claims remain unverified.
 - [Elpel](sources/elpel-overview.md) describes a vigorous firing period followed by slow discharge of heat from masonry, contrasting it with prolonged smoldering.
 - [Greenhill first build](sources/greenhill-al_UNeEeaQw.md) combines air staging, an internal baffle and preheated secondary air. [Rocket modifications](sources/greenhill-yi_7CBsXkoo.md) pursue improved mixing and higher temperature. [Insulated stove](sources/greenhill-pfWMZuctbXM.md) attempts to preserve combustion temperature while delivering heat elsewhere.

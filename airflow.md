@@ -12,6 +12,7 @@ An airwash or secondary-air inlet is not the same as a chimney damper. A radiato
 
 | Source | Mechanism discussed |
 |---|---|
+| [Winiarski](sources/winiarski-rocket-principles.md), [Aprovecho handbook, ch. 2–3](sources/aprovecho-cookstove-principles.md) | Insulated riser, controlled air supply, fuel-bed airflow and approximately equal passage areas as a starting point. |
 | [Murray-Smith](sources/murray-smith-rocket.md) | Explains buoyant upward flow using the Argand-lamp analogy; discusses volatile gases in the enclosed hot region. |
 | [Suburban Biology](sources/suburban-full-build.md) | Attributes circulation through the rocket heater to the hot insulated riser, cooler descending gas around it and the connected exhaust system. |
 | [Elpel](sources/elpel-overview.md) | Advocates hot batch combustion and recognizes that an excessive exhaust path can impair cold startup. |
@@ -26,6 +27,12 @@ An airwash or secondary-air inlet is not the same as a chimney damper. A radiato
 Chimney draft arises from density differences integrated over height. Flow is determined by the available pressure difference against losses through the system; elbows, restrictions, deposits, entrance losses, wind and building pressure can matter. A hot riser does not guarantee that the whole exhaust system maintains negative pressure. A fast jet entrains surrounding fluid, but a single Bernoulli slogan is not a general calculation of a turbulent, heated chimney.
 
 More air is not automatically better: too little oxygen/mixing may leave unburned gases; excess air can carry heat away and cool combustion. Faster gas flow can raise local convective heat transfer yet also increase the mass of exhaust and the energy it carries away. The relevant quantity is not merely gas speed but the combined reaction and heat-exchange system.
+
+## Pyramidal firebox versus rocket riser (unverified comparison)
+
+A broad-base pyramid leading into a chimney is a converging passage, not inherently a rocket stove. For steady flow, local mass conservation gives mass flow = density × flow area × mean velocity. A smaller area can increase local velocity at a given mass flow and density, but cannot establish a higher mass flow. A gradual transition may reduce separation losses relative to an abrupt contraction; a throat can also add resistance. The sign and magnitude of the net change remain unknown without geometry, firing rate and pressure measurements.
+
+By contrast, an insulated hot riser changes the buoyancy term in the pressure balance. In the simple chimney approximation, driving pressure ≈ gravitational acceleration × height × (outside density − hot gas density). In a rocket heater with a descending leg, integrate density over the entire connected path rather than counting only riser height. A pyramid, a box with a tapered roof and an insulated riser are therefore distinct hypotheses, not a ranked set of measured designs. Winiarski's flow-area heuristic is a useful contrast; neither [source](sources/winiarski-rocket-principles.md) nor the [handbook](sources/aprovecho-cookstove-principles.md) compares these shapes experimentally.
 
 ## Open measurements
 
