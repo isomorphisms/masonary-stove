@@ -4,6 +4,7 @@
 
 | Source | Storage and timing |
 |---|---|
+| [Wisners, builder's guide](sources/wisner-rmh-guide.md) | Combines immediate metal radiation, slow masonry radiation and direct-contact heating through benches or sleeping platforms. |
 | [Elpel](sources/elpel-overview.md) | A massive stone/brick heater warmed by exhaust; author reports delayed heat for days after a lengthy heat-up. |
 | [Suburban Biology](sources/suburban-full-build.md) | Earthen bench charged by exhaust and metal bell providing some earlier heat; author demonstrates delayed release using heated brick and metal models. |
 | [Murray-Smith](sources/murray-smith-rocket.md) | Emphasizes that storage shifts heat delivery in time rather than generating energy. |
@@ -23,7 +24,7 @@ For a nonuniform mass, the same idea must be integrated over its volume. Usable 
 
 A high-mass heater can make a short burn useful for many hours. If the fire is already burning cleanly and all heat would otherwise be delivered usefully, mass does not multiply energy. If storage enables a cleaner batch burn or captures energy that would otherwise be lost, or matches the occupancy schedule better, system-level useful efficiency can change. These statements reconcile rather than contradict Murray-Smith's distinction and the mass-heater builders' goals.
 
-For intermittent workshop use, the important comparison is useful heat within the occupied interval versus residual heat afterward, not total stored heat alone. The source anecdotes are insufficient to give a universal warm-up or release duration. A larger mass is not automatically preferable.
+For workshop use, distinguish warmth at the working position from later radiant and direct-contact warmth at a heated seat. Storage is an explicit design objective in a combined radiant heater and thermal bench, not merely a penalty for slow warm-up. The relevant comparisons include charging time, duration of usable seat temperatures, heat remaining between sessions and loss to wind or cold ground. The source accounts do not establish a universally optimal mass or warm-up time.
 
 ## Measurement gaps
 

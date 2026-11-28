@@ -2,7 +2,7 @@
 
 A growing comparative study of wood-fired heating: how to burn fuel cleanly, where to transfer the resulting heat, what to store it in, and how the different architectures behave over a firing cycle.
 
-The collection covers 45 source records (34 in the original collection and eleven supplementary references). [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents rather than claiming an independently tested design.
+The collection covers 46 source records (34 in the original collection and twelve supplementary references). [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents rather than claiming an independently tested design.
 
 ## The central distinction: burning, recovering, and delivering heat
 
@@ -47,6 +47,8 @@ See [baffles](baffles.md), [airflow](airflow.md) and [safety](safety.md).
 Thermal storage changes when heat becomes available. To first order, stored sensible energy is proportional to mass, specific heat and temperature rise. Real heaters have nonuniform temperatures and finite heat-transfer rates. The resulting surface temperatures and cooling curve determine useful delivery.
 
 Elpel reports prolonged heat release from his masonry fireplace; stoveadvice emphasizes the slow response of a cold high-mass heater. Suburban Biology illustrates the distinction between rapid metal-surface heating and delayed release. These observations are consistent with the underlying storage principle, but do not provide interchangeable time constants.
+
+The [Wisners' builder's guide](sources/wisner-rmh-guide.md) adds an explicit use for horizontal mass: direct-contact heating of seated occupants, alongside quicker radiation from a metal bell. An outdoor workshop bench is a candidate application of both modes. Reclaimed mineral material can be considered for the storage body, subject to suitability, drainage, structural support, durable gas containment and safe seating temperatures. No outdoor performance or safe site-specific construction is established.
 
 The distinction between insulation and mass is critical. An insulating layer preserves the hot reaction zone; a storage body must receive energy and release it usefully. Ordinary earth or brick is not automatically a refractory, insulation, structural or gas-containment material. Material roles and actual temperature exposure must be considered separately.
 

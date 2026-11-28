@@ -2,6 +2,7 @@
 
 ## Compare the architectures
 
+- [Wisners](sources/wisner-rmh-guide.md): describes a rocket combustion unit coupled to a metal bell and a masonry bench for both fast radiant and sustained contact heating.
 - [Winiarski](sources/winiarski-rocket-principles.md): preserve heat in the reaction zone before transferring it to the intended load. [Aprovecho](sources/aprovecho-cookstove-principles.md) treats the exchange geometry as a separate optimization.
 - [Elpel](sources/elpel-overview.md): integrated refractory passages heat a masonry body.
 - [Suburban Biology](sources/suburban-full-build.md): separates a hot core, metal bell and a duct/earthen bench; different parts of the system serve immediate and delayed loads.
@@ -17,6 +18,6 @@ An exchanger requires a temperature difference, transfer area, and suitable heat
 
 The coil experiments are particularly instructive: a faster source can deliver more power yet a smaller fraction of fuel energy to the same receiving medium. The builder later favors slower exhaust with a compact exchanger; this is an experimental interpretation, not a universal rule. More exchange area or more flue cooling can compromise draft and increase condensation/deposit risks. The internal coil is explicitly described as unsuitable for indoor use in the later video, so its test result must not be converted into an indoor installation recommendation.
 
-For short outdoor workshop sessions, an insulated combustion core coupled to a downstream radiant surface is a candidate for comparison with a high-mass heater. This is an application hypothesis, not a tested design. The useful endpoint is radiant heat at the working position over the session, not cooking efficiency or eventual room heat. Outdoor wind, exhaust exposure, hot-surface clearances and nearby vehicles or combustible liquids require separate safety evaluation.
+For outdoor workshops, one candidate combines a hot insulated combustion core, a radiant surface and a dense earthen or masonry seating bench. The [Wisners' guide](sources/wisner-rmh-guide.md) describes the underlying architecture; the outdoor application is not a tested design in this collection. Useful endpoints include both radiant warmth during work and stored heat delivered through a seat during breaks and after the burn. Compare charge time, usable surface temperatures and cooling to ground and ambient air. Outdoor wind, exhaust exposure, hot-surface clearances and nearby vehicles or combustible liquids require separate safety evaluation.
 
 Useful heat may be directed immediately to room air, retained in masonry, or delivered to a water load; not all architectures optimize the same endpoint. See [baffles](baffles.md), [airflow](airflow.md), [water](water.md), [thermal mass](thermal-mass.md), [efficiency](efficiency.md) and [safety](safety.md).
