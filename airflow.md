@@ -21,6 +21,8 @@ An airwash or secondary-air inlet is not the same as a chimney damper. A radiato
 | [Greenhill rocket modifications](sources/greenhill-yi_7CBsXkoo.md) | Reports a hotter combustion region after adding secondary air; quantitative emissions not established. |
 | [Greenhill insulated stove](sources/greenhill-pfWMZuctbXM.md), [coil comparison](sources/greenhill-eWg8jWfIEEU.md) | Distinguishes fast rocket exhaust from slower flow through a conventional-style insulated firebox; argues that the latter is easier to match to a compact exchanger. |
 | [Penn State](sources/psu-efficient-stove.md), [EPA FAQ](sources/epa-creosote.md) | Discuss clean burning, adequate air and the risks associated with restricted flow and cool flues. |
+| [DOE fluid flow](sources/doe-fluid-flow.md), [ASHRAE chimneys](sources/ashrae-chimney-systems.md) | Conservation, driving pressure and losses; distinguish actual mass flow from local gas speed and qualify steady-operation calculations. |
+| [Michigan India field report](sources/umich-india-stoves-2015.md) | Changes chimney diameter, outlet height, chamber size and pot seals together; the reported result does not isolate one variable. |
 
 ## Physical interpretation (synthesis, not a claim of any one author)
 
@@ -28,11 +30,38 @@ Chimney draft arises from density differences integrated over height. Flow is de
 
 More air is not automatically better: too little oxygen/mixing may leave unburned gases; excess air can carry heat away and cool combustion. Faster gas flow can raise local convective heat transfer yet also increase the mass of exhaust and the energy it carries away. The relevant quantity is not merely gas speed but the combined reaction and heat-exchange system.
 
+## Relationships for checking an explanation
+
+The following are engineering applications of [DOE's continuity and loss discussion](sources/doe-fluid-flow.md) and [ASHRAE's draft framework](sources/ashrae-chimney-systems.md), expressed with descriptive names. They are not fitted models of the video builds.
+
+For a steady passage segment with no side inflow or mass exchange, and approximately uniform density across each section:
+
+    mass flow rate = local gas density × passage area × mean velocity through the section
+
+Here the mean is the cross-section average of the velocity component perpendicular to it, with direction retained for reverse flow. Swirling speed is not extra throughput.
+
+Heating changes density. Equal passage areas therefore need not give equal gas speeds. At fixed mass flow and density, narrowing a passage raises its local speed; in an actual stove the altered resistance also changes the resulting mass flow. The narrowing supplies no additional driving energy.
+
+For a vertical chimney approximated by mean densities:
+
+    buoyant pressure ≈ gravitational acceleration × vertical height
+                       × (ambient-air density − mean flue-gas density)
+
+For an individual duct segment or fitting, with compatible local velocity and density:
+
+    wall-friction pressure loss ≈ Darcy friction factor × (length / hydraulic diameter)
+                                  × gas density × mean gas speed² / 2
+    fitting pressure loss ≈ loss coefficient × gas density × mean gas speed² / 2
+
+Actual coefficients depend on the flow and geometry. Account for the whole path and its changing temperature; a riser and descending leg need their separate density contributions. Wind and inlet/outlet pressures also enter. Cold startup is a different condition from an established hot flow. These relationships alone select neither a chimney diameter nor a baffle arrangement.
+
+For the loss estimates, use the bulk through-flow speed associated with the coefficient, not the speed of internal swirl. A bellows jet also has an external energy input that a passive chimney does not. See [engineering references](engineering-references.md) and [testing](testing.md).
+
 ## Pyramidal firebox versus rocket riser (unverified comparison)
 
-A broad-base pyramid leading into a chimney is a converging passage, not inherently a rocket stove. For steady flow, local mass conservation gives mass flow = density × flow area × mean velocity. A smaller area can increase local velocity at a given mass flow and density, but cannot establish a higher mass flow. A gradual transition may reduce separation losses relative to an abrupt contraction; a throat can also add resistance. The sign and magnitude of the net change remain unknown without geometry, firing rate and pressure measurements.
+A broad-base pyramid leading into a chimney is a converging passage. A gradual transition may reduce separation losses relative to an abrupt contraction; a throat can also add resistance. Geometry, firing rate and pressure measurements are needed to determine the net effect. Local acceleration does not establish greater total flow.
 
-By contrast, an insulated hot riser changes the buoyancy term in the pressure balance. In the simple chimney approximation, driving pressure ≈ gravitational acceleration × height × (outside density − hot gas density). In a rocket heater with a descending leg, integrate density over the entire connected path rather than counting only riser height. A pyramid, a box with a tapered roof and an insulated riser are therefore distinct hypotheses, not a ranked set of measured designs. Winiarski's flow-area heuristic is a useful contrast; neither [source](sources/winiarski-rocket-principles.md) nor the [handbook](sources/aprovecho-cookstove-principles.md) compares these shapes experimentally.
+An insulated hot riser changes the buoyancy contribution described above. In a rocket heater with a descending leg, assess the entire connected path rather than counting only the riser's height. A pyramid, a box with a tapered roof and an insulated riser remain distinct hypotheses, not a ranked set of measured designs. [Winiarski](sources/winiarski-rocket-principles.md) and the [Aprovecho handbook](sources/aprovecho-cookstove-principles.md) supply a flow-area heuristic; neither compares these shapes experimentally. Constant area is not a conservation law for heated gases.
 
 ## Open measurements
 

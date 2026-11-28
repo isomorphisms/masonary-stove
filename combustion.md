@@ -12,9 +12,13 @@ Wood heating involves moisture evaporation, thermal decomposition of fuel, combu
 - [Double M Innovations](sources/double-m-heat-recovery.md) reports reducing and insulating the combustion region in an existing stove.
 - [Penn State](sources/psu-efficient-stove.md) describes secondary-air, baffle and catalytic approaches; [EPA](sources/epa-practices.md) emphasizes suitable dry fuel and avoiding smoldering.
 - [Greenhill fire-starting test](sources/greenhill-9QdCqXs7Kng.md) compares ignition arrangements using comparable fuel masses. A cleaner-looking startup in the accessible excerpt is not an emissions measurement.
+- [Aprovecho design principles](sources/aprovecho-cookstove-principles.md) examines insulation, controlled feeding and air supply; [OMNI](sources/omni-woodstove-design-factors.md) explains why naming a chamber secondary does not establish that further oxidation occurs there.
+- [Turns and Haworth](sources/turns-haworth-combustion.md) provides a textbook reading route through chemical kinetics, reacting flows, solid fuels and emissions. Only publisher contents were examined; no numerical threshold is adopted from the unread text.
 
 ## Mechanism and limits
 
 Temperature, oxygen supply, mixing and time in the reactive zone interact. Insulation and a firebox baffle may help sustain conditions for oxidation, while inappropriate air supply can quench combustion or leave fuel gases unburned. A downstream heat exchanger has a different job. A bright flame, high local temperature or clear-looking chimney exhaust is not proof that CO and particulate emissions are acceptably low.
 
 Greenhill's design goal of 85–90% combustion efficiency is not a result. The claimed temperatures in the videos concern particular experimental locations, not a verified combustion energy balance. Use [efficiency](efficiency.md) for quantitative comparisons, [airflow](airflow.md) for flow and [fuels](fuels.md) for feedstock.
+
+The same scrutiny applies to [Michigan's 2015 India report](sources/umich-india-stoves-2015.md), which infers complete combustion from colorless exhaust. Appearance does not establish the concentrations of unburned gases or particles. The [Aprovecho test report](sources/aprovecho-cookstove-tests.md) treats pollutant measurements as separate outcomes. See [testing](testing.md) for the distinction between a visible observation, a proposed explanation, and a demonstrated result.

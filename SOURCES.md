@@ -1,6 +1,6 @@
 # Sources considered
 
-This is the bibliography for the synthesis, not an activity log. The scope column describes what was available to review, not any person's viewing or reading history. The initial collection has 34 entries; twelve additional companion/reference sources are distinguished below. A playlist and condensed versions are not independent tests.
+This is the bibliography for the synthesis, not an activity log. The scope column describes what was available to review, not any person's viewing or reading history. There are 61 records: 34 in the initial collection, twelve earlier companion/reference sources, and 15 engineering and field-project references. A playlist and condensed versions are not independent tests.
 
 | Source | Creator | Review scope | Origin |
 |---|---|---|---|
@@ -48,8 +48,44 @@ This is the bibliography for the synthesis, not an activity log. The scope colum
 | [Using Your Wood Stove Efficiently and Effectively](sources/psu-efficient-stove.md) | Penn State Extension | excerpt | Supplementary reference |
 | [Rocket Stove Core Designs & Innovations](sources/walker-innovations.md) | Walker Stoves | excerpt | Supplementary reference |
 | [Ten Commandments of Combustion: Rocket Stove Principles](sources/winiarski-rocket-principles.md) | Larry Winiarski | article | Supplementary reference |
-| [Design Principles for Wood Burning Cook Stoves](sources/aprovecho-cookstove-principles.md) | Aprovecho Research Center | excerpt | Supplementary reference |
+| [Design Principles for Wood Burning Cook Stoves](sources/aprovecho-cookstove-principles.md) | Mark Bryden and colleagues; Aprovecho Research Center | selected-sections | Supplementary reference |
 | [The Rocket Mass Heater Builder’s Guide](sources/wisner-rmh-guide.md) | Ernie and Erica Wisner | excerpt | Supplementary reference |
+
+## Engineering textbooks and handbooks
+
+These records distinguish books whose contents were inspected from technical sections actually read. Free full-text links and commercial publisher links are identified in the notes; copyrighted books are not copied into the repository. See [engineering references](engineering-references.md) for the reading order and questions each work can help answer.
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Fluid Mechanics, 9th edition](sources/white-xue-fluid-mechanics.md) | Frank M. White; Henry Xue | publisher-only | Engineering reference |
+| [Fluid Mechanics: Fundamentals and Applications, 5th edition](sources/cengel-cimbala-fluid-mechanics.md) | Yunus A. Çengel; John M. Cimbala | publisher-only | Engineering reference |
+| [A Heat Transfer Textbook, 6th edition](sources/lienhard-heat-transfer.md) | John H. Lienhard V; John H. Lienhard IV | publisher-only | Engineering reference |
+| [An Introduction to Combustion, 4th edition](sources/turns-haworth-combustion.md) | Stephen R. Turns; Daniel C. Haworth | publisher-only | Engineering reference |
+| [DOE Fundamentals Handbook, volume 2: Heat Transfer](sources/doe-heat-transfer.md) | US Department of Energy | selected-sections | Engineering reference |
+| [DOE Fundamentals Handbook, volume 3: Fluid Flow](sources/doe-fluid-flow.md) | US Department of Energy | selected-sections | Engineering reference |
+| [Chimney, Vent, and Fireplace Systems](sources/ashrae-chimney-systems.md) | ASHRAE | selected-sections | Engineering reference |
+| [CODATA fundamental constants: Stefan–Boltzmann constant](sources/nist-radiation-constant.md) | NIST / CODATA | selected-sections | Engineering reference |
+
+## Stove design and measured comparisons
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Effects of Design Factors on Emissions from Non-Catalytic Residential Wood Combustion Appliances](sources/omni-woodstove-design-factors.md) | OMNI Environmental Services for Radian/US EPA | selected-sections | Engineering reference |
+| [Test Results of Cook Stove Performance](sources/aprovecho-cookstove-tests.md) | Dean Still and colleagues | selected-sections | Engineering reference |
+
+The expanded [Aprovecho design handbook](sources/aprovecho-cookstove-principles.md) remains under its established source ID above; it is counted once.
+
+## University of Michigan field projects
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Sa' Nima' Collaborative: Guatemala stove project](sources/umich-sanima-guatemala.md) | University of Michigan BLUElab | article | Field-project reference |
+| [Sa' Nima' Current Projects](sources/umich-sanima-current-projects.md) | Sa' Nima' Collaborative | article | Field-project reference |
+| [BLUElab India: May 2015 Feasibility Trip Report](sources/umich-india-stoves-2015.md) | Sai Bolla and colleagues | selected-sections | Field-project reference |
+| [Innovation of the Mundane: Better Stoves, Better Toilets, Better Lives](sources/umich-india-stoves-2016.md) | U-M Graham Sustainability Institute | article | Field-project reference |
+| [Woven Wind: Guatemala origins and later projects](sources/umich-woven-wind.md) | University of Michigan BLUElab | article | Related field-project reference |
+
+The two Sa' Nima' pages describe one project; the two India reports concern successive accounts of another project. They are not four independent stove trials. See [field projects](field-projects.md) for countries, reported implementation, and missing performance evidence.
 
 ## Review scope vocabulary
 
@@ -57,6 +93,7 @@ This is the bibliography for the synthesis, not an activity log. The scope colum
 - partial-transcript: accessible transcript portion reviewed, not all visuals or full running time.
 - description: creator's public description, not the video itself.
 - publisher-only: public publisher material; full work not examined.
+- selected-sections: identified sections of an accessible technical work reviewed; the note states the actual scope, including unexamined figures or data.
 - excerpt: retrieved excerpt; scope or access limits noted in the individual record.
 - collection: bibliographic container, not additional technical evidence.
 
