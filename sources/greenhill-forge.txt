@@ -2,20 +2,112 @@ GREENHILL FORGE
 
 Woodstoves Etc
 https://www.youtube.com/playlist?list=PLXY7A1-0asJZYWczGqpnYqNNa2HS8wVe8
-playlist
+Summary: greenhill-playlist.md
 
 Woodstove Specs and Dimensions
 https://greenhillforge.com/blogs/resources/woodstove-specs-and-dimensions
-article; published 2024-11-19
+Summary: greenhill-specs.md
 
 What I Learned Building a Super Efficient DIY Woodstove
 https://www.youtube.com/watch?v=al_UNeEeaQw
-video; published 2024-11-07
+Summary: greenhill-al_UNeEeaQw.md
+
+Surprising Science that Supercharges Your Fire - Bernoulli’s Principle in Action
+https://www.youtube.com/watch?v=fNLjG3oAdUM
+Summary: greenhill-fNLjG3oAdUM.md
+
+Repairing a Cracked Cast Iron Woodstove
+https://www.youtube.com/watch?v=BVZ2whTnBmo
+Summary: greenhill-BVZ2whTnBmo.md
+
+Wood Stove Water Heater Experiment - Surprising Results! Part 1
+https://www.youtube.com/watch?v=-i28W_xx2mw
+Summary: greenhill--i28W_xx2mw.md
+
+Addressing Your Questions | Woodstove Water Heater
+https://www.youtube.com/watch?v=pP_2A5Wdvqg
+Summary: greenhill-pP_2A5Wdvqg.md
+
+Rocket Stove Water Heater Experiment Pt2 -TOO Powerful?
+https://www.youtube.com/watch?v=G7k_CatVFM4
+Summary: greenhill-G7k_CatVFM4.md
+
+Supercharged RocketStove Mods: Crazy Heat Boost & Forge Conversion
+https://www.youtube.com/watch?v=yi_7CBsXkoo
+Summary: greenhill-yi_7CBsXkoo.md
 
 Woodstove Efficiency Reimagined | A Whole New Approach
 https://www.youtube.com/watch?v=pfWMZuctbXM
-video; published 2025-02-07
+Summary: greenhill-pfWMZuctbXM.md
+
+Swiss vs Box Fire - Best Fire Starting Method Tested
+https://www.youtube.com/watch?v=9QdCqXs7Kng
+Summary: greenhill-9QdCqXs7Kng.md
 
 Woodstove Radiator - Max Heat From Your Fire | Woodstove Efficiency Reimagined Pt2
 https://www.youtube.com/watch?v=as1jIeabK-U
-video; published 2025-02-28
+Summary: greenhill-as1jIeabK-U.md
+
+Best Wood Stove Water Heater Yet: New Design Tested | Off Grid Water Heater pt3
+https://www.youtube.com/watch?v=nJp3o8WJ05s
+Summary: greenhill-nJp3o8WJ05s.md
+
+DIY Automated Auger Pellet Feed | Rocket Stove Experiment
+https://www.youtube.com/watch?v=5G1yANLjzw4
+Summary: greenhill-5G1yANLjzw4.md
+
+Wood Stove Water Heater | New Test, New Winner
+https://www.youtube.com/watch?v=eWg8jWfIEEU
+Summary: greenhill-eWg8jWfIEEU.md
+
+Free Off Grid Energy | Wood Gasifier Step 1: The Retort
+https://www.youtube.com/watch?v=pjkge3cHgXE
+Summary: greenhill-pjkge3cHgXE.md
+
+Top Comments Q&A: Building Skills, Syngas Storage, Workshop Safety & More
+https://www.youtube.com/watch?v=2TgaakL241E
+Summary: greenhill-2TgaakL241E.md
+
+Dream Grill Build: BBQ + Smoker + Rotisserie + MORE
+https://www.youtube.com/watch?v=y0GB0pSuA7o
+Summary: greenhill-y0GB0pSuA7o.md
+
+Building a DIY Firewood Kiln: Solar-Powered Small Scale Portable Off-Grid System
+https://www.youtube.com/watch?v=eMI40iFx8KE
+Summary: greenhill-eMI40iFx8KE.md
+
+DIY Woodstove Boiler: Ultimate In-Floor Heating Solution
+https://www.youtube.com/watch?v=hoZTJnfipiE
+Summary: greenhill-hoZTJnfipiE.md
+
+Homemade In-Floor Heating: Woodstove Boiler Install & Custom Heat Leak Design
+https://www.youtube.com/watch?v=8CGFP4Ou848
+Summary: greenhill-8CGFP4Ou848.md
+
+I Built a 6kW Sawdust Wood Stove | Heat from Waste
+https://www.youtube.com/watch?v=uVT4jgqO-co
+Summary: greenhill-uVT4jgqO-co.md
+
+Building a Wood Fired Shower w/ Automatic Temperature Regulation
+https://www.youtube.com/watch?v=s8t4q-mKD-4
+Summary: greenhill-s8t4q-mKD-4.md
+
+Wood Fired Shower w/ Automatic Temperature Regulation (Condensed Version)
+https://www.youtube.com/watch?v=sSValWMlBpU
+Summary: greenhill-sSValWMlBpU.md
+
+Wood-Fired Water Heater Test Results
+https://greenhillforge.com/blogs/resources/wood-fired-water-heater-test-results-woodstove-vs-rocket-stove
+Summary: greenhill-water-test-1.md
+
+New Water Heater Test Results
+https://greenhillforge.com/blogs/resources/new-water-heater-test-results-best-wood-stove-water-heater-yet-off-grid-water-heater-part-3
+Summary: greenhill-water-test-3.md
+
+Wood Stove Water Heater | New Test, New Winner (test page)
+https://greenhillforge.com/blogs/resources/wood-stove-water-heater-new-test-new-winner
+Summary: greenhill-water-test-4.md
+
+DIY Woodstove Boiler for In-Floor Heating (test page)
+https://greenhillforge.com/blogs/resources/diy-woodstove-boiler-for-in-floor-heating
+Summary: greenhill-boiler-test.md

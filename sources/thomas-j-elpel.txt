@@ -2,16 +2,16 @@ THOMAS J. ELPEL
 
 The Masonry Stove or Russian Fireplace — A Brief Overview
 https://www.dirtcheapbuilder.com/Home_Building/Masonry_Fireplaces.htm
-article
+Summary: elpel-overview.md
 
 Living Homes: Stone Masonry, Log, and Strawbale Construction
 https://www.hopspress.com/Books/Living_Homes.htm
-book; published 2010; 6.2 revised 2025-08
+Summary: elpel-living-homes.md
 
 Build Your Own Masonry Fireplace
 https://www.hopspress.com/Videos/Masonry_Fireplace.htm
-dvd; published 2012
+Summary: elpel-fireplace-dvd.md
 
 Build Your own Masonry Fireplace - Masonry Heater - Masonry Stove (Sample Clips)
 https://www.youtube.com/watch?v=JPqDKpmcJUI
-video; published 2012-07-14
+Summary: elpel-fireplace-sample.md
