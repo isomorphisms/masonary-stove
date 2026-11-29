@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="11in" height="8.5in" viewBox="0 0 55 42.5"
+     role="img" aria-labelledby="drawing-title drawing-description">
+  <title id="drawing-title">Greenhill Forge stove exterior reference</title>
+  <desc id="drawing-description">Top, front and left views of a nominal envelope from three photographed dimensions. Front top span 16 inches, side top span 14 inches, front body upright 15 and one-quarter inches. Dashed lines complete the projected envelope.</desc>
+  <style>
+    text { font-family: sans-serif; fill: #172535; }
+    .page-title { font-size: 1.44px; font-weight: bold; }
+    .subtitle { font-size: .75px; fill: #435366; }
+    .view-label { font-size: .72px; font-weight: bold; letter-spacing: .07px; }
+    .note { font-size: .7px; fill: #263d4b; }
+    .measurement { font-size: .82px; font-weight: bold; fill: #096377; }
+    .source-edge { stroke: #096377; stroke-width: .17; fill: none; }
+    .projected { stroke: #617184; stroke-width: .12; stroke-dasharray: .42 .24; fill: none; }
+    .dimension { stroke: #096377; stroke-width: .085; fill: none; }
+  </style>
+
+  <rect width="55" height="42.5" fill="#fff"/>
+  <text class="page-title" x="3" y="2.7">Greenhill Forge stove exterior reference</text>
+  <text class="subtitle" x="3" y="4.1">First fabricated stove · Orthographic projections · 1:5 at actual-size US Letter print</text>
+
+  <g id="top-view" transform="translate(0 -1.1)">
+    <text class="view-label" x="8" y="8.2">TOP</text>
+    <path class="projected" d="M8 9.2H24V23.2"/>
+    <line id="front-top-span" class="source-edge" x1="8" y1="23.2" x2="24" y2="23.2"/>
+    <line id="side-top-span" class="source-edge" x1="8" y1="9.2" x2="8" y2="23.2"/>
+    <path class="dimension" d="M8 23.7V25.25M24 23.7V25.25M8 24.8H24 M7.87 25L8.13 24.6M23.87 25L24.13 24.6"/>
+    <text class="measurement" x="16" y="24.47" text-anchor="middle">16 in</text>
+    <path class="dimension" d="M6.05 9.2H7.55M6.05 23.2H7.55M6.5 9.2V23.2 M6.3 9.4L6.7 9M6.3 23.4L6.7 23"/>
+    <text class="measurement" transform="translate(6.15 16.2) rotate(-90)" text-anchor="middle">14 in</text>
+    <text class="subtitle" x="16" y="22.56" text-anchor="middle">FRONT</text>
+  </g>
+
+  <g id="reference-notes">
+    <text class="view-label" x="32" y="8.2">READING THE DRAWING</text>
+    <line class="source-edge" x1="32" y1="9.6" x2="34.2" y2="9.6"/>
+    <text class="note" x="35" y="9.84">Span marked on Greenhill Forge’s photo</text>
+    <line class="projected" x1="32" y1="11.1" x2="34.2" y2="11.1"/>
+    <text class="note" x="35" y="11.34">Projected edge of the nominal envelope</text>
+    <text class="note" x="32" y="14">
+      <tspan x="32" dy="0">X follows the front top span.</tspan>
+      <tspan x="32" dy="1.2">Y runs from the front toward the rear.</tspan>
+      <tspan x="32" dy="1.2">Z rises from the lower front body mark.</tspan>
+    </text>
+    <text class="note" x="32" y="18.6">
+      <tspan x="32" dy="0">The 15¼ in mark ends at the body edge below</tspan>
+      <tspan x="32" dy="1.2">the cap. Cap and lower lip offsets remain open.</tspan>
+      <tspan x="32" dy="1.2">Openings, fittings and internal geometry</tspan>
+      <tspan x="32" dy="1.2">remain undimensioned in this reference.</tspan>
+    </text>
+    <text class="subtitle" x="32" y="23.72">Source photograph · Greenhill Forge</text>
+  </g>
+
+  <g id="front-view">
+    <text class="view-label" x="8" y="25.02">FRONT ELEVATION</text>
+    <g transform="translate(0 1.55)">
+      <path class="projected" d="M8 24.2H24V39.45H8"/>
+      <line id="front-body-upright" class="source-edge" x1="8" y1="24.2" x2="8" y2="39.45"/>
+      <path class="dimension" d="M5.8 24.2H7.55M5.8 39.45H7.55M6.25 24.2V39.45 M6.05 24.4L6.45 24M6.05 39.65L6.45 39.25"/>
+      <text class="measurement" transform="translate(5.9 31.825) rotate(-90)" text-anchor="middle">15¼ in</text>
+    </g>
+  </g>
+
+  <g id="left-view">
+    <text class="view-label" x="32" y="25.02">LEFT ELEVATION</text>
+    <rect class="projected" x="32" y="25.75" width="14" height="15.25"/>
+    <text class="subtitle" x="45.5" y="26.83" text-anchor="end">FRONT</text>
+  </g>
+</svg>
