@@ -19,7 +19,7 @@ This bibliography is the human-readable view of [sources/index.tsv](sources/inde
 | [3 ways I improved wood stove heating.](sources/double-m-heat-recovery.md) | Double M Innovations | partial-transcript | Initial collection |
 | [Full Build of a Rocket Mass Heater with No Barrel! with @StefanoCreatini and @irahouseweart](sources/radical-no-barrel.md) | Radical Gastronomy | partial-transcript | Initial collection |
 | [Woodstoves Etc](sources/greenhill-playlist.md) | Greenhill Forge | collection | Initial collection |
-| [Woodstove Specs and Dimensions](sources/greenhill-specs.md) | Greenhill Forge | article | Initial collection |
+| [Woodstove Specs and Dimensions](sources/greenhill-specs.md) | Greenhill Forge | article and photographs | Initial collection |
 | [What I Learned Building a Super Efficient DIY Woodstove](sources/greenhill-al_UNeEeaQw.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Surprising Science that Supercharges Your Fire - Bernoulli’s Principle in Action](sources/greenhill-fNLjG3oAdUM.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Repairing a Cracked Cast Iron Woodstove](sources/greenhill-BVZ2whTnBmo.md) | Greenhill Forge | partial-transcript | Initial collection |
