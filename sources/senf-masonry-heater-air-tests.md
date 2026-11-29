@@ -1,0 +1,9 @@
+# Air requirements and related parameters for masonry heating systems
+
+Norbert Senf, Masonry Stove Builders, for the Research Division of Canada Mortgage and Housing Corporation. March 3, 1994. [Government catalogue](https://publications.gc.ca/site/eng/9.831877/publication.html) · [Report](https://publications.gc.ca/collections/collection_2017/schl-cmhc/nh18-1/NH18-1-409-1994-eng.pdf) · [Author's copy](https://www.researchgate.net/publication/268149327_Air_Requirements_and_Related_Parameters_for_Masonry_Heating_Systems)
+
+**Methods, printed pp. 6–7.** A calibrated duct test rig measured pressure and air consumption on five masonry heaters. One heater was retested after conversion from underfire to overfire air. On two other heaters the investigators temporarily removed an overfire retrofit and retested. They also measured damper behavior and separately examined leakage. One heater's unexpectedly low reading prompted a hood test that revealed substantial leakage through the assembly.
+
+**Results, printed pp. 20–22.** Senf reports less than 30 L/s in the overfire configurations tested. The conclusions report measured underfire rates up to 70 L/s. The discussion separately estimates that heaters with nominal 200 × 300 mm flues could draw at least 80 L/s. These two figures describe different claims about a small set of installations. No flue-gas analysis was performed in this study. The figures cannot rank combustion completeness or establish a required design flow.
+
+The report provides an experimental counterpart to the pressure balance in the [ASHRAE chimney chapter](ashrae-chimney-systems.md). Its separate house-depressurization example in Appendix A is a simulation. Review covers the summary, test procedures, selected test descriptions and discussion. [Alternate complete PDF](https://solidrockmasonry.com/wp-content/uploads/2026/07/Air-Requirements-for-Masonry-Heating-Systems-Senf-1994.pdf)

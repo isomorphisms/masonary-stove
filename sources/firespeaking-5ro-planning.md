@@ -1,0 +1,7 @@
+# Five-run masonry heater with oven
+
+Max Edleson and Jeremiah Church drew Firespeaking's 5RO Masonry Heater Planning Guide. The reviewed revision is dated September 8, 2026 and runs to 12 sheets. [Planning guide PDF](https://www.firespeaking.com/designs/5RO-Masonry-Heater-Planning-Guide.pdf) · [Publisher's design page](https://www.firespeaking.com/masonry-heaters/design/5ro/)
+
+Sheet 6 traces two circuits. An inlet manifold feeds the grate and openings in the firebox walls. The drawing shows a direct path to the chimney with the bypass open. With the bypass closed, combustion products go around the oven, descend through side channels and rise through separate returns. Sheet 7 puts a cutaway beside two horizontal sections, so the reader can match the downward and upward legs to the brickwork. The marked firebox is 17 by 19 inches in plan. The base is dimensioned 48 by 32 inches. Sheet 8 relates the heater to a crawl-space foundation. Sheet 9 shows the chimney.
+
+The drawings describe one commercial core and its intended flow paths. The arrows give direction and no local velocity values. The secondary-air callout locates the entry into the firebox but gives no entering-air temperature. The source is a planning guide. The publisher identifies course-by-course drawings as part of the kit. Reviewed the downloadable PDF text and the sheet 7 drawing. SHA-256 of the reviewed PDF was `1ef110204a407f3ec8d76572e3054c40d8adbfa8493c6b6b81712ce4979de936`.

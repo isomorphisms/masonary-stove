@@ -1,6 +1,6 @@
 # Sources considered
 
-This is the bibliography for the synthesis, not an activity log. The scope column describes what was available to review, not any person's viewing or reading history. The initial collection has 34 entries; twelve additional companion/reference sources are distinguished below. A playlist and condensed versions are not independent tests.
+This is the bibliography for the synthesis, not an activity log. The scope column describes what was available to review, not any person's viewing or reading history. The original 34 entries and twelve supplementary references are followed by design collections, experimental studies and technical books. A playlist and condensed versions are not independent tests.
 
 This bibliography is the human-readable view of [sources/index.tsv](sources/index.tsv), the authoritative source registry. Each linked source note records the reviewed evidence and precise access limits.
 
@@ -54,6 +54,49 @@ This bibliography is the human-readable view of [sources/index.tsv](sources/inde
 | [Ten Commandments of Combustion: Rocket Stove Principles](sources/winiarski-rocket-principles.md) | Larry Winiarski | article | Supplementary reference |
 | [Design Principles for Wood Burning Cook Stoves](sources/aprovecho-cookstove-principles.md) | Aprovecho Research Center | excerpt | Supplementary reference |
 | [The Rocket Mass Heater Builder’s Guide](sources/wisner-rmh-guide.md) | Ernie and Erica Wisner | excerpt | Supplementary reference |
+
+## Drawings and engineering literature
+
+The guides to [firebox drawings](drawings/README.md) and [fluid flow and combustion books](flow-and-combustion-books.md) point to the relevant sheets, figures and chapters.
+
+| Source | Creator | Material examined |
+|---|---|---|
+| [A computational model for a rocket mass heater](sources/schumack-rocket-mass-model.md) | Mark Schumack | selected-sections |
+| [Predicting and analyzing the performance of biomass-burning natural draft rocket cookstoves using computational fluid dynamics](sources/pundle-rocket-cookstove.md) | Anamol Pundle; Benjamin Sullivan; Paul Means; Jonathan D. Posner; John C. Kramlich | selected-sections |
+| [2024 Handbook HVAC Systems and Equipment, chapter 35: Chimney, Vent, and Fireplace Systems](sources/ashrae-chimney-systems.md) | ASHRAE | selected-sections |
+| [A Heat Transfer Textbook, 6th edition](sources/lienhard-heat-transfer.md) | John H. Lienhard V; John H. Lienhard IV | selected-sections |
+| [The Handbook of Biomass Combustion and Co-firing](sources/van-loo-koppejan-biomass-handbook.md) | Sjaak van Loo and Jaap Koppejan, editors | selected-sections |
+| [Biomass Stoves: Engineering Design, Development, and Dissemination](sources/baldwin-biomass-stoves.md) | Samuel F. Baldwin | selected-sections |
+| [Optimization of Secondary Air Injection in a Wood-Burning Cookstove: An Experimental Study](sources/caubel-secondary-air-experiment.md) | Julien J. Caubel; Vi H. Rapp; Sharon S. Chen; Ashok J. Gadgil | selected-sections |
+| [Air requirements and related parameters for masonry heating systems](sources/senf-masonry-heater-air-tests.md) | Norbert Senf for Canada Mortgage and Housing Corporation | selected-sections |
+| [Batch Box Rocket core designs](sources/batchrocket-core-designs.md) | Peter van den Berg and credited contributors | design chapter and 15 native files |
+| [The MHA Heater Plan Portfolio](sources/mha-heater-plan-portfolio.md) | Masonry Heater Association of North America | indexed PDF, selected drawing sections |
+| [5RO Masonry Heater Planning Guide](sources/firespeaking-5ro-planning.md) | Max Edleson and Jeremiah Church (Firespeaking) | 12-sheet PDF; sheet 7 visually examined |
+| [The Flow of Gases in Furnaces](sources/groume-grjimailo-gas-flow.md) | W. E. Groume-Grjimailo; English translation by A. D. Williams | full scan; selected experiments, chapters and appendix |
+| [Construire son Poelito](sources/bies-poelito-manual.md) | Vital Bies / Association Dès 2 Mains | selected-sections-and-design-drawings |
+| [Poelito v4.2 and perforated grate drawings for the 60, 120 and 200 L models](sources/zephyr-poelito-grates.md) | Atelier du Zéphyr | design-sections-and-DXF-entities |
+| [RS3 rocket stove — final design and workshop blueprints](sources/stellenbosch-rs3.md) | J. Cloete (drawn), C. A. Steed / C. Steed (checked), Stellenbosch University title blocks | drawing-sheets-and-file-headers |
+| [Clean Burning Stove Team — final design report](sources/nau-xprize-stove.md) | Jenny Baca, Chris Thompson, Jon Neal and Greg Scott, Northern Arizona University Mechanical Engineering capstone | design-test-and-drawing-excerpts |
+| [Osburn 1600 woodstove — OB01613-W01, revision 13a](sources/sbi-osburn-1600-sections.md) | E. Blouin (design), C.-A. Paquet (drawing), Fabricant de poêles international inc. | drawing-sections |
+| [Osburn 1600 (OB01613) installation and operation manual](sources/sbi-osburn-1600-manual.md) | Stove Builder International Inc. | appendix-and-parts-list |
+| [Evaluation of the impact of combustion chamber geometries for biomass plancha-type cookstoves](sources/gomez-heleria-plancha-baffle.md) | Delmer Gómez-Heleria, Alberto Beltrán, José Núñez and Víctor M. Berrueta | geometry-model-and-validation-sections |
+| [Rumford Plans DXF and DWG Downloader](sources/buckley-rumford-cad.md) | Buckley Rumford Fireplaces | downloaded-format-checked |
+| [Recommended Practices for Masonry Fireplace and Chimney Construction (TEK Spec 3.5)](sources/nyscma-fireplaces.md) | New York State Concrete Masonry Association | drawing-sheets |
+| [Residential Fireplace Design (Technical Notes 19)](sources/bia-residential-fireplace-design.md) | Brick Industry Association | figures-and-table |
+| [Residential Fireplaces, Details and Construction (Technical Notes 19A)](sources/bia-residential-fireplace-details.md) | Brick Industry Association | drawing-figures |
+| [48-inch Rumford with 24-inch oven](sources/buckley-rumford-bake-oven.md) | Buckley Rumford Fireplaces (publisher) | drawing-sheet |
+| [Camp Stoves and Fireplaces](sources/taylor-camp-fireplaces.md) | Albert Davis Taylor, consulting landscape architect for the U.S. Forest Service | selected-plates-and-text |
+| [Bricker Outdoor Bake Oven (HABS PA-355)](sources/habs-bricker-oven.md) | Historic American Buildings Survey, Harold A. Nelson (delineator) | four-original-sheets |
+| [Thermodynamics, Heat Transfer, and Fluid Flow, volume 3: Fluid Flow](sources/doe-fluid-flow.md) | US Department of Energy | selected-sections |
+| [Thermodynamics, Heat Transfer, and Fluid Flow, volume 2: Heat Transfer](sources/doe-heat-transfer.md) | US Department of Energy | selected-sections |
+| [2022 CODATA Recommended Values of the Fundamental Constants of Physics and Chemistry](sources/nist-radiation-constant.md) | NIST / CODATA | selected-sections |
+| [A Simplified Model for Understanding Natural Convection Driven Biomass Cooking Stoves](sources/agenbroad-natural-convection.md) | Joshua Nicholas Agenbroad | selected-sections |
+| [Fluid Dynamics for Engineers](sources/cleynen-fluid-dynamics.md) | Olivier Cleynen | selected-sections |
+| [Handbook of Hydraulic Resistance, 4th revised and augmented edition](sources/idelchik-hydraulic-resistance.md) | I. E. Idelchik | contents-only |
+| [An Introduction to Fire Dynamics, 3rd edition](sources/drysdale-fire-dynamics.md) | Dougal Drysdale | publisher-only |
+| [Thermal Properties, Combustion, and Fire Retardancy of Wood](sources/rowell-dietenberger-wood-combustion.md) | Roger M. Rowell; Mark A. Dietenberger | selected-sections |
+| [Design of Low Emission Wood Stoves: Technical Guidelines](sources/iea-low-emission-wood-stoves.md) | Lars Schwarzer; Anne Mette Frey; Morten Gottlieb Warming-Jespersen | selected-sections |
+| [Control of Emissions from Residential Wood Burning by Combustion Modification](sources/allen-cooke-wood-burning.md) | John M. Allen; W. Marcus Cooke | selected-sections |
 
 ## Review scope vocabulary
 

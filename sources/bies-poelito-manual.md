@@ -1,0 +1,7 @@
+# Construire son Poelito
+
+Vital Bies designed this semi-removable heater for small dwellings. Association Dès 2 Mains published the first manual in 2014. The cover dates this edition to December 2017. Atelier du Zéphyr distributes the PDF and identifies the design as V4.0. The model numbers distinguish 60, 120 and 200 litre steel drums. [Original French manual](https://atelierduzephyr.org/wp-content/uploads/2022/09/ManuelPoelito2021-1.pdf)
+
+The drawing on p. 7 traces gas up the central riser and down under a cover. The six assembly views on p. 8 show a dense, cast refractory base and upper removable sand mass. Two low exhaust pickups join below through a collector at the back. Compare the lettered burner drawing and dimension table on p. 31 with the collector on pp. 32–33. The labelled photograph on p. 38 distinguishes both pickups from the fuel-feed opening and the upward flame passage. On p. 42 the author distinguishes a cast riser from the metal alternative for the smallest unit. That detail matters when comparing riser materials across the three variants.
+
+Review covered the cover, credits, drawings, captions, dimension tables and photographs on printed pp. 1–2, 7–8, 31–33, 38 and 42. These pages establish component positions, materials or specified dimensions. They supply no measured pressure profile across the cover and collector, no comparison of riser materials under matched firing, and no measured division of gas flow between the two pickups. [Drawing extract, attribution and page guide](../drawings/poelito/README.md)
