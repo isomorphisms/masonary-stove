@@ -2,9 +2,11 @@
 
 A growing comparative study of wood-fired heating: how to burn fuel cleanly, where to transfer the resulting heat, what to store it in, and how the different architectures behave over a firing cycle.
 
-The collection covers 46 source records (34 in the original collection and twelve supplementary references). [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents rather than claiming an independently tested design.
+The collection covers 71 source records: 34 in the original collection, twelve earlier supplementary references, fifteen engineering and field-project references, and ten geometric and reacting-flow theory sources. [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents and explicitly scoped analytical models rather than claiming an independently tested design.
 
 **Browse the [YouTube video summaries](sources/video-coverage.md).** Each entry links to its source note and states how much of the video has been reviewed.
+
+**For the mathematics, start with [fluid geometry](fluid-geometry.md), then [reacting flow](reacting-flow.md), [material transport](transport-and-discretization.md), and the [baffle comparison theorem](baffle-dissipation.md).** These contain derivations and solved examples as well as references.
 
 ## The central distinction: burning, recovering, and delivering heat
 
@@ -44,6 +46,29 @@ A hot combustion region and a cooler downstream region can be beneficial in thei
 
 See [baffles](baffles.md), [airflow](airflow.md) and [safety](safety.md).
 
+## Differential geometry and actual analytical results
+
+The mathematical treatment distinguishes mass flux through a surface, circulation around a material loop, deformation of parcels, and diffusion of concentration differences. [Fluid geometry](fluid-geometry.md) derives their different geometric objects and evolution laws, including viscous stress, baroclinic vorticity production, Kelvin circulation, and ideal-fluid configuration-space dynamics. A bent duct has curved boundaries within flat physical space; the configuration-space metric and the material deformation metric have separate roles.
+
+Four explicit results make those distinctions testable:
+
+- **Rigid rotation:** an exact velocity and pressure field has nonzero vorticity and circulation, zero axial throughput, and zero strain. With isotropic diffusion and compatible rotationally invariant boundaries, rotation does not accelerate homogenization.
+- **Round riser:** a declared laminar duct reduction gives the axial velocity profile and verifies that pressure-and-buoyancy work equals viscous dissipation.
+- **Shear and diffusion:** pulling transport into material coordinates produces the inverse Cauchy–Green tensor in the diffusion operator. An exact sinusoidal solution derives enhanced decay from shear; its amplitude remains unchanged if molecular diffusion is removed.
+- **Added baffle:** a variational proof establishes that inserting stationary no-slip solid cannot lower minimum dissipation at fixed throughflow in a periodic Stokes duct. It does not rank reacting stoves whose heat release and buoyancy also change.
+
+[Reacting flow](reacting-flow.md) supplies the species and energy coupling, thermal-expansion constraint, fuel interface and pressure-driven air boundaries. [Compatible discretization](transport-and-discretization.md) derives a discrete diffusion-energy identity and identifies the additional requirements for computing the coupled problem. The geometry chapters use selected primary passages recorded in their source notes; the elementary handbook formulas remain useful reductions.
+
+No numerical solution of a complete turbulent, reacting stove has been produced. The analytical examples establish mechanisms and verification cases; a particular flow prediction requires the actual gas domain, operating data, constitutive and reaction models, and a converged calculation. [Testing](testing.md) separates those claims from physical performance evidence.
+
+## Engineering basis for the comparisons
+
+The reviewed [DOE fluid-flow sections](sources/doe-fluid-flow.md) and [ASHRAE chimney chapter](sources/ashrae-chimney-systems.md) connect the builders' explanations to conservation, buoyancy and pressure losses. Local acceleration through a narrowing does not establish increased mass flow through the stove. Changing a baffle or exchanger changes resistance and gas temperature as well as the intended mixing or heat transfer. Cold startup requires separate attention from established hot flow.
+
+[DOE heat transfer](sources/doe-heat-transfer.md) also clarifies the receiving load. Heat reaching a pot, heat retained in masonry, and radiation reaching an outdoor work position are different useful outputs. More energy stored after an occupied period does not necessarily improve heating during that period. The existing bench and immediate-radiation sources can be compared on those terms without assuming a measured outdoor performance result.
+
+[Engineering references](engineering-references.md) maps these questions to White and Xue, Çengel and Cimbala, Lienhard and Lienhard, and Turns and Haworth. Those four textbook records currently describe verified metadata and contents, not full-text reviews. The separately read handbooks and stove reports support the current physical synthesis. The linked Greenhill video remains a partial-caption review; no complete audiovisual critique is claimed.
+
 ## What mass actually does
 
 Thermal storage changes when heat becomes available. To first order, stored sensible energy is proportional to mass, specific heat and temperature rise. Real heaters have nonuniform temperatures and finite heat-transfer rates. The resulting surface temperatures and cooling curve determine useful delivery.
@@ -58,7 +83,7 @@ See [thermal mass](thermal-mass.md), [earthen](earthen.md) and [materials](mater
 
 ## What is quantitatively supported
 
-Greenhill's published comparison of two water heaters is the most usable numerical comparison in this review:
+The worked numerical comparison in this collection uses Greenhill's published test of two water heaters:
 
 | Experimental setup | Mean heat delivered to water | Fraction of stated input energy delivered to water |
 |---|---:|---:|
@@ -71,15 +96,27 @@ This result is not a ranking of rocket and conventional stoves as space heaters.
 
 The later coil tests and boiler experiments extend the comparison, but some numerical results are only in figures, and the later coil transcript and written test page disagree about fuel mass. The efficiency assertions in Elpel's account, Suburban Biology's title and Greenhill's design goals are not equivalent to measured system efficiencies. See [efficiency](efficiency.md) for source conditions, arithmetic, discrepancies and measurement requirements.
 
+The added [eighteen-stove laboratory report](sources/aprovecho-cookstove-tests.md) separates cooking time, fuel consumption, total emissions and kitchen exposure. Its controlled fuel and limited usable particulate repetitions constrain interpretation; its individual result charts have not been checked here. [OMNI's historical review](sources/omni-woodstove-design-factors.md) adds gas-path and baffle analysis while explicitly acknowledging sparse design evidence. These sources broaden the comparison without establishing an overall ranking of the heater families. The [DOE heat-transfer note](sources/doe-heat-transfer.md) also records a confirmed printed exponent error and a separate recalculation.
+
+## Michigan projects intended for field use
+
+[Sa' Nima' Collaborative](sources/umich-sanima-guatemala.md), a University of Michigan BLUElab team, works with CasaSito and families in San Cristóbal Verapaz, Guatemala on ventilated wood stoves. The [team's project page](sources/umich-sanima-current-projects.md) reports twelve stoves built and in use. These accounts establish reported implementation; the reviewed pages do not supply quantified fuel savings or emissions results.
+
+[BLUElab India's 2015 report](sources/umich-india-stoves-2015.md) provides a more detailed design-iteration record from Dolatpura, India. It records simultaneous geometry changes, an unsupported inference from colorless exhaust, and a final prototype not tested by the visiting team. Its [2016 follow-up](sources/umich-india-stoves-2016.md) mentions measurements without publishing the values. The same distinction between observations and demonstrated performance therefore applies to institutional reports and independent builders.
+
+[Field projects](field-projects.md) keeps the countries and evidence boundaries explicit and includes Woven Wind's earlier Guatemala turbine work. These sources identify BLUElab; a particular ME450 course affiliation has not been established. [Testing](testing.md) sets out what would support claims about flow, combustion, useful output and sustained field use.
+
 ## Open questions
 
 The collection has not resolved:
 
 - Comparative emissions and complete fuel-to-useful-heat energy balances, including the cooldown period.
 - How draft, heat exchange and combustion interact across a full firing cycle.
+- A coupled flow solution for specified internal geometry and operating conditions, beyond the analytical reductions now supplied.
 - Long-term integrity, maintenance, thermal cycling and the behavior of specific earthen and refractory materials.
 - Trade-offs among immediate heating, stored heating and heat delivered through water.
 - Full access to the Elpel book and DVD, complete video transcripts and visual evidence, and unextracted experimental figures.
+- Full-text review of the four engineering textbooks, prototype-specific coefficients, and public design and measurement records for the Michigan stove projects.
 - Applicable installation requirements, appliance ratings, and safety validation, especially for altered stoves and solid-fuel water systems.
 
 The source notes distinguish measured results, author explanations, proposed designs, anecdotes and inaccessible material. This is a research collation, not a validated construction specification. See [safety](safety.md) and [fuels](fuels.md).
@@ -88,6 +125,13 @@ The source notes distinguish measured results, author explanations, proposed des
 
 | Topic | Comparison |
 |---|---|
+| [Engineering references](engineering-references.md) | Textbook reading routes, open handbooks, and the questions each can address |
+| [Fluid geometry](fluid-geometry.md) | Differential forms, geometric momentum, vorticity, Euler–Poincaré reduction and exact rotation |
+| [Reacting flow](reacting-flow.md) | Coupled equations, low-Mach expansion, air and fuel boundaries, and exact duct flow |
+| [Material transport and discretization](transport-and-discretization.md) | Deformation metric, solved shear mixing, compatible operators and discrete dissipation |
+| [Baffle dissipation](baffle-dissipation.md) | Variational proof of the mechanical cost of adding stationary no-slip solid |
+| [Field projects](field-projects.md) | Michigan's Guatemala and India work, reported implementation, and missing measurements |
+| [Testing](testing.md) | Comparable conditions, uncertainty, observations and performance claims |
 | [Baffles](baffles.md) | Firebox residence time versus downstream heat exchange |
 | [Airflow](airflow.md) | Air supply, entrainment, buoyancy, chimney pressure and flow resistance |
 | [Earthen materials](earthen.md) | Storage, insulation and distinct material roles |

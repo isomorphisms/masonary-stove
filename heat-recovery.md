@@ -21,3 +21,9 @@ The coil experiments are particularly instructive: a faster source can deliver m
 For outdoor workshops, one candidate combines a hot insulated combustion core, a radiant surface and dense earthen or masonry thermal mass. A seating bench is an optional form of the mass, not a requirement. The [Wisners' guide](sources/wisner-rmh-guide.md) describes the underlying architecture; the outdoor application is not a tested design in this collection. Compare charge time, sustained useful warmth and cooling to ground and ambient air. If seating is pursued, evaluate surface temperatures separately. Outdoor wind, exhaust exposure, hot-surface clearances and nearby vehicles or combustible liquids require separate safety evaluation.
 
 Useful heat may be directed immediately to room air, retained in masonry, or delivered to a water load; not all architectures optimize the same endpoint. See [baffles](baffles.md), [airflow](airflow.md), [water](water.md), [thermal mass](thermal-mass.md), [efficiency](efficiency.md) and [safety](safety.md).
+
+## Outdoor heat delivery
+
+[DOE heat transfer](sources/doe-heat-transfer.md) distinguishes radiation from convection and relates radiation to temperature, surface emissivity and relative geometry. Applied to outdoor heating, this means the receiving area and occupied time must be specified: heat carried away in rising air and radiation reaching a person or work surface have different usefulness. A pot-boiling comparison does not establish either an outdoor heating range or warmth at a work position.
+
+[Lienhard](sources/lienhard-heat-transfer.md) provides further reading on exchangers, convection and radiative exchange. [ASHRAE](sources/ashrae-chimney-systems.md) supplies the coupled exhaust question: extracting heat changes the density conditions driving flow. These references clarify what must be calculated or measured; they do not demonstrate the output of a proposed outdoor heater.

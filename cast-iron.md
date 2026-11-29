@@ -18,6 +18,8 @@ A fabricated lined steel stove is another approach: Greenhill documents lining a
 
 Cast iron and steel have different failure and repair behavior, and metal and masonry expand differently. The source repair example and Elpel's expansion-joint discussion raise the need to consider cyclic stress, differential movement and leak integrity. No source in the collection qualifies an enclosure around an arbitrary used appliance.
 
+[DOE heat transfer](sources/doe-heat-transfer.md) supplies a more explicit comparison of heat passing through metal, entering moving air, and radiating to nearby objects. Thickness, conductivity, surface condition, exposed area and temperatures enter different parts of that analysis. These thermal references do not determine fatigue life, weldability, or a structural plate thickness; no such material qualification has been added.
+
 ## Research questions
 
 - What inspection would establish the actual condition and original rating of a reclaimed stove?

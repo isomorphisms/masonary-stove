@@ -40,4 +40,6 @@ The later [coil experiment](sources/greenhill-eWg8jWfIEEU.md) and its [test page
 
 ## What would make evidence stronger
 
+The added [eighteen-stove study](sources/aprovecho-cookstove-tests.md) measures fuel use, cooking time, emissions and kitchen exposure separately, with explicit limits on its particulate repetitions and transfer to field use. [Michigan's field reports](field-projects.md) supply fabrication and reported use, but not the missing quantitative results. Neither a reported deployment count nor a clear-looking exhaust establishes an efficiency percentage. See [testing](testing.md) for comparable boundaries and records.
+
 Use a defined fuel batch with measured moisture, consistent input/output boundaries, calibrated sensors, emissions measurements and repeated full cycles including cooldown. Compare like endpoints, report unburned fuel and measurement uncertainty, and distinguish a numerical result from a promotional claim. No overall efficiency ranking for the heater families follows from the present collection.

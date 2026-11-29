@@ -26,3 +26,9 @@ The first fabricated steel log burner combines primary startup air, a glass air-
 Verify exact figures and timestamps against the original; caption recognition errors remain possible.
 
 Related source: https://greenhillforge.com/blogs/resources/woodstove-specs-and-dimensions
+
+## Engineering follow-up
+
+The [OMNI design report](omni-woodstove-design-factors.md) provides a comparison for baffle resistance, internal recirculation and secondary combustion. [Aprovecho's design handbook](aprovecho-cookstove-principles.md) discusses competing effects of draft, while its [comparative tests](aprovecho-cookstove-tests.md) separate fuel use and emissions measurements.
+
+For this prototype, the unresolved questions are how the baffle and air-inlet revisions change pressure, flow, mixing and gas temperature, and whether measured emissions or useful heat support the efficiency interpretation. Visible flame changes alone do not answer those questions. This follow-up adds engineering references; it does not extend the existing partial-caption review to a complete audiovisual review or establish that the presenter's explanation is incorrect.
