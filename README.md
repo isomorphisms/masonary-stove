@@ -2,7 +2,9 @@
 
 A growing comparative study of wood-fired heating: how to burn fuel cleanly, where to transfer the resulting heat, what to store it in, and how the different architectures behave over a firing cycle.
 
-The collection covers 46 source records (34 in the original collection and twelve supplementary references). [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents rather than claiming an independently tested design.
+The [firebox drawing index](drawings/README.md) opens the editable models, dimensioned plans and measured architectural drawings. The [engineering reading guide](flow-and-combustion-books.md) pairs each drawing question with a book chapter or experiment.
+
+The collection covers 82 source records. [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents rather than claiming an independently tested design.
 
 **Browse the [YouTube video summaries](sources/video-coverage.md).** Each entry links to its source note and states how much of the video has been reviewed.
 
@@ -43,6 +45,8 @@ A hot combustion region and a cooler downstream region can be beneficial in thei
 [Winiarski's rocket-stove principles](sources/winiarski-rocket-principles.md) and the [Aprovecho handbook](sources/aprovecho-cookstove-principles.md) explicitly distinguish preserving combustion temperature from downstream heat delivery. Their flow-area heuristic provides a counterpoint to a contracting pyramidal firebox: a contraction can accelerate local flow without increasing total draft. The insulated riser and taper address different mechanisms; no reviewed source ranks these firebox geometries experimentally.
 
 See [baffles](baffles.md), [airflow](airflow.md) and [safety](safety.md).
+
+[Firespeaking’s five-run heater](sources/firespeaking-5ro-planning.md) can be read in both section and plan to see how the bypass changes the exhaust path. [Senf’s tests on five masonry heaters](sources/senf-masonry-heater-air-tests.md) show how inlet position and leakage affect the air drawn through a real installation. [Schumack’s heater model](sources/schumack-rocket-mass-model.md) ties riser and barrel clearances to the available draft and the heat left for the downstream bench.
 
 ## What mass actually does
 

@@ -24,6 +24,10 @@ Elpel explicitly recognizes the cold-start limitation of a long exhaust path. Th
 
 ## Questions for comparison
 
+For a geometry that can be examined directly, compare the [short-riser DSR2 and the straight Batch Box Rocket cores](drawings/batchrocket/README.md). In the DSR2 a second chamber sits over the firebox. The [Pundle cookstove study](sources/pundle-rocket-cookstove.md) poses a different question: how does a central obstruction inside the riser change the mixing of secondary air with combustion gases? Figures 6 and 7 report the simulation. Figure 5 compares whole-stove airflow with measurements.
+
+[Caubel and colleagues, Figs. 1–3](sources/caubel-secondary-air-experiment.md) physically varied the secondary jets in a laboratory cookstove. A section locates the holes, a manifold controls the air supply, and downstream instruments measure the result. At the same 20 m/s jet speed, a higher air volume increased measured particulate emissions in the reported comparison. The [reading guide](flow-and-combustion-books.md) also points to an experiment that examined preheating.
+
 - Which parts of each path remain hot enough to support combustion, and which are deliberately cooler?
 - What is the heat-transfer area, gas resistance and effect on draft during startup and the main burn?
 - How does the system permit inspection, cleaning and maintenance?
