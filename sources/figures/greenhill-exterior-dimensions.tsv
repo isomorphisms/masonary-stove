@@ -1,0 +1,4 @@
+drawing_id	axis	photo_start	photo_end	as_printed	inches	source_url	source_sha256
+front-top-span	X	Near top corner on front lip	Capped mark at far end of front top lip	16 in	16	https://cdn.shopify.com/s/files/1/0926/6190/7829/files/woodstove_specs.jpg?v=1759053087	f62507265d74c37565aa4a667993992c97b8a7a6da6a693bfdc86192a4a1b779
+side-top-span	Y	Near capped mark on top edge of visible left side	Far capped mark at top rear-left edge	14 in	14	https://cdn.shopify.com/s/files/1/0926/6190/7829/files/woodstove_specs.jpg?v=1759053087	f62507265d74c37565aa4a667993992c97b8a7a6da6a693bfdc86192a4a1b779
+front-body-upright	Z	Lower capped mark where front upright meets lower body edge	Upper capped mark below top lip at near front corner	15¼ in	15.25	https://cdn.shopify.com/s/files/1/0926/6190/7829/files/woodstove_specs.jpg?v=1759053087	f62507265d74c37565aa4a667993992c97b8a7a6da6a693bfdc86192a4a1b779

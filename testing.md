@@ -21,10 +21,23 @@ The eighteen-stove study used controlled cooking tasks and deliberately tended f
 
 [OMNI](sources/omni-woodstove-design-factors.md) warns that operating and measurement differences complicate geometric comparisons. [Michigan's India report](sources/umich-india-stoves-2015.md) changes several features together and leaves its last prototype untested by the visiting team. Neither justifies assigning an observed outcome to a single baffle, diameter, or outlet position.
 
+## Mathematical verification and a physical prediction
+
+The [geometric derivations](fluid-geometry.md), [round-duct solution](reacting-flow.md), [shear solution](transport-and-discretization.md) and [baffle comparison theorem](baffle-dissipation.md) make different claims from a stove experiment. Their calculations check the governing identities, stated boundary assumptions, limiting cases and mechanical or scalar budgets.
+
+| Result | What establishes it | Present status |
+|---|---|---|
+| Exact reduced flow or transport solution | Defined domain and data; substitution into the equations; boundary and integral checks | Rotation, round duct and shear calculations supplied |
+| Variational comparison | Declared admissible space and proof of the inequality | Stationary-baffle result supplied for periodic Stokes flow |
+| Numerical flow for a particular stove | Implemented geometry and closures; converged spatial and temporal resolution; mass, species, momentum and energy budgets | Not performed |
+| Credible physical performance prediction | Agreement with appropriate measurements and uncertainty in inputs and models | Not established by the analytical examples |
+
+A conservative calculation can still mix species through numerical diffusion. Check that contribution before interpreting a blurred concentration field as physical mixing. The [transport chapter](transport-and-discretization.md) provides a compatible diffusion-energy identity while keeping its limits separate from a full reacting-flow solver.
+
 ## Record for a future comparison
 
 Record the exact geometry and materials, inlet settings, fuel species and moisture basis, loaded and residual fuel, ignition method, ambient temperature and wind, and the receiving load. State sensor locations, calibration, timing, units, uncertainty, and missing samples. Distinguish cold start, steady burning, refueling, and cooldown; a steady-flow calculation does not establish startup behavior.
 
 When the aim is to identify one feature's effect, hold the other important conditions comparable and document departures. Repeat measurements sufficiently to show variation, and retain unfavorable outcomes. Separate direct observations from the proposed mechanism and from calculations using assumed inputs.
 
-This document specifies evidence questions. No new physical test, emissions measurement, or prototype acceptance has been performed for this addition. The current numerical comparison remains the separately scoped [Greenhill water-heating analysis](efficiency.md).
+This document specifies evidence questions. No new physical test, emissions measurement, or prototype acceptance has been performed for this addition. The analytical flow examples are distinct from the separately scoped [Greenhill water-heating comparison](efficiency.md).

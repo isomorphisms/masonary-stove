@@ -8,6 +8,14 @@
 
 An airwash or secondary-air inlet is not the same as a chimney damper. A radiator transferring heat to room air does not thereby supply combustion air.
 
+## Geometric theory and solved comparisons
+
+[Fluid geometry](fluid-geometry.md) derives mass transport, momentum flux, strain, vorticity production, and material circulation. Its exact rotating-cylinder solution has nonzero circulation and zero axial mass flow. This proves why rotational speed cannot be substituted for throughflow.
+
+[Reacting flow](reacting-flow.md) retains thermal expansion and species transport and specifies pressure-driven openings. Its exact round-duct reduction derives the velocity field and the equality between driving work and viscous dissipation. At a fixed driving pressure gradient, reducing the radius decreases the flow in that model; at fixed flow it requires a larger gradient.
+
+[Material transport](transport-and-discretization.md) solves a shear-and-diffusion problem using the flow map and its deformation metric. It distinguishes local vorticity from material stretching and from actual diffusion. These are analytical results for stated idealizations. A numerical solution for a complete stove geometry has not yet been produced.
+
 ## Sources compared
 
 | Source | Mechanism discussed |
@@ -23,6 +31,8 @@ An airwash or secondary-air inlet is not the same as a chimney damper. A radiato
 | [Penn State](sources/psu-efficient-stove.md), [EPA FAQ](sources/epa-creosote.md) | Discuss clean burning, adequate air and the risks associated with restricted flow and cool flues. |
 | [DOE fluid flow](sources/doe-fluid-flow.md), [ASHRAE chimneys](sources/ashrae-chimney-systems.md) | Conservation, driving pressure and losses; distinguish actual mass flow from local gas speed and qualify steady-operation calculations. |
 | [Michigan India field report](sources/umich-india-stoves-2015.md) | Changes chimney diameter, outlet height, chamber size and pot seals together; the reported result does not isolate one variable. |
+| [Gilbert and Vanneste](sources/gilbert-vanneste-momentum-stress.md) | Geometric momentum and stress fluxes; strain rather than rigid rotation produces Newtonian deformation stress. |
+| [NIST FDS equations](sources/nist-fds-mathematical-model-2013.md), [PeleLM](sources/pele-lm-low-mach-model.md) | Low-Mach reacting flow permits thermal expansion; pressure and energy must be coupled consistently. |
 
 ## Physical interpretation (synthesis, not a claim of any one author)
 

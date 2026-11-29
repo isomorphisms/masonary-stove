@@ -2,7 +2,11 @@
 
 A growing comparative study of wood-fired heating: how to burn fuel cleanly, where to transfer the resulting heat, what to store it in, and how the different architectures behave over a firing cycle.
 
-The collection covers 61 source records: 34 in the original collection, twelve earlier supplementary references, and fifteen engineering and field-project references. [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents rather than claiming an independently tested design.
+The collection covers 71 source records: 34 in the original collection, twelve earlier supplementary references, fifteen engineering and field-project references, and ten geometric and reacting-flow theory sources. [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents and explicitly scoped analytical models rather than claiming an independently tested design.
+
+**Browse the [YouTube video summaries](sources/video-coverage.md).** Each entry links to its source note and states how much of the video has been reviewed.
+
+**For the mathematics, start with [fluid geometry](fluid-geometry.md), then [reacting flow](reacting-flow.md), [material transport](transport-and-discretization.md), and the [baffle comparison theorem](baffle-dissipation.md).** These contain derivations and solved examples as well as references.
 
 ## The central distinction: burning, recovering, and delivering heat
 
@@ -41,6 +45,21 @@ A hot combustion region and a cooler downstream region can be beneficial in thei
 [Winiarski's rocket-stove principles](sources/winiarski-rocket-principles.md) and the [Aprovecho handbook](sources/aprovecho-cookstove-principles.md) explicitly distinguish preserving combustion temperature from downstream heat delivery. Their flow-area heuristic provides a counterpoint to a contracting pyramidal firebox: a contraction can accelerate local flow without increasing total draft. The insulated riser and taper address different mechanisms; no reviewed source ranks these firebox geometries experimentally.
 
 See [baffles](baffles.md), [airflow](airflow.md) and [safety](safety.md).
+
+## Differential geometry and actual analytical results
+
+The mathematical treatment distinguishes mass flux through a surface, circulation around a material loop, deformation of parcels, and diffusion of concentration differences. [Fluid geometry](fluid-geometry.md) derives their different geometric objects and evolution laws, including viscous stress, baroclinic vorticity production, Kelvin circulation, and ideal-fluid configuration-space dynamics. A bent duct has curved boundaries within flat physical space; the configuration-space metric and the material deformation metric have separate roles.
+
+Four explicit results make those distinctions testable:
+
+- **Rigid rotation:** an exact velocity and pressure field has nonzero vorticity and circulation, zero axial throughput, and zero strain. With isotropic diffusion and compatible rotationally invariant boundaries, rotation does not accelerate homogenization.
+- **Round riser:** a declared laminar duct reduction gives the axial velocity profile and verifies that pressure-and-buoyancy work equals viscous dissipation.
+- **Shear and diffusion:** pulling transport into material coordinates produces the inverse Cauchy–Green tensor in the diffusion operator. An exact sinusoidal solution derives enhanced decay from shear; its amplitude remains unchanged if molecular diffusion is removed.
+- **Added baffle:** a variational proof establishes that inserting stationary no-slip solid cannot lower minimum dissipation at fixed throughflow in a periodic Stokes duct. It does not rank reacting stoves whose heat release and buoyancy also change.
+
+[Reacting flow](reacting-flow.md) supplies the species and energy coupling, thermal-expansion constraint, fuel interface and pressure-driven air boundaries. [Compatible discretization](transport-and-discretization.md) derives a discrete diffusion-energy identity and identifies the additional requirements for computing the coupled problem. The geometry chapters use selected primary passages recorded in their source notes; the elementary handbook formulas remain useful reductions.
+
+No numerical solution of a complete turbulent, reacting stove has been produced. The analytical examples establish mechanisms and verification cases; a particular flow prediction requires the actual gas domain, operating data, constitutive and reaction models, and a converged calculation. [Testing](testing.md) separates those claims from physical performance evidence.
 
 ## Engineering basis for the comparisons
 
@@ -93,6 +112,7 @@ The collection has not resolved:
 
 - Comparative emissions and complete fuel-to-useful-heat energy balances, including the cooldown period.
 - How draft, heat exchange and combustion interact across a full firing cycle.
+- A coupled flow solution for specified internal geometry and operating conditions, beyond the analytical reductions now supplied.
 - Long-term integrity, maintenance, thermal cycling and the behavior of specific earthen and refractory materials.
 - Trade-offs among immediate heating, stored heating and heat delivered through water.
 - Full access to the Elpel book and DVD, complete video transcripts and visual evidence, and unextracted experimental figures.
@@ -106,6 +126,10 @@ The source notes distinguish measured results, author explanations, proposed des
 | Topic | Comparison |
 |---|---|
 | [Engineering references](engineering-references.md) | Textbook reading routes, open handbooks, and the questions each can address |
+| [Fluid geometry](fluid-geometry.md) | Differential forms, geometric momentum, vorticity, Euler–Poincaré reduction and exact rotation |
+| [Reacting flow](reacting-flow.md) | Coupled equations, low-Mach expansion, air and fuel boundaries, and exact duct flow |
+| [Material transport and discretization](transport-and-discretization.md) | Deformation metric, solved shear mixing, compatible operators and discrete dissipation |
+| [Baffle dissipation](baffle-dissipation.md) | Variational proof of the mechanical cost of adding stationary no-slip solid |
 | [Field projects](field-projects.md) | Michigan's Guatemala and India work, reported implementation, and missing measurements |
 | [Testing](testing.md) | Comparable conditions, uncertainty, observations and performance claims |
 | [Baffles](baffles.md) | Firebox residence time versus downstream heat exchange |
@@ -121,6 +145,6 @@ The source notes distinguish measured results, author explanations, proposed des
 | [Water](water.md) | Experimental exchangers, boilers and hydronic loads |
 | [Safety](safety.md) | Hazards and unresolved validation |
 
-[SOURCES.md](SOURCES.md) is the complete source register. [sources/index.tsv](sources/index.tsv) is the corresponding structured index. [Greenhill playlist inventory](playlists/greenhill-forge-woodstoves-etc.tsv) retains all 22 entries.
+[SOURCES.md](SOURCES.md) is the readable bibliography; [sources/index.tsv](sources/index.tsv) is the authoritative source registry. [Video summary coverage](sources/video-coverage.md) links to the individual video notes and records review limits. The [Greenhill playlist inventory](playlists/greenhill-forge-woodstoves-etc.tsv) retains all 22 entries in playlist order.
 
 [AGENTS.md](AGENTS.md) establishes the repeatable process: add and review sources, write individual summaries, revise topic comparisons, check evidence and links, and only then revise this README. Future sources may change these conclusions; preserve disagreements and explain revisions.

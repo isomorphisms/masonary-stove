@@ -1,5 +1,7 @@
 # Video coverage
 
+This is the video-only browsing and coverage view of [index.tsv](index.tsv), the authoritative source registry. The linked source notes contain the evidence and precise review limits. See [SOURCES.md](../SOURCES.md) for the full bibliography.
+
 All 29 indexed YouTube videos have a source-specific summary in the canonical source notes below. All 22 members of the Greenhill Forge playlist inventory are represented. 28 notes include original summaries based on reviewed public caption excerpts; the SuburbanBiology time-lapse has a companion-based summary and visual review pending. None is claimed to be a full audiovisual review. No full copyrighted caption text is republished.
 
 | Video | Creator | Review status |

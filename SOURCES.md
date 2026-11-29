@@ -1,6 +1,10 @@
 # Sources considered
 
-This is the bibliography for the synthesis, not an activity log. The scope column describes what was available to review, not any person's viewing or reading history. There are 61 records: 34 in the initial collection, twelve earlier companion/reference sources, and 15 engineering and field-project references. A playlist and condensed versions are not independent tests.
+This is the bibliography for the synthesis, not an activity log. The scope column describes what was available to review, not any person's viewing or reading history. There are 71 records: 34 in the initial collection, twelve earlier companion/reference sources, 15 engineering and field-project references, and ten geometric and reacting-flow theory sources. A playlist and condensed versions are not independent tests.
+
+This bibliography is the human-readable view of [sources/index.tsv](sources/index.tsv), the authoritative source registry. Each linked source note records the reviewed evidence and precise access limits.
+
+[Individual YouTube summary coverage](sources/video-coverage.md): 29 indexed videos; 28 caption-based summaries and one companion-based time-lapse summary awaiting visual review.
 
 | Source | Creator | Review scope | Origin |
 |---|---|---|---|
@@ -15,7 +19,7 @@ This is the bibliography for the synthesis, not an activity log. The scope colum
 | [3 ways I improved wood stove heating.](sources/double-m-heat-recovery.md) | Double M Innovations | partial-transcript | Initial collection |
 | [Full Build of a Rocket Mass Heater with No Barrel! with @StefanoCreatini and @irahouseweart](sources/radical-no-barrel.md) | Radical Gastronomy | partial-transcript | Initial collection |
 | [Woodstoves Etc](sources/greenhill-playlist.md) | Greenhill Forge | collection | Initial collection |
-| [Woodstove Specs and Dimensions](sources/greenhill-specs.md) | Greenhill Forge | article | Initial collection |
+| [Woodstove Specs and Dimensions](sources/greenhill-specs.md) | Greenhill Forge | article and photographs | Initial collection |
 | [What I Learned Building a Super Efficient DIY Woodstove](sources/greenhill-al_UNeEeaQw.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Surprising Science that Supercharges Your Fire - Bernoulli’s Principle in Action](sources/greenhill-fNLjG3oAdUM.md) | Greenhill Forge | partial-transcript | Initial collection |
 | [Repairing a Cracked Cast Iron Woodstove](sources/greenhill-BVZ2whTnBmo.md) | Greenhill Forge | partial-transcript | Initial collection |
@@ -66,6 +70,28 @@ These records distinguish books whose contents were inspected from technical sec
 | [Chimney, Vent, and Fireplace Systems](sources/ashrae-chimney-systems.md) | ASHRAE | selected-sections | Engineering reference |
 | [CODATA fundamental constants: Stefan–Boltzmann constant](sources/nist-radiation-constant.md) | NIST / CODATA | selected-sections | Engineering reference |
 
+## Geometric fluid theory
+
+These primary papers supply mathematical structure and numerical methods. The notes identify selected technical passages actually inspected. The exact examples in the topic chapters are independently derived reductions, not reported stove experiments.
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Geometry of ideal-fluid motion](sources/arnold-geometric-hydrodynamics.md) | Vladimir Arnold | selected-sections | Geometric fluid theory |
+| [Euler–Poincaré reduction and transported material fields](sources/holm-marsden-ratiu-euler-poincare.md) | Darryl D. Holm; Jerrold E. Marsden; Tudor S. Ratiu | selected-sections | Geometric fluid theory |
+| [Momentum flux and stress as differential forms](sources/gilbert-vanneste-momentum-stress.md) | Andrew D. Gilbert; Jacques Vanneste | selected-sections | Geometric fluid theory |
+| [Finite element exterior calculus](sources/arnold-falk-winther-feec.md) | Douglas N. Arnold; Richard S. Falk; Ragnar Winther | selected-sections | Geometric fluid theory |
+| [Coherent Lagrangian vortices](sources/haller-beron-vera-material-vortices.md) | George Haller; Francisco J. Beron-Vera | selected-sections | Geometric fluid theory |
+| [Geometric heat flow and material transport](sources/karrasch-keller-geometric-heat-flow.md) | Daniel Karrasch; Johannes Keller | selected-sections | Geometric fluid theory |
+| [Structure-preserving fluid discretization](sources/pavlov-structure-preserving-fluids.md) | Dmitry Pavlov and colleagues | selected-sections | Geometric fluid theory |
+
+## Reacting-flow equations and transport conventions
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [FDS mathematical model, pinned 2013 edition](sources/nist-fds-mathematical-model-2013.md) | Kevin McGrattan and colleagues; NIST | selected-sections | Reacting-flow theory |
+| [The PeleLM low-Mach model](sources/pele-lm-low-mach-model.md) | PeleLM development team | selected-sections | Reacting-flow theory |
+| [Cantera mixture-diffusion conventions](sources/cantera-mixture-diffusion.md) | Cantera development team | selected-sections | Reacting-flow theory |
+
 ## Stove design and measured comparisons
 
 | Source | Creator | Review scope | Origin |
@@ -98,5 +124,3 @@ The two Sa' Nima' pages describe one project; the two India reports concern succ
 - collection: bibliographic container, not additional technical evidence.
 
 Only sources used for the synthesis or retained in the initial corpus are listed; incidental search hits are not evidence. Missing information is not disagreement. Follow [AGENTS.md](AGENTS.md) for each subsequent addition.
-
-[Individual YouTube summary coverage](sources/video-coverage.md): 29 indexed videos; 28 caption-based summaries and one companion-based time-lapse summary awaiting visual review.

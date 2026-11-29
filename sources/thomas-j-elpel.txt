@@ -1,5 +1,8 @@
 THOMAS J. ELPEL
 
+Selective browsing list. The authoritative source catalogue is index.tsv.
+Evidence and review limits are recorded in each linked .md note.
+
 The Masonry Stove or Russian Fireplace — A Brief Overview
 https://www.dirtcheapbuilder.com/Home_Building/Masonry_Fireplaces.htm
 Summary: elpel-overview.md

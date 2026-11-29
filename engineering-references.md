@@ -2,6 +2,21 @@
 
 The collection now includes fluid mechanics, heat transfer, combustion, chimney design, and measured stove comparisons. They serve different purposes: a textbook supplies methods, a design report describes a particular implementation, and a test establishes results under stated conditions. The source notes record which material was actually inspected.
 
+## Geometric derivations and exact results
+
+The mathematical development now goes beyond bulk continuity and pressure-loss estimates. The following chapters contain original derivations, explicit assumptions and solved reductions:
+
+| Chapter | Mathematical work | Scope |
+|---|---|---|
+| [Fluid geometry](fluid-geometry.md) | Mass and momentum forms; Lie transport; baroclinic vorticity; Kelvin circulation; Arnold and compressible Euler–Poincaré reduction | Includes an exact rotating-cylinder solution, not a solved reacting stove |
+| [Reacting flow](reacting-flow.md) | Species and energy coupling; low-Mach divergence; pressure-driven boundaries; round-duct velocity and dissipation | Full governing system plus a declared laminar duct reduction |
+| [Material transport and discretization](transport-and-discretization.md) | Pullback metric; transformed diffusion; exact shear solution; compatible operators and a discrete dissipation identity | Passive-scalar solution and numerical consistency criteria |
+| [Baffle dissipation](baffle-dissipation.md) | Minimum-dissipation proof and domain-restriction comparison | Exact resistance ordering for a periodic Stokes problem |
+
+The geometric foundations are [Arnold](sources/arnold-geometric-hydrodynamics.md), [Holm–Marsden–Ratiu](sources/holm-marsden-ratiu-euler-poincare.md) and [Gilbert–Vanneste](sources/gilbert-vanneste-momentum-stress.md). [Karrasch–Keller](sources/karrasch-keller-geometric-heat-flow.md) and [Haller–Beron-Vera](sources/haller-beron-vera-material-vortices.md) support the material-transport viewpoint. [Arnold–Falk–Winther](sources/arnold-falk-winther-feec.md) and [Pavlov and colleagues](sources/pavlov-structure-preserving-fluids.md) supply distinct compatible-discretization frameworks. The reacting-flow references are recorded separately in [SOURCES.md](SOURCES.md).
+
+Geometry organizes the equations, their invariants and their numerical representation. It does not remove the need for gas-domain dimensions, constitutive laws, initial and boundary data, or a demonstrated solution.
+
 ## Textbooks and handbooks
 
 | Reference | Useful starting sections | Access and review |

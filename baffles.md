@@ -26,6 +26,16 @@ Elpel explicitly recognizes the cold-start limitation of a long exhaust path. Th
 
 The engineering references make the unresolved trade-off more precise. A baffle changes resistance, temperature distribution and mixing together. A longer drawn route does not establish how long combustible gases remain in a sufficiently hot, oxygenated region. OMNI discusses extra resistance and possible startup/loading bypasses, while explicitly limiting the supporting evidence. No universal baffle improvement follows from that discussion. Compare actual flow and emissions as described in [testing](testing.md).
 
+## What the geometric analysis establishes
+
+The [formulation of fluid motion](fluid-geometry.md) gives a baffle a precise role: it changes the gas domain and the velocity, stress, thermal and species conditions on its boundary. A recirculating region must emerge from that boundary-value problem. A hand-drawn arrow does not determine its mass exchange with the rest of the chamber.
+
+The [baffle dissipation proof](baffle-dissipation.md) gives an exact comparison in a constant-property, periodic Stokes duct. At fixed throughflow, adding a stationary no-slip baffle restricts the admissible velocity fields, so minimum viscous dissipation cannot decrease. The proof also establishes nonincrease of conductance at a fixed pressure drop. This is a limiting theorem, not an ordering of combustion performance in a hot inertial flow.
+
+The [material-coordinate transport derivation](transport-and-discretization.md) gives the complementary mechanism: deformation changes the diffusion operator through the inverse Cauchy–Green tensor. Its exact shear solution develops a cubic-in-time contribution to scalar decay. Rigid rotation has no such strain effect. [Haller and Beron-Vera](sources/haller-beron-vera-material-vortices.md) further distinguish material coherence from an instantaneous rotating pattern; coherent retention is not automatically rapid exchange with incoming air.
+
+Together these results identify what must be compared: pressure work, material exchange, diffusion, thermal history and reaction before exit. The [reacting-flow equations](reacting-flow.md) retain the couplings. No optimal baffle location follows without solving or measuring the actual configuration.
+
 ## Questions for comparison
 
 - Which parts of each path remain hot enough to support combustion, and which are deliberately cooler?
