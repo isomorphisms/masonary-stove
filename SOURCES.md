@@ -1,6 +1,6 @@
 # Sources considered
 
-This is the bibliography for the synthesis, not an activity log. The scope column describes what was available to review, not any person's viewing or reading history. The initial collection has 34 entries; twelve additional companion/reference sources are distinguished below. A playlist and condensed versions are not independent tests.
+This is the bibliography for the synthesis, not an activity log. The scope column describes what was available to review, not any person's viewing or reading history. There are 71 records: 34 in the initial collection, twelve earlier companion/reference sources, 15 engineering and field-project references, and ten geometric and reacting-flow theory sources. A playlist and condensed versions are not independent tests.
 
 This bibliography is the human-readable view of [sources/index.tsv](sources/index.tsv), the authoritative source registry. Each linked source note records the reviewed evidence and precise access limits.
 
@@ -52,8 +52,66 @@ This bibliography is the human-readable view of [sources/index.tsv](sources/inde
 | [Using Your Wood Stove Efficiently and Effectively](sources/psu-efficient-stove.md) | Penn State Extension | excerpt | Supplementary reference |
 | [Rocket Stove Core Designs & Innovations](sources/walker-innovations.md) | Walker Stoves | excerpt | Supplementary reference |
 | [Ten Commandments of Combustion: Rocket Stove Principles](sources/winiarski-rocket-principles.md) | Larry Winiarski | article | Supplementary reference |
-| [Design Principles for Wood Burning Cook Stoves](sources/aprovecho-cookstove-principles.md) | Aprovecho Research Center | excerpt | Supplementary reference |
+| [Design Principles for Wood Burning Cook Stoves](sources/aprovecho-cookstove-principles.md) | Mark Bryden and colleagues; Aprovecho Research Center | selected-sections | Supplementary reference |
 | [The Rocket Mass Heater Builder’s Guide](sources/wisner-rmh-guide.md) | Ernie and Erica Wisner | excerpt | Supplementary reference |
+
+## Engineering textbooks and handbooks
+
+These records distinguish books whose contents were inspected from technical sections actually read. Free full-text links and commercial publisher links are identified in the notes; copyrighted books are not copied into the repository. See [engineering references](engineering-references.md) for the reading order and questions each work can help answer.
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Fluid Mechanics, 9th edition](sources/white-xue-fluid-mechanics.md) | Frank M. White; Henry Xue | publisher-only | Engineering reference |
+| [Fluid Mechanics: Fundamentals and Applications, 5th edition](sources/cengel-cimbala-fluid-mechanics.md) | Yunus A. Çengel; John M. Cimbala | publisher-only | Engineering reference |
+| [A Heat Transfer Textbook, 6th edition](sources/lienhard-heat-transfer.md) | John H. Lienhard V; John H. Lienhard IV | publisher-only | Engineering reference |
+| [An Introduction to Combustion, 4th edition](sources/turns-haworth-combustion.md) | Stephen R. Turns; Daniel C. Haworth | publisher-only | Engineering reference |
+| [DOE Fundamentals Handbook, volume 2: Heat Transfer](sources/doe-heat-transfer.md) | US Department of Energy | selected-sections | Engineering reference |
+| [DOE Fundamentals Handbook, volume 3: Fluid Flow](sources/doe-fluid-flow.md) | US Department of Energy | selected-sections | Engineering reference |
+| [Chimney, Vent, and Fireplace Systems](sources/ashrae-chimney-systems.md) | ASHRAE | selected-sections | Engineering reference |
+| [CODATA fundamental constants: Stefan–Boltzmann constant](sources/nist-radiation-constant.md) | NIST / CODATA | selected-sections | Engineering reference |
+
+## Geometric fluid theory
+
+These primary papers supply mathematical structure and numerical methods. The notes identify selected technical passages actually inspected. The exact examples in the topic chapters are independently derived reductions, not reported stove experiments.
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Geometry of ideal-fluid motion](sources/arnold-geometric-hydrodynamics.md) | Vladimir Arnold | selected-sections | Geometric fluid theory |
+| [Euler–Poincaré reduction and transported material fields](sources/holm-marsden-ratiu-euler-poincare.md) | Darryl D. Holm; Jerrold E. Marsden; Tudor S. Ratiu | selected-sections | Geometric fluid theory |
+| [Momentum flux and stress as differential forms](sources/gilbert-vanneste-momentum-stress.md) | Andrew D. Gilbert; Jacques Vanneste | selected-sections | Geometric fluid theory |
+| [Finite element exterior calculus](sources/arnold-falk-winther-feec.md) | Douglas N. Arnold; Richard S. Falk; Ragnar Winther | selected-sections | Geometric fluid theory |
+| [Coherent Lagrangian vortices](sources/haller-beron-vera-material-vortices.md) | George Haller; Francisco J. Beron-Vera | selected-sections | Geometric fluid theory |
+| [Geometric heat flow and material transport](sources/karrasch-keller-geometric-heat-flow.md) | Daniel Karrasch; Johannes Keller | selected-sections | Geometric fluid theory |
+| [Structure-preserving fluid discretization](sources/pavlov-structure-preserving-fluids.md) | Dmitry Pavlov and colleagues | selected-sections | Geometric fluid theory |
+
+## Reacting-flow equations and transport conventions
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [FDS mathematical model, pinned 2013 edition](sources/nist-fds-mathematical-model-2013.md) | Kevin McGrattan and colleagues; NIST | selected-sections | Reacting-flow theory |
+| [The PeleLM low-Mach model](sources/pele-lm-low-mach-model.md) | PeleLM development team | selected-sections | Reacting-flow theory |
+| [Cantera mixture-diffusion conventions](sources/cantera-mixture-diffusion.md) | Cantera development team | selected-sections | Reacting-flow theory |
+
+## Stove design and measured comparisons
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Effects of Design Factors on Emissions from Non-Catalytic Residential Wood Combustion Appliances](sources/omni-woodstove-design-factors.md) | OMNI Environmental Services for Radian/US EPA | selected-sections | Engineering reference |
+| [Test Results of Cook Stove Performance](sources/aprovecho-cookstove-tests.md) | Dean Still and colleagues | selected-sections | Engineering reference |
+
+The expanded [Aprovecho design handbook](sources/aprovecho-cookstove-principles.md) remains under its established source ID above; it is counted once.
+
+## University of Michigan field projects
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Sa' Nima' Collaborative: Guatemala stove project](sources/umich-sanima-guatemala.md) | University of Michigan BLUElab | article | Field-project reference |
+| [Sa' Nima' Current Projects](sources/umich-sanima-current-projects.md) | Sa' Nima' Collaborative | article | Field-project reference |
+| [BLUElab India: May 2015 Feasibility Trip Report](sources/umich-india-stoves-2015.md) | Sai Bolla and colleagues | selected-sections | Field-project reference |
+| [Innovation of the Mundane: Better Stoves, Better Toilets, Better Lives](sources/umich-india-stoves-2016.md) | U-M Graham Sustainability Institute | article | Field-project reference |
+| [Woven Wind: Guatemala origins and later projects](sources/umich-woven-wind.md) | University of Michigan BLUElab | article | Related field-project reference |
+
+The two Sa' Nima' pages describe one project; the two India reports concern successive accounts of another project. They are not four independent stove trials. See [field projects](field-projects.md) for countries, reported implementation, and missing performance evidence.
 
 ## Review scope vocabulary
 
@@ -61,6 +119,7 @@ This bibliography is the human-readable view of [sources/index.tsv](sources/inde
 - partial-transcript: accessible transcript portion reviewed, not all visuals or full running time.
 - description: creator's public description, not the video itself.
 - publisher-only: public publisher material; full work not examined.
+- selected-sections: identified sections of an accessible technical work reviewed; the note states the actual scope, including unexamined figures or data.
 - excerpt: retrieved excerpt; scope or access limits noted in the individual record.
 - collection: bibliographic container, not additional technical evidence.
 

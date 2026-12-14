@@ -11,6 +11,11 @@ This repository is an expandable technical literature review of masonry heaters,
 
 Manual, reviewable Markdown and TSV are sufficient for now. Do not add build scripts, scrapers, collation automation, model pipelines or other code unless requested. This workflow is meant to be repeated when new sources are added. Retain prior sources and conclusions unless superseded with explicit reasons.
 
+## Textbooks and field-project evidence
+
+For textbooks, identify the exact edition and distinguish a publisher's table of contents from technical sections actually read. Link lawful full-text copies when available; free access alone does not authorize republication. State assumptions when applying general equations to heated, reacting gases.
+
+For field projects, record the country, team, design variant and actual evidence of construction, use, measurements and follow-up. Do not infer a course affiliation from the university's name. Project pages and promotional articles can establish reported activity without establishing the magnitude or cause of a performance improvement. Apply the same evidence requirements to university reports and independent builders. Keep [engineering references](engineering-references.md), [field projects](field-projects.md), and [testing](testing.md) consistent with the source notes.
 ## Catalogue roles
 
 - `sources/index.tsv` is the authoritative catalogue for stable source IDs, creators, titles, formats, canonical URLs, publication dates, review-scope labels, note paths and origin.
