@@ -19,3 +19,11 @@
 ## Application limits
 
 Applying the book's slab solutions to a heater wall requires specifying the heat entering the back face and the convection and radiation leaving the front. A changing fire is a different boundary condition from a prescribed step in surface temperature. A cooling curve for a particular stove also needs its geometry and material properties. The book's contents identify §7.5 for convection in noncircular ducts.
+
+## Contents and relevance
+
+Official indexed contents identify conduction and thermal resistance in chapter 2, heat exchangers in chapter 3, transient conduction in chapter 5, forced convection in chapter 7, natural convection in chapter 8, and radiation in chapter 10.
+
+This supplies a reading plan for separating heat passing through a wall, heat stored while a body warms, heat carried by moving gases, and radiation exchanged with nearby objects. Those distinctions matter when comparing a cookstove, a masonry heater, and a heater intended to warm someone outdoors. Chapter 5 is especially relevant to warming and cooling over time; chapter 10 addresses radiative exchange.
+
+The first review covered indexed contents after direct access failed. The later review used the author-hosted copy linked above. No copy of the book is stored here.
