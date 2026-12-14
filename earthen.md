@@ -19,7 +19,7 @@ For storage, relevant quantities include density, specific heat, conductivity, m
 
 Insulation is selected to limit heat escape from the combustion region or into nearby construction. A storage body is selected to absorb and later deliver heat. The same low-density mix cannot be assumed optimal for both functions. A mass body also cannot be assumed to form a durable, gas-tight, temperature-rated exhaust enclosure.
 
-[DOE's heat-transfer sections](sources/doe-heat-transfer.md) support analyzing conductivity, thickness and heat-transfer paths separately. [Lienhard](sources/lienhard-heat-transfer.md) adds a reading route for transient conduction and thermal resistance; its full text has not yet been reviewed here. No new material-property measurements are supplied by either source for the particular earthen mixtures in the videos.
+[DOE's heat-transfer sections](sources/doe-heat-transfer.md) support analyzing conductivity, thickness and heat-transfer paths separately. [Lienhard](sources/lienhard-heat-transfer.md) explains how temperature varies with depth during transient heating in sections 5.3–5.4. No new material-property measurements are supplied by either source for the particular earthen mixtures in the videos.
 
 ## Outdoor earthen seating (application hypothesis)
 

@@ -19,3 +19,9 @@ Applied to baffles, this means describing a longer gas path is insufficient: res
 ## Evidence and limits
 
 Selected extracted text was reviewed; figures, all worked arithmetic, and every table were not independently checked. This archived handbook concentrates on facility fluid systems, including liquids. Its illustrative pipe coefficients and constant-density assumptions are not adopted as measurements of hot reacting gases. [ASHRAE's chimney chapter](ashrae-chimney-systems.md) provides the more direct discussion of buoyant exhaust flow and cooling. Neither source establishes a particular prototype's actual flow rate.
+
+## Download
+
+[Original DOE PDF](../books/doe-fluid-flow.pdf). The title page carries Distribution Statement A permitting unlimited distribution. The file is the complete, unmodified volume.
+
+SHA-256 `0135196976fc613fa7e0129776e9fd74ead03e6cc3a37bab65803d5484140974`

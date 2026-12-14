@@ -1,0 +1,16 @@
+filename	opening_inches	publisher_description	format	cad_version	local_check	bytes	sha256	url
+R3027.dxf	30	one-piece	DXF	AC1015	205 modelspace entities parsed	82188	f5750d2cad36d95bfa032e9596407a2f793850e82e8e4c708c152e859e06cdc4	https://www.rumford.com/plans/R3027.dxf
+R3027.dwg	30	one-piece	DWG	AC1006	DWG header	27555	d25e2c4ab8490f9e03bb416a1327fab3a115015d64d8cc0f242894b1e79e613a	https://www.rumford.com/plans/R3027.dwg
+onepiece.dxf	36	one-piece, size table	DXF	AC1015	445 modelspace entities parsed	116904	8f4cf6cd0e3b05b85f00b183ec60c7324129b62932952d747fee596a519827f4	https://www.rumford.com/plans/onepiece.dxf
+R3636seg.dxf	36	segmented, size table	DXF	AC1015	472 modelspace entities parsed	135276	c4bc552859e236e3cc477767264a56981133f3519dcca9a291a3f33fed1950e2	https://www.rumford.com/plans/R3636seg.dxf
+R3636.dwg	36	one-piece, brick surround, 13 x 13 in flue	DWG	AC1014	DWG header	91549	0a508a543bb6a909c719c4d4689d097fee6634e5630a4ba98d01d4c456efe4ee	https://www.rumford.com/plans/R3636.dwg
+rumford36.dxf	36	additional 36 in sheet	DXF	AC1015	317 modelspace entities parsed	610626	7633d2b1104b88cd3f05ef63eda3e06c5a52259a3faa88a90c85310f9804016b	https://www.rumford.com/plans/rumford36.dxf
+rumford36.dwg	36	additional 36 in sheet	DWG	AC1015	DWG header and CAD layer read	729625	6dd99e28a560511cbc762cfa98f544ac2639415b10fc4862c483e3f145fb1e2d	https://www.rumford.com/plans/rumford36.dwg
+R4242.dwg	42	one-piece	DWG	AC1014	DWG header	739599	6e215a625af62e2878638861d90e6bfc72af4bb551bf48382579e83315b48b6e	https://www.rumford.com/plans/R4242.dwg
+rumford42.dwg	42	brick surround, 13 x 18 in flue	DWG	AC1027	DWG header	341443	fad1ddbdcc967445633f83b5b7ac023b29002ddeee67ba29c92e598498866153	https://www.rumford.com/plans/rumford42.dwg
+R4846.dxf	48	one-piece	DXF	AC1015	335 modelspace entities parsed	104397	211b1ad61dd6f38838ba7396143711015d01f48dddf510dc04910b53326e26bf	https://www.rumford.com/plans/R4846.dxf
+Rumford48.dwg	48	brick surround, 16 x 20 in flue	DWG	AC1027	DWG header	636236	2e1b3f59e9b8b9f909cf8470b0e0b6b3b26efeffade7f9b9320134640b312547	https://www.rumford.com/plans/Rumford48.dwg
+R6054.dxf	60	segmented	DXF	AC1015	308 modelspace entities parsed	95801	28e1a36c7a71736cd193472b1ee05faab9e64c36e9d8f18588812bda3c26d6dd	https://www.rumford.com/plans/R6054.dxf
+rumford60.dwg	60	brick surround, 20 x 20 in flue	DWG	AC1027	DWG header	250622	1e6e32f8ab7e901bf55f30daa5cd8d8cbbc9b7b2c2092465f0a4bb4dd47c76b4	https://www.rumford.com/plans/rumford60.dwg
+R7254.dxf	72	segmented	DXF	AC1015	356 modelspace entities parsed	106857	5495d1b2fe9904417d7641836fe4d132d2872bebfd6802c56a4b475c3f415b1d	https://www.rumford.com/plans/R7254.dxf
+R9660.dxf	96	segmented	DXF	AC1009	379 modelspace entities parsed	114962	665f14837b5ea03f2d0cf2096c47c3157b5b87ee29a70526471c881d748a64a0	https://www.rumford.com/plans/R9660.dxf

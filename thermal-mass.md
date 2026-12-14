@@ -22,7 +22,7 @@ For a body of uniform temperature and roughly constant specific heat, stored sen
 
 For a nonuniform mass, the same idea must be integrated over its volume. Usable heat depends on the temperatures the body actually reaches and can release usefully, not just the nominal weight. Thermal diffusivity and geometry influence heat penetration; exposed area, temperature and surroundings influence discharge.
 
-[DOE heat transfer](sources/doe-heat-transfer.md) supplies the reviewed transfer mechanisms. [Lienhard's chapters on transient conduction and radiation](sources/lienhard-heat-transfer.md) identify the next textbook reading for time-dependent delivery; they have not yet supplied a calculated cooling curve for this collection.
+[DOE heat transfer](sources/doe-heat-transfer.md) supplies the reviewed transfer mechanisms. [Lienhard's chapters on transient conduction and radiation](sources/lienhard-heat-transfer.md) describe mechanisms of time-dependent delivery. They do not supply a calculated cooling curve for this collection.
 
 A high-mass heater can make a short burn useful for many hours. If the fire is already burning cleanly and all heat would otherwise be delivered usefully, mass does not multiply energy. If storage enables a cleaner batch burn or captures energy that would otherwise be lost, or matches the occupancy schedule better, system-level useful efficiency can change. These statements reconcile rather than contradict Murray-Smith's distinction and the mass-heater builders' goals.
 

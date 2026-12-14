@@ -2,7 +2,9 @@
 
 A growing comparative study of wood-fired heating: how to burn fuel cleanly, where to transfer the resulting heat, what to store it in, and how the different architectures behave over a firing cycle.
 
-The collection covers 71 source records: 34 in the original collection, twelve earlier supplementary references, fifteen engineering and field-project references, and ten geometric and reacting-flow theory sources. [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents and explicitly scoped analytical models rather than claiming an independently tested design.
+The [firebox drawing index](drawings/README.md) opens the editable models, dimensioned plans and measured architectural drawings. The [engineering reading guide](flow-and-combustion-books.md) pairs each drawing question with a book chapter or experiment.
+
+The collection covers 102 distinct source records. [SOURCES.md](SOURCES.md) lists each source, the material examined and a link to its notes. The analytical models have limited scope. No complete design has been independently tested here.
 
 **Browse the [YouTube video summaries](sources/video-coverage.md).** Each entry links to its source note and states how much of the video has been reviewed.
 
@@ -67,7 +69,9 @@ The reviewed [DOE fluid-flow sections](sources/doe-fluid-flow.md) and [ASHRAE ch
 
 [DOE heat transfer](sources/doe-heat-transfer.md) also clarifies the receiving load. Heat reaching a pot, heat retained in masonry, and radiation reaching an outdoor work position are different useful outputs. More energy stored after an occupied period does not necessarily improve heating during that period. The existing bench and immediate-radiation sources can be compared on those terms without assuming a measured outdoor performance result.
 
-[Engineering references](engineering-references.md) maps these questions to White and Xue, Çengel and Cimbala, Lienhard and Lienhard, and Turns and Haworth. Those four textbook records currently describe verified metadata and contents, not full-text reviews. The separately read handbooks and stove reports support the current physical synthesis. The linked Greenhill video remains a partial-caption review; no complete audiovisual critique is claimed.
+[Engineering references](engineering-references.md) maps these questions to White and Xue, Çengel and Cimbala, Lienhard and Lienhard, and Turns and Haworth. The review covers selected technical sections of Lienhard and Lienhard and publisher material for the other three books. The separately read handbooks and stove reports support the current physical synthesis. The linked Greenhill video remains a partial-caption review; no complete audiovisual critique is claimed.
+
+[Firespeaking’s five-run heater](sources/firespeaking-5ro-planning.md) can be read in both section and plan to see how the bypass changes the exhaust path. [Senf’s tests on five masonry heaters](sources/senf-masonry-heater-air-tests.md) show how inlet position and leakage affect the air drawn through a real installation. [Schumack’s heater model](sources/schumack-rocket-mass-model.md) ties riser and barrel clearances to the available draft and the heat left for the downstream bench.
 
 ## What mass actually does
 

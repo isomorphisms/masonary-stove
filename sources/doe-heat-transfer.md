@@ -29,3 +29,9 @@ Using the [NIST constant](nist-radiation-constant.md), converted to approximatel
                     ≈ 4.22 × 10⁶ Btu/h
 
 Restoring only a 10⁻⁸ multiplier to the printed 0.174 instead gives approximately 4.29 × 10⁶ Btu/h. These are separate recalculations; they do not validate the assumed configuration factor or describe a stove in this collection.
+
+## Download
+
+[Original DOE PDF](../books/doe-heat-transfer.pdf). The title page carries Distribution Statement A permitting unlimited distribution. The file is the complete, unmodified volume.
+
+SHA-256 `1261936f3985477e85c694f27dd8ffd56ca95130e44f3f1bbc64d30de540e2b2`
