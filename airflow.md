@@ -23,6 +23,8 @@ An airwash or secondary-air inlet is not the same as a chimney damper. A radiato
 | [Penn State](sources/psu-efficient-stove.md), [EPA FAQ](sources/epa-creosote.md) | Discuss clean burning, adequate air and the risks associated with restricted flow and cool flues. |
 | [DOE fluid flow](sources/doe-fluid-flow.md), [ASHRAE chimneys](sources/ashrae-chimney-systems.md) | Conservation, driving pressure and losses; distinguish actual mass flow from local gas speed and qualify steady-operation calculations. |
 | [Michigan India field report](sources/umich-india-stoves-2015.md) | Changes chimney diameter, outlet height, chamber size and pot seals together; the reported result does not isolate one variable. |
+| [Pundle cookstove study](sources/pundle-rocket-cookstove.md) | Baseline cookstove air mass flow varied relatively little over about 2–5 kW. The model attributes it to offsetting changes in speed and density. |
+| [Schumack rocket mass model](sources/schumack-rocket-mass-model.md) | Models the full route through the riser, descending passage, duct and chimney. Constricted transitions and a change to a shorter, uninsulated chimney reduce predicted mass flow. |
 
 ## Physical interpretation (synthesis, not a claim of any one author)
 
@@ -40,7 +42,7 @@ For a steady passage segment with no side inflow or mass exchange, and approxima
 
 Here the mean is the cross-section average of the velocity component perpendicular to it, with direction retained for reverse flow. Swirling speed is not extra throughput.
 
-Heating changes density. Equal passage areas therefore need not give equal gas speeds. At fixed mass flow and density, narrowing a passage raises its local speed; in an actual stove the altered resistance also changes the resulting mass flow. The narrowing supplies no additional driving energy.
+Heating changes density. Equal passage areas can carry the same mass flow at different gas speeds. At fixed mass flow and density, narrowing a passage raises its local speed. In a stove the altered resistance also changes the resulting mass flow. The [Pundle prototype](sources/pundle-rocket-cookstove.md) illustrates that distinction: nearly flat measured air mass flow over the tested power range can coexist with increasing modeled bulk gas velocity.
 
 For a vertical chimney approximated by mean densities:
 
@@ -62,6 +64,8 @@ For the loss estimates, use the bulk through-flow speed associated with the coef
 A broad-base pyramid leading into a chimney is a converging passage. A gradual transition may reduce separation losses relative to an abrupt contraction; a throat can also add resistance. Geometry, firing rate and pressure measurements are needed to determine the net effect. Local acceleration does not establish greater total flow.
 
 An insulated hot riser changes the buoyancy contribution described above. In a rocket heater with a descending leg, assess the entire connected path rather than counting only the riser's height. A pyramid, a box with a tapered roof and an insulated riser remain distinct hypotheses, not a ranked set of measured designs. [Winiarski](sources/winiarski-rocket-principles.md) and the [Aprovecho handbook](sources/aprovecho-cookstove-principles.md) supply a flow-area heuristic; neither compares these shapes experimentally. Constant area is not a conservation law for heated gases.
+
+The [Pundle cone-deck tests](sources/pundle-rocket-cookstove.md) examined a shape under a pot after the riser. They show that equal area has limits as an optimization rule for that heat sink. The tests leave the draft effect of an upstream firebox taper unresolved. [Schumack's study](sources/schumack-rocket-mass-model.md) gives a second boundary: a steady-flow solution with prescribed firepower can estimate losses, and actual firepower may fall when reduced airflow can no longer sustain the imposed burn.
 
 ## Open measurements
 

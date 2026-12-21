@@ -1,5 +1,8 @@
 GREENHILL FORGE
 
+Selective browsing list. The authoritative source catalogue is index.tsv.
+Evidence and review limits are recorded in each linked .md note.
+
 Woodstoves Etc
 https://www.youtube.com/playlist?list=PLXY7A1-0asJZYWczGqpnYqNNa2HS8wVe8
 Summary: greenhill-playlist.md

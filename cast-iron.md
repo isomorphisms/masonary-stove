@@ -1,30 +1,34 @@
 # Cast iron, steel and reclaimed stoves
 
-## Three approaches
+Mild steel already serves as the firebox body in commercial wood stoves. The MF Fire Nova C test report identifies mild steel behind a firebrick and insulation lining. A different duty is documented for the Englander Cub, a carbon-steel recreational stove shipped without firebrick. Its manufacturer recommends a liner or steel insert to extend firebox life. The relevant comparison is which metal surface sees how much heat, for how long, and what failure would mean for that component. [Nova C test report](sources/mf-fire-nova-c-test.md) · [Englander specification](sources/englander-cub-spec.md) · [Englander manual](sources/englander-cub-manual.md)
 
-| Source | Metal's role | What is and is not established |
+## What the appliances show
+
+| Source | Metal and liner roles | Evidence |
 |---|---|---|
-| [stoveadvice](sources/stoveadvice-iron-core.md) | Reuse a heavy older iron stove as the combustion core inside a masonry heat-recovery chamber. | Proposed inexpensive hybrid; not a demonstrated safe conversion. |
-| [Greenhill first stove](sources/greenhill-al_UNeEeaQw.md), [specs](sources/greenhill-specs.md) | Fabricated metal firebox with refractory lining and steel floor cover. | Specific fabrication and lining choices documented; not a comparison of cast iron and steel lifetimes. |
-| [Greenhill cast-iron repair](sources/greenhill-BVZ2whTnBmo.md) | Attempts to repair a cracked cast top plate. | Illustrates a failure and repair challenge, not qualification of the repaired appliance. |
-| [Double M Innovations](sources/double-m-heat-recovery.md) | Modifies an existing stove with an insulated combustion region and separate heat recovery/storage. | Creator's reported experimental retrofit, not certification or independent performance evidence. |
-| [Elpel](sources/elpel-overview.md), [DVD](sources/elpel-fireplace-dvd.md) | Purpose-built refractory combustion and exchange core, with a separate facing. | Avoids dependence on the condition of a salvaged stove, but still requires thermal movement accommodation. |
+| [MF Fire Nova C](sources/mf-fire-nova-c-test.md) | Mild-steel firebox. Firebrick over insulation board shields the floor, rear and sides. | Lab description and appliance surface averages for the tested design. Local hot-side steel temperatures and long-term wear remain open. |
+| [Englander Cub](sources/englander-cub-spec.md), [manual](sources/englander-cub-manual.md) | Factory-unlined carbon-steel firebox in a recreational camp stove. Firebrick or a steel insert is available for wear protection. | Product and manual establish intended duty and factory configuration. They supply no wall life measurements. |
+| [Drolet manual](sources/drolet-wood-stove-manual.md) | The liner shields the steel from the direct heat of flames and embers. | Manufacturer explains when damaged brick exposes the steel on its lined designs. |
+| [NBS fire tests](sources/nbs-wood-appliance-fire-tests.md) | The test set includes a firebrick-lined plate-steel stove and a cast-iron firebox inside a sheet-steel cabinet. | Full-scale thermal comparison of complete appliances. It includes an outer jacket substantially cooler than the firebox behind it. |
+| [Used heaters in the OMNI emissions study](sources/li-used-woodstoves-study.md) | A primarily mild-steel, brick-lined Blaze King Princess needed a rear crack and missing bricks addressed before testing. A Jøtul Elg had a separate cast-iron liner. | Observed condition before emissions testing. Timing, cause and exposure history of the crack are unknown. |
+| [EPA field inspections of older stoves](sources/epa-woodstove-field-durability.md) | An Earthstove insert had worn refractory and a warped secondary-air tube while inspectors described the steel components as in good condition. | Illustrates different wear within one stove. The study reports no controlled alloy-life or thickness comparison. |
+| [Greenhill first stove](sources/greenhill-al_UNeEeaQw.md), [specs](sources/greenhill-specs.md) | Fabricated firebox with refractory lining and a steel floor cover. | Direct evidence of the builder's material choices. |
+| [Greenhill cast-iron repair](sources/greenhill-BVZ2whTnBmo.md) | Cracked cast top plate near the flue collar. | Repair demonstration with conjecture about cause and limited subsequent firing history. |
+| [stoveadvice](sources/stoveadvice-iron-core.md), [Double M](sources/double-m-heat-recovery.md) | Reuse or modification of an existing iron stove with added masonry exchange or an insulated combustion region. | Design proposal and creator-reported retrofit, respectively. |
+| [Elpel](sources/elpel-overview.md), [DVD](sources/elpel-fireplace-dvd.md) | Refractory combustion and exchange core with separate stone facing and provision for thermal movement. | A purpose-built alternative to a reused firebox. |
 
-## Compare
+## What degrades
 
-A reused stove may reduce fabrication or masonry-core work, but it imports constraints: alloy and condition, joints, original internal geometry, door seals, corrosion, service history and intended operation. Weight is not a reliable measure of gas-tightness or combustion quality. The stoveadvice suggestion to remove a baffle changes the original combustion system; its ordinary-brick proposal also conflicts with the use of refractory material in Elpel's hot core. These are differences in design, not a resolved material substitution.
+- **Scale and section loss.** Hot steel forms oxide scale. The rate and scale behavior depend on temperature, exposure time, available oxygen or other oxidants, and the alloy. Cooling changes whether scale stays attached. After scale flakes away, further exposure can oxidize the newly exposed metal. Local wall thinning takes a different measurement from recording oxide color or weighing a coupon. [Carbon-steel oxidation experiment](sources/kwon-low-carbon-steel-oxidation.md) · [Oxidation review](sources/chen-yeun-steel-oxidation-review.md)
+- **Distortion and cracking.** As steel gets hotter its stiffness and strength fall. Heat is uneven and adjoining cold sections, seams, or welds can restrain expansion. This combination can bow or buckle plate and stress joints. In the structural-steel model reproduced by NIST, at an actual steel temperature of 600 °C, effective yield stress is 47% and Young's modulus is 31% of the room-temperature reference. Those numbers describe a model at temperature. Firebox grade, temperature, geometry and restraint would need their own evidence. [NIST structural fire reference](sources/nist-concrete-spalling.md)
+- **Gray cast iron under cycling.** Cast-iron fireboxes and liners are documented, but durability depends on the casting and thermal gradients. A gray-iron lab study induced cracking under thermal gradients and documented changes in the material after repeated cycles. This establishes a mechanism and supplies no matched comparison with a mild-steel firebox. [Gray cast-iron fatigue experiment](sources/casati-grey-cast-iron-fatigue.md)
 
-A fabricated lined steel stove is another approach: Greenhill documents lining and separately explores insulation so the firebox does not itself serve primarily as a room radiator. A heavy bare metal appliance can deliver heat sooner than a deeply insulated high-mass structure; mass and exposed surface temperature determine the response, not the name of the metal alone.
+Gas temperature, refractory hot-face temperature, actual steel at a hot spot and outer shell temperature answer different questions. Greenhill's later insulated-stove demonstration reports about 1,700 °F (927 °C) at the flue probe. That reading cannot establish steel temperature at the firebox wall or weld. Insulation between hot gas and steel can reduce heat reaching the steel, while insulation outside a directly exposed metal wall can impede heat rejection. Location and thermal path matter. [Greenhill insulated stove](sources/greenhill-pfWMZuctbXM.md) · [NBS fire tests](sources/nbs-wood-appliance-fire-tests.md) · [DOE heat transfer](sources/doe-heat-transfer.md)
 
-Cast iron and steel have different failure and repair behavior, and metal and masonry expand differently. The source repair example and Elpel's expansion-joint discussion raise the need to consider cyclic stress, differential movement and leak integrity. No source in the collection qualifies an enclosure around an arbitrary used appliance.
+## Reclaimed components
 
-[DOE heat transfer](sources/doe-heat-transfer.md) supplies a more explicit comparison of heat passing through metal, entering moving air, and radiating to nearby objects. Thickness, conductivity, surface condition, exposed area and temperatures enter different parts of that analysis. These thermal references do not determine fatigue life, weldability, or a structural plate thickness; no such material qualification has been added.
+A reused stove brings its original air path, baffle, joints, seals, clearances, casting condition and service history. A surrounding masonry chamber changes heat rejection and can obscure a defective seam. Removing a baffle also changes the original combustion system. No reviewed proposal establishes the condition, metal temperature or leak integrity of a modified assembly. Thickness or weight alone cannot answer those questions. [Reclaimed-stove proposal](sources/stoveadvice-iron-core.md) · [Cast-iron repair](sources/greenhill-BVZ2whTnBmo.md) · [Drolet manual](sources/drolet-wood-stove-manual.md)
 
-## Research questions
+The open comparison is service life for a known alloy and thickness under measured duty. Useful evidence would include the actual metal temperature over startup, sustained fire and cooldown, the number of cycles, the condition of liners and welds, and changes in wall section or distortion. The existing lined and recreational examples supply no common service-life test for a continuously hot, insulated riser.
 
-- What inspection would establish the actual condition and original rating of a reclaimed stove?
-- Which zones require refractory materials and which simply store or radiate heat?
-- How do expansion, sealing, access, clearances and support affect long-term integrity?
-- Compare purchase/fabrication cost with repairs, maintenance and code implications, not weight or initial cost alone.
-
-See [materials](materials.md), [baffles](baffles.md), [thermal mass](thermal-mass.md), [safety](safety.md).
+See [materials](materials.md), [baffles](baffles.md), [thermal mass](thermal-mass.md) and [safety](safety.md).

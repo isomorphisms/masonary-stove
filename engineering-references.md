@@ -8,13 +8,13 @@ The collection now includes fluid mechanics, heat transfer, combustion, chimney 
 |---|---|---|
 | [White and Xue, Fluid Mechanics, 9th edition](sources/white-xue-fluid-mechanics.md) | Chapters 2–6: pressure, control volumes, flow equations, similarity, and viscous duct flow; Appendix E: measurement uncertainty | Commercial textbook; publisher contents reviewed |
 | [Çengel and Cimbala, Fluid Mechanics: Fundamentals and Applications, 5th edition](sources/cengel-cimbala-fluid-mechanics.md) | Chapters 3–8: pressure, flow description, Bernoulli/energy, momentum, similarity, internal flow | Commercial textbook; publisher contents reviewed; edition details refer to the linked Indian release |
-| [Lienhard and Lienhard, A Heat Transfer Textbook, 6th edition](sources/lienhard-heat-transfer.md) | Chapters 2–3: resistance and exchangers; 5: heating over time; 7–8: convection; 10: radiation | Free author-provided PDF; official indexed contents reviewed, full text not yet examined |
+| [Lienhard and Lienhard, A Heat Transfer Textbook, 6th edition](sources/lienhard-heat-transfer.md) | Chapters 2–3: resistance and exchangers; 5: heating over time; 7–8: convection; 10: radiation | Free author-provided PDF; selected passages on transient conduction, convection and radiation read |
 | [Turns and Haworth, An Introduction to Combustion, 4th edition](sources/turns-haworth-combustion.md) | Chapters 2, 4, 6–7: energy, kinetics, reacting flows; 14–15: solids and emissions | Commercial textbook; publisher contents reviewed |
 | [DOE Fluid Flow](sources/doe-fluid-flow.md) | Printed module pp. 9–11: continuity; 22–25: Bernoulli and its restrictions; 31–36: losses; 37–39: natural circulation | Free official PDF; selected technical sections read |
 | [DOE Heat Transfer](sources/doe-heat-transfer.md) | Printed module pp. 6–9: conduction; 18–20: convection; 26–29: radiation | Free official PDF; selected technical sections read |
 | [ASHRAE, Chimney, Vent, and Fireplace Systems](sources/ashrae-chimney-systems.md) | Draft principles, startup, theoretical draft, flow losses, and gas velocity | Official online chapter; selected technical sections read |
 
-White and Çengel are alternative general fluid-mechanics routes. Their listing here does not mean that a chimney calculation has been verified against both books. Likewise, the Lienhard and Turns chapter maps identify further reading; current topic conclusions must remain attached to material actually read.
+White and Çengel are alternative general fluid-mechanics routes. Their listing here does not mean that a chimney calculation has been verified against both books. The Turns chapter map identifies further reading. The selected Lienhard sections now support the [workshop heat-delivery model](outdoor-heat-delivery.md).
 
 ## Apply the references to specific questions
 
@@ -24,7 +24,8 @@ White and Çengel are alternative general fluid-mechanics routes. Their listing 
 | Does another baffle improve combustion? | Identify hot reaction regions, mixing, pressure loss, cooling, and measured emissions | [Baffles](baffles.md), [combustion](combustion.md) |
 | Does a taller or hotter chimney draw more? | Evaluate buoyancy and resistance over the actual path, including cold startup | [Airflow](airflow.md) |
 | Does a heavier stove deliver more useful heat? | Separate stored energy, transfer rate, surface temperature, and the occupied interval | [Thermal mass](thermal-mass.md), [cast iron](cast-iron.md) |
-| Does the heater warm an outdoor work area? | Define the receiving area and time; distinguish radiation toward it from convection elsewhere | [Heat recovery](heat-recovery.md) |
+| Does the heater warm an outdoor work area? | Define the receiving area, its view of the surface and the occupied interval | [Outdoor heat delivery](outdoor-heat-delivery.md) |
+| Can steel or cast iron tolerate the local exposure? | Identify the actual metal temperature, hot spots and cycle history, then distinguish time-dependent oxidation from deformation or cracking | [Cast iron and steel](cast-iron.md), [materials](materials.md) |
 | Does a clearer exhaust mean higher efficiency? | Measure pollutants and useful energy independently | [Efficiency](efficiency.md), [testing](testing.md) |
 
 ## Bridge between textbook methods and stove experiments
@@ -32,5 +33,7 @@ White and Çengel are alternative general fluid-mechanics routes. Their listing 
 [Aprovecho's design principles](sources/aprovecho-cookstove-principles.md) discuss insulated combustion, fuel feeding, airflow, and passage sizing for cookstoves. Their constant-area guidance is a starting heuristic whose application must be checked. It is not a conservation law or an established optimum for every heater.
 
 [OMNI's woodstove report](sources/omni-woodstove-design-factors.md) examines baffles and gas pathways while stating the limits of its historical database. [The eighteen-stove comparison](sources/aprovecho-cookstove-tests.md) separates cooking time, fuel consumption, emissions, and kitchen exposure. It also reports measurement failures; those limits belong beside its conclusions.
+
+[Pundle and colleagues](sources/pundle-rocket-cookstove.md) couple gas-flow simulations with measured pot tests for selected geometries. [Schumack](sources/schumack-rocket-mass-model.md) couples draft, flow loss and transient storage in a mass-heater model. Use the first for a bounded cookstove geometry comparison and the second to formulate tests across the full exhaust path of a space heater.
 
 [Michigan field projects](field-projects.md) add fabrication, local materials, user feedback, and reported deployment. Institutional affiliation does not substitute for geometry, measurements, or an appropriate comparison. For any future source, record the actual edition or prototype, the passages inspected, and what remains unverified before changing the topic conclusions.

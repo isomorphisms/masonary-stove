@@ -13,4 +13,4 @@ The author gives the water mass, starting and ending temperatures, duration and 
 
 ## Evidence and limits
 
-Text and calculations reviewed. The rocket line incorrectly repeats the decimal 0.329127; its own numerator and denominator give about 0.3015. The conventional text mentions unburned wood and uses a loaded-fuel denominator. Water energy excludes room heat, retained heat and losses; comparison is not a standardized total efficiency test.
+Text and calculations reviewed. The rocket line repeats the decimal 0.329127. Dividing its printed 24,064.87 kJ by 79,827.69 kJ gives about 0.30146. The conventional text mentions unburned wood and uses a loaded-fuel denominator. The numerator includes water energy only, with room heat, retained heat and losses outside that boundary.

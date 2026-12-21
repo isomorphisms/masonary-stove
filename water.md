@@ -13,7 +13,7 @@ Water is a heat sink and transport medium, unlike stationary masonry. Its temper
 | [Boiler build](sources/greenhill-hoZTJnfipiE.md) and [floor installation](sources/greenhill-8CGFP4Ou848.md) | Mixed jacket/radiation appliance and transport to a building heating load. |
 | [Shower](sources/greenhill-s8t4q-mKD-4.md), [condensed version](sources/greenhill-sSValWMlBpU.md) | Addresses continuing heat input after demand falls; same build, not two independent results. |
 
-Published [initial test data](sources/greenhill-water-test-1.md) show faster rocket water heating without higher measured water-side recovery. See [efficiency](efficiency.md) for a numerical comparison. [Later test figures](sources/greenhill-water-test-3.md), [test page](sources/greenhill-water-test-4.md) and [boiler data](sources/greenhill-boiler-test.md) require image review; transcript and written figures conflict for the later internal-coil experiment.
+Published [initial test data](sources/greenhill-water-test-1.md) show faster rocket water heating without higher water-side recovery on the author's stated boundary. The [external-coil charts](sources/greenhill-water-test-3.md), [insulated-stove tables](sources/greenhill-water-test-4.md) and [boiler figures](sources/greenhill-boiler-test.md) add water temperatures and elapsed times. The written and caption records for the insulated-stove test disagree about the fuel load and final water temperature. See [efficiency](efficiency.md) for the independent water-side power calculations and the comparison windows.
 
 ## Contrast with earthen mass
 

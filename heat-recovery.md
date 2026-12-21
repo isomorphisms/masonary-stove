@@ -4,6 +4,8 @@
 
 - [Wisners](sources/wisner-rmh-guide.md): describes a rocket combustion unit coupled to a metal bell and a masonry bench for both fast radiant and sustained contact heating.
 - [Winiarski](sources/winiarski-rocket-principles.md): preserve heat in the reaction zone before transferring it to the intended load. [Aprovecho](sources/aprovecho-cookstove-principles.md) treats the exchange geometry as a separate optimization.
+- [Schumack](sources/schumack-rocket-mass-model.md): predicts more gas-side heat recovery as duct and cob length increase in a model with prescribed firepower. The paper leaves the maximum usable duct length open.
+- [Eco-Explorers Tanzania](sources/umich-eco-explorers-tanzania.md): the field report distinguishes improving the cookstove from replacing the room warmth and light of the previous open fires.
 - [Elpel](sources/elpel-overview.md): integrated refractory passages heat a masonry body.
 - [Suburban Biology](sources/suburban-full-build.md): separates a hot core, metal bell and a duct/earthen bench; different parts of the system serve immediate and delayed loads.
 - [Greenhill radiator](sources/greenhill-as1jIeabK-U.md): a separate adjustable metal gas-to-room heat exchanger, conceived for access and flexible delivery.
@@ -15,6 +17,8 @@
 ## Trade-offs (synthesis)
 
 An exchanger requires a temperature difference, transfer area, and suitable heat-transfer paths from gas to a useful load. Deposits and poor thermal contact can degrade transfer. Gas temperature alone does not quantify energy recovery: the mass flow and gas enthalpy change matter, as do transient storage and losses.
+
+[Pundle's experiments](sources/pundle-rocket-cookstove.md) compare recovered heat at a pot. [Schumack's model](sources/schumack-rocket-mass-model.md) estimates gas-side recovery from exhaust cooling and predicts a separate cob surface temperature curve. Neither result gives the useful warmth at an occupied position. The [Tanzania field report](sources/umich-eco-explorers-tanzania.md) records the practical consequence of changing the receiving load: a stove designed for cooking left continuous home heating unresolved.
 
 The coil experiments are particularly instructive: a faster source can deliver more power yet a smaller fraction of fuel energy to the same receiving medium. The builder later favors slower exhaust with a compact exchanger; this is an experimental interpretation, not a universal rule. More exchange area or more flue cooling can compromise draft and increase condensation/deposit risks. The internal coil is explicitly described as unsuitable for indoor use in the later video, so its test result must not be converted into an indoor installation recommendation.
 

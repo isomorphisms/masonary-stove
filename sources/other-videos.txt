@@ -1,5 +1,8 @@
 OTHER SOURCES
 
+Selective browsing list. The authoritative source catalogue is index.tsv.
+Evidence and review limits are recorded in each linked .md note.
+
 1742 The Rocket Stove - Explained and Demystified #rocketstove
 https://www.youtube.com/watch?v=aXAVxqZPrSo
 Summary: murray-smith-rocket.md

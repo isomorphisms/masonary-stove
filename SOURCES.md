@@ -1,6 +1,8 @@
 # Sources considered
 
-This is the bibliography for the synthesis, not an activity log. The scope column describes what was available to review, not any person's viewing or reading history. There are 61 records: 34 in the initial collection, twelve earlier companion/reference sources, and 15 engineering and field-project references. A playlist and condensed versions are not independent tests.
+This bibliography mirrors [sources/index.tsv](sources/index.tsv), the authoritative register of 93 sources. Each linked source note records the evidence reviewed and its limits. A playlist and its members, or condensed versions of a video, can describe the same underlying evidence.
+
+[Individual YouTube summary coverage](sources/video-coverage.md) lists 29 indexed videos. It links 28 caption-based notes and one companion-based time-lapse note awaiting visual review.
 
 | Source | Creator | Review scope | Origin |
 |---|---|---|---|
@@ -59,12 +61,37 @@ These records distinguish books whose contents were inspected from technical sec
 |---|---|---|---|
 | [Fluid Mechanics, 9th edition](sources/white-xue-fluid-mechanics.md) | Frank M. White; Henry Xue | publisher-only | Engineering reference |
 | [Fluid Mechanics: Fundamentals and Applications, 5th edition](sources/cengel-cimbala-fluid-mechanics.md) | Yunus A. Çengel; John M. Cimbala | publisher-only | Engineering reference |
-| [A Heat Transfer Textbook, 6th edition](sources/lienhard-heat-transfer.md) | John H. Lienhard V; John H. Lienhard IV | publisher-only | Engineering reference |
+| [A Heat Transfer Textbook, 6th edition](sources/lienhard-heat-transfer.md) | John H. Lienhard V; John H. Lienhard IV | selected-sections | Engineering reference |
 | [An Introduction to Combustion, 4th edition](sources/turns-haworth-combustion.md) | Stephen R. Turns; Daniel C. Haworth | publisher-only | Engineering reference |
 | [DOE Fundamentals Handbook, volume 2: Heat Transfer](sources/doe-heat-transfer.md) | US Department of Energy | selected-sections | Engineering reference |
 | [DOE Fundamentals Handbook, volume 3: Fluid Flow](sources/doe-fluid-flow.md) | US Department of Energy | selected-sections | Engineering reference |
 | [Chimney, Vent, and Fireplace Systems](sources/ashrae-chimney-systems.md) | ASHRAE | selected-sections | Engineering reference |
 | [CODATA fundamental constants: Stefan–Boltzmann constant](sources/nist-radiation-constant.md) | NIST / CODATA | selected-sections | Engineering reference |
+
+## Storage material properties and outdoor losses
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Thermal Conductivity of Clay Brick Masonry Materials](sources/clay-brick-thermal-properties.md) | Clay Brick Association of South Africa | selected-sections | Material properties |
+| [Research on Heat and Moisture Transfer Performance and Annual Energy Consumption of Full-Size Rammed Earth Buildings](sources/jiang-rammed-earth.md) | Bin Jiang; Kejie Huang; Maqi Jiang; Li Wan | selected-sections | Material properties |
+| [Hygrothermal properties of rammed earth](sources/ruus-rammed-earth.md) | Aime Ruus; Liina Alaru; Kristo Kalbe; Lehar Leetsaar | excerpt | Material properties |
+| [Physics, section 11.3: Phase Change and Latent Heat](sources/openstax-phase-change.md) | Paul Peter Urone and Roger Hinrichs (OpenStax) | selected-sections | Engineering reference |
+| [Best Practice Guidelines for Structural Fire Resistance Design of Concrete and Steel Buildings](sources/nist-concrete-spalling.md) | Long T. Phan; Therese P. McAllister; John L. Gross; Morgan J. Hurley (eds.) | selected-sections | Fire exposure reference |
+
+## Firebox metals and appliance tests
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Nova C Certification Test Report, 0552WS003E](sources/mf-fire-nova-c-test.md) | OMNI-Test Laboratories, Inc. | selected-sections | Engineering reference |
+| [Englander Cub recreational stove, ESW0034](sources/englander-cub-spec.md) | Englander / Stove Builder International | excerpt | Engineering reference |
+| [Englander Cub, Blackbear and Grizzly installation and operation manual, 46330AF](sources/englander-cub-manual.md) | Englander / Stove Builder International | selected-sections | Engineering reference |
+| [The Drolet Wood Stove Manual, 45030](sources/drolet-wood-stove-manual.md) | Stove Builder International | selected-sections | Engineering reference |
+| [Fire Safety of Wood-Burning Appliances, Part 1, Volume I, NBSIR 80-2140](sources/nbs-wood-appliance-fire-tests.md) | Richard D. Peacock, Efrain Ruiz, Roberto Torres-Pereira / National Bureau of Standards | selected-sections | Engineering reference |
+| [Influence of Cr Content on the High-Temperature Oxidation Behavior and Mechanism of Low-Alloy Steels](sources/kwon-low-carbon-steel-oxidation.md) | Gi-Hoon Kwon, Hyunjun Park, Byoungho Choi, Young-Kook Lee, Kyoungil Moon | article | Engineering reference |
+| [Review of the High-Temperature Oxidation of Iron and Carbon Steels in Air or Oxygen](sources/chen-yeun-steel-oxidation-review.md) | R. Y. Chen, W. Y. D. Yeun | excerpt | Engineering reference |
+| [Microstructural evolution and thermal fatigue resistance of grey cast iron](sources/casati-grey-cast-iron-fatigue.md) | Riccardo Casati, R. Faccin, M. Vedani | excerpt | Engineering reference |
+| [Conventional Woodstove Emission Factor Study](sources/li-used-woodstoves-study.md) | Victor S. Li / Environment Canada | selected-sections | Engineering reference |
+| [Long-Term Performance of EPA-Certified Phase 2 Woodstoves, Klamath Falls and Portland, Oregon, 1998/1999](sources/epa-woodstove-field-durability.md) | Lawrence H. Fisher and colleagues / US EPA | selected-sections | Engineering reference |
 
 ## Stove design and measured comparisons
 
@@ -72,6 +99,9 @@ These records distinguish books whose contents were inspected from technical sec
 |---|---|---|---|
 | [Effects of Design Factors on Emissions from Non-Catalytic Residential Wood Combustion Appliances](sources/omni-woodstove-design-factors.md) | OMNI Environmental Services for Radian/US EPA | selected-sections | Engineering reference |
 | [Test Results of Cook Stove Performance](sources/aprovecho-cookstove-tests.md) | Dean Still and colleagues | selected-sections | Engineering reference |
+| [Predicting and analyzing the performance of biomass-burning natural draft rocket cookstoves using computational fluid dynamics](sources/pundle-rocket-cookstove.md) | Anamol Pundle; Benjamin Sullivan; Paul Means; Jonathan D. Posner; John C. Kramlich | selected-sections | Engineering reference |
+| [A computational model for a rocket mass heater](sources/schumack-rocket-mass-model.md) | Mark Schumack | selected-sections | Engineering reference |
+| [Emissions and efficiency of improved woodburning cookstoves in Highland Guatemala](sources/guatemala-plancha-emissions-1998.md) | John P. McCracken and Kirk R. Smith | selected-sections | Measured field comparison |
 
 The expanded [Aprovecho design handbook](sources/aprovecho-cookstove-principles.md) remains under its established source ID above; it is counted once.
 
@@ -84,8 +114,32 @@ The expanded [Aprovecho design handbook](sources/aprovecho-cookstove-principles.
 | [BLUElab India: May 2015 Feasibility Trip Report](sources/umich-india-stoves-2015.md) | Sai Bolla and colleagues | selected-sections | Field-project reference |
 | [Innovation of the Mundane: Better Stoves, Better Toilets, Better Lives](sources/umich-india-stoves-2016.md) | U-M Graham Sustainability Institute | article | Field-project reference |
 | [Woven Wind: Guatemala origins and later projects](sources/umich-woven-wind.md) | University of Michigan BLUElab | article | Related field-project reference |
+| [Sa' Nima' Collaborative team history](sources/umich-sanima-team-history.md) | Sa' Nima' Collaborative | article | Field-project reference |
+| [Eco-Explorers Tanzania: Subira Huvuta Heri](sources/umich-eco-explorers-tanzania.md) | Kelly Askew / University of Michigan African Studies Center | selected-sections | Field project |
 
-The two Sa' Nima' pages describe one project; the two India reports concern successive accounts of another project. They are not four independent stove trials. See [field projects](field-projects.md) for countries, reported implementation, and missing performance evidence.
+The three Sa' Nima' pages describe one project. The two India reports concern successive accounts of another project. See [field projects](field-projects.md) for reported deployments and the scope of the measured comparisons.
+
+## Site, exhaust and test references
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Mechanical Permit Information](sources/mi-mechanical-permits.md) | Michigan LARA | article | Supplementary reference |
+| [Currently Open Rules](sources/mi-open-rules.md) | Michigan LARA | excerpt | Supplementary reference |
+| [2015 International Residential Code, Chapter 10: Chimneys and Fireplaces](sources/icc-irc2015-ch10.md) | International Code Council | excerpt | Supplementary reference |
+| [Standards of Performance for New Residential Wood Heaters](sources/epa-wood-heater-subpart-aaa.md) | US EPA | excerpt | Supplementary reference |
+| [Protect Your Family from Carbon Monoxide Poisoning](sources/cpsc-co-alarms.md) | US Consumer Product Safety Commission | article | Supplementary reference |
+| [Flammable liquids, 29 CFR 1910.106](sources/osha-flammable-liquids.md) | US Occupational Safety and Health Administration | selected-sections | Supplementary reference |
+| [Pre-Retrofit Assessment of Combustion Appliances](sources/pnnl-combustion-assessment.md) | Pacific Northwest National Laboratory | excerpt | Supplementary reference |
+| [Level 2 Inspection of a Masonry Chimney](sources/csia-level2-masonry-chimney.md) | Chimney Safety Institute of America | excerpt | Supplementary reference |
+| [Standard Test Method for Test Fueling Masonry Heaters](sources/astm-e2817.md) | ASTM International | publisher-only | Supplementary reference |
+
+## Earthen and refractory durability
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Preservation Brief 5: The Preservation of Historic Adobe Buildings](sources/nps-adobe-preservation.md) | US National Park Service | excerpt | Supplementary reference |
+| [Moisture content and material density affects severity of frost damage in earthen heritage](sources/richards-rammed-earth-frost.md) | Jenny Richards et al. | excerpt | Supplementary reference |
+| [Curing and Dryout of Refractories](sources/hwi-castable-dryout.md) | HarbisonWalker International | article | Supplementary reference |
 
 ## Review scope vocabulary
 
@@ -98,5 +152,3 @@ The two Sa' Nima' pages describe one project; the two India reports concern succ
 - collection: bibliographic container, not additional technical evidence.
 
 Only sources used for the synthesis or retained in the initial corpus are listed; incidental search hits are not evidence. Missing information is not disagreement. Follow [AGENTS.md](AGENTS.md) for each subsequent addition.
-
-[Individual YouTube summary coverage](sources/video-coverage.md): 29 indexed videos; 28 caption-based summaries and one companion-based time-lapse summary awaiting visual review.

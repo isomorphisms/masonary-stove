@@ -2,7 +2,7 @@
 
 A growing comparative study of wood-fired heating: how to burn fuel cleanly, where to transfer the resulting heat, what to store it in, and how the different architectures behave over a firing cycle.
 
-The collection covers 61 source records: 34 in the original collection, twelve earlier supplementary references, and fifteen engineering and field-project references. [SOURCES.md](SOURCES.md) lists every retained source and its review scope; each has an individual note. The conclusions below synthesize the topic documents rather than claiming an independently tested design.
+The collection covers 93 sources on firebox design, material durability, heat delivery, and field projects. [SOURCES.md](SOURCES.md) gives the review scope for each. The [YouTube summary index](sources/video-coverage.md) links the individual video notes and their access limits.
 
 ## The central distinction: burning, recovering, and delivering heat
 
@@ -13,8 +13,6 @@ The sources repeatedly separate three functions that a conventional stove combin
 3. Deliver heat to a room or another load, either immediately or from storage.
 
 Elpel's refractory masonry fireplace integrates these functions into a massive structure. Suburban Biology's rocket mass heater gives the functions distinct regions: a hot insulated core, a metal surface and an earthen storage bench. Greenhill Forge goes further in separating an insulated metal firebox from downstream exchange equipment. Murray-Smith stresses that storing heat does not create more energy.
-
-This is the main common ground. It does not mean the designs are equivalent, or that the best combustion chamber is necessarily the best room heater.
 
 See [combustion](combustion.md), [heat recovery](heat-recovery.md) and [thermal mass](thermal-mass.md).
 
@@ -30,15 +28,21 @@ See [combustion](combustion.md), [heat recovery](heat-recovery.md) and [thermal 
 | Double M's retrofit | Combine insulation, flue heat recovery and storage | No comparable quantitative validation of the individual interventions |
 | Greenhill's boiler | Deliver some heat directly and some through water to a floor | Heat balance, distribution, failure protection and complete installation validation |
 
-The differences concern heat-delivery timing, fabrication, temperature-rated materials, maintenance and the load being heated. A slowly warmed room is not the same engineering problem as a brief workshop visit, sustained house heating or heating a tank of water. See [cast iron](cast-iron.md), [materials](materials.md), [earthen materials](earthen.md) and [water heating](water.md).
+Each system has a different receiving load and heating schedule. An outdoor work position requires a view of the hot surface during the working interval. A room or water tank has its own transfer and storage boundary. See [earthen materials](earthen.md) and [water heating](water.md).
+
+## Steel, cast iron and liners
+
+Mild steel is used in fireboxes. The [MF Fire Nova C test report](sources/mf-fire-nova-c-test.md) documents mild steel protected by firebrick and insulation. The [Englander Cub manual](sources/englander-cub-manual.md) documents a recreational carbon-steel stove shipped without firebrick and recommends a liner or sacrificial steel insert for longer life. These examples establish two different duties. Service life for a proposed firebox or insulated riser still depends on its actual metal hot spots, alloy, thickness, restraint and exposure over repeated cycles. See [cast iron and steel](cast-iron.md) and [materials](materials.md) for the evidence on scaling, distortion and cracking.
 
 ## Baffles and airflow
 
-Elpel's exhaust passages and Greenhill's separate radiator are primarily heat exchangers; Greenhill's internal firebox baffle and secondary-air supply are intended to support more complete combustion. The stoveadvice proposal to remove an original stove baffle is therefore not merely another version of the same heat-exchange geometry.
+Elpel's exhaust passages and Greenhill's separate radiator recover heat. Greenhill's internal baffle and secondary-air supply are intended to support more complete combustion. Removing an original stove baffle changes its combustion and flow paths.
 
 A hot combustion region and a cooler downstream region can be beneficial in their respective roles, but they remain connected through the pressure and temperature conditions of the gas path. Extra bends, longer paths and greater cooling do not automatically improve a system. The available draft must overcome flow resistance, including during cold startup; deposit formation and cleaning access matter. The present sources establish neither a universal minimum exhaust temperature nor an optimal baffle count.
 
-[Winiarski's rocket-stove principles](sources/winiarski-rocket-principles.md) and the [Aprovecho handbook](sources/aprovecho-cookstove-principles.md) explicitly distinguish preserving combustion temperature from downstream heat delivery. Their flow-area heuristic provides a counterpoint to a contracting pyramidal firebox: a contraction can accelerate local flow without increasing total draft. The insulated riser and taper address different mechanisms; no reviewed source ranks these firebox geometries experimentally.
+[Winiarski's rocket-stove principles](sources/winiarski-rocket-principles.md) and the [Aprovecho handbook](sources/aprovecho-cookstove-principles.md) distinguish preserving combustion temperature from downstream heat delivery. Their flow-area heuristic helps frame the proposed pyramid. Gas can speed up locally through a contraction while the pressure loss reduces total flow. Its comparison with an insulated riser still lacks controlled measurements.
+
+[Pundle and colleagues](sources/pundle-rocket-cookstove.md) measured 35.9% pot efficiency for their best tested cone-deck geometry, 6.8 percentage points above their baseline. Their central-baffle mixing result came from simulation and did not include measured particulate emissions. [Schumack's mass-heater model](sources/schumack-rocket-mass-model.md) shows how the vent, storage path and draft interact under specified firing conditions.
 
 See [baffles](baffles.md), [airflow](airflow.md) and [safety](safety.md).
 
@@ -48,7 +52,7 @@ The reviewed [DOE fluid-flow sections](sources/doe-fluid-flow.md) and [ASHRAE ch
 
 [DOE heat transfer](sources/doe-heat-transfer.md) also clarifies the receiving load. Heat reaching a pot, heat retained in masonry, and radiation reaching an outdoor work position are different useful outputs. More energy stored after an occupied period does not necessarily improve heating during that period. The existing bench and immediate-radiation sources can be compared on those terms without assuming a measured outdoor performance result.
 
-[Engineering references](engineering-references.md) maps these questions to White and Xue, Çengel and Cimbala, Lienhard and Lienhard, and Turns and Haworth. Those four textbook records currently describe verified metadata and contents, not full-text reviews. The separately read handbooks and stove reports support the current physical synthesis. The linked Greenhill video remains a partial-caption review; no complete audiovisual critique is claimed.
+[Engineering references](engineering-references.md) maps these questions to White and Xue, Çengel and Cimbala, Lienhard and Lienhard, and Turns and Haworth. Selected Lienhard passages now support the workshop calculation. The other three textbook notes describe verified metadata and contents. The separately read handbooks and stove reports support the physical synthesis. The linked Greenhill video remains a partial-caption review; no complete audiovisual critique is claimed.
 
 ## What mass actually does
 
@@ -56,15 +60,17 @@ Thermal storage changes when heat becomes available. To first order, stored sens
 
 Elpel reports prolonged heat release from his masonry fireplace; stoveadvice emphasizes the slow response of a cold high-mass heater. Suburban Biology illustrates the distinction between rapid metal-surface heating and delayed release. These observations are consistent with the underlying storage principle, but do not provide interchangeable time constants.
 
-The [Wisners' builder's guide](sources/wisner-rmh-guide.md) adds an explicit use for horizontal mass: direct-contact heating of seated occupants, alongside quicker radiation from a metal bell. An outdoor heater can combine immediate radiation with thermal storage without requiring a bench; heated seating is merely one possible use. Reclaimed mineral material can be considered for the storage body, subject to suitability, drainage, structural support, durable gas containment and safe seating temperatures. No outdoor performance or safe site-specific construction is established.
+The [Wisners' builder's guide](sources/wisner-rmh-guide.md) describes optional direct-contact warmth from a bench alongside quicker radiation from metal. The outdoor comparison treats heat storage as the objective and makes seating optional. Candidate reclaimed fired-clay brick or mineral earth still needs evidence on heat transfer, weather exposure and structural support.
 
-The distinction between insulation and mass is critical. An insulating layer preserves the hot reaction zone; a storage body must receive energy and release it usefully. Ordinary earth or brick is not automatically a refractory, insulation, structural or gas-containment material. Material roles and actual temperature exposure must be considered separately.
+An insulating layer preserves the hot reaction zone. A storage body receives heat and releases it over time. Fire-facing refractory, structural support and gas containment impose separate material requirements. Wet earth can lose strength or suffer frost damage, and first heating of a cast refractory brings a separate steam-spall risk. See [earthen materials](earthen.md).
 
 See [thermal mass](thermal-mass.md), [earthen](earthen.md) and [materials](materials.md).
 
 ## What is quantitatively supported
 
-The worked numerical comparison in this collection uses Greenhill's published test of two water heaters:
+The [outdoor workshop model](outdoor-heat-delivery.md) compares steel, brick and compacted earth at equal two-hour heat input. In the still-air cases, the steel face delivers about 32 Wh of additional radiation to a fixed clothing target one metre away while heat is supplied. Over the four hours after cutoff, the target absorbs about 19 Wh from 60 mm brick and 8 Wh from 150 mm brick, despite the latter retaining 0.986 kWh at cutoff. At two metres, the modeled 150 mm case falls to about 2 Wh. The comparison includes wind, ground contact, exposed sides and return visits. Actual work-position heat flux and material temperatures remain unmeasured.
+
+The measured water-heating comparison uses Greenhill's published test of two water heaters:
 
 | Experimental setup | Mean heat delivered to water | Fraction of stated input energy delivered to water |
 |---|---:|---:|
@@ -73,40 +79,36 @@ The worked numerical comparison in this collection uses Greenhill's published te
 
 The rocket arrangement heated the water faster without delivering a larger fraction of the stated input energy to it. The denominator includes estimated fuel-preparation energy and does not consistently represent consumed wood; useful heat delivered elsewhere is excluded. The author's rocket-stove calculation also repeats an incorrect decimal, which is corrected separately using the stated numerator and denominator.
 
-This result is not a ranking of rocket and conventional stoves as space heaters. It illustrates why instantaneous power, fraction of fuel energy recovered, and heat delivered to a particular sink must be distinguished.
-
-The later coil tests and boiler experiments extend the comparison, but some numerical results are only in figures, and the later coil transcript and written test page disagree about fuel mass. The efficiency assertions in Elpel's account, Suburban Biology's title and Greenhill's design goals are not equivalent to measured system efficiencies. See [efficiency](efficiency.md) for source conditions, arithmetic, discrepancies and measurement requirements.
+The later figures give about 7.66 kW of average water-side power for the insulated-stove coil test and about 6.57 kW for the boiler using the reported Fahrenheit endpoints. The later coil's caption and written sources disagree on fuel load and barrel endpoint. Its reported efficiency remains unresolved. The comparisons measure the water load, with space heating outside the boundary. See [efficiency](efficiency.md) for the individual intervals, arithmetic and discrepancies.
 
 The added [eighteen-stove laboratory report](sources/aprovecho-cookstove-tests.md) separates cooking time, fuel consumption, total emissions and kitchen exposure. Its controlled fuel and limited usable particulate repetitions constrain interpretation; its individual result charts have not been checked here. [OMNI's historical review](sources/omni-woodstove-design-factors.md) adds gas-path and baffle analysis while explicitly acknowledging sparse design evidence. These sources broaden the comparison without establishing an overall ranking of the heater families. The [DOE heat-transfer note](sources/doe-heat-transfer.md) also records a confirmed printed exponent error and a separate recalculation.
 
 ## Michigan projects intended for field use
 
-[Sa' Nima' Collaborative](sources/umich-sanima-guatemala.md), a University of Michigan BLUElab team, works with CasaSito and families in San Cristóbal Verapaz, Guatemala on ventilated wood stoves. The [team's project page](sources/umich-sanima-current-projects.md) reports twelve stoves built and in use. These accounts establish reported implementation; the reviewed pages do not supply quantified fuel savings or emissions results.
+[Sa' Nima' Collaborative](sources/umich-sanima-guatemala.md), a University of Michigan BLUElab team, works with CasaSito and families in San Cristóbal Verapaz, Guatemala on ventilated wood stoves. The [team history](sources/umich-sanima-team-history.md) reports eight builds in 2023–2024 and four more in 2025. The [project page](sources/umich-sanima-current-projects.md) reports twelve in use. Quantified fuel and emissions outcomes remain open. A [separate 1998 Guatemalan study](sources/guatemala-plancha-emissions-1998.md) found lower estimated kitchen-entry emissions in its plancha tests and no statistically significant difference in wood use for the standardized cooking task.
 
 [BLUElab India's 2015 report](sources/umich-india-stoves-2015.md) provides a more detailed design-iteration record from Dolatpura, India. It records simultaneous geometry changes, an unsupported inference from colorless exhaust, and a final prototype not tested by the visiting team. Its [2016 follow-up](sources/umich-india-stoves-2016.md) mentions measurements without publishing the values. The same distinction between observations and demonstrated performance therefore applies to institutional reports and independent builders.
 
-[Field projects](field-projects.md) keeps the countries and evidence boundaries explicit and includes Woven Wind's earlier Guatemala turbine work. These sources identify BLUElab; a particular ME450 course affiliation has not been established. [Testing](testing.md) sets out what would support claims about flow, combustion, useful output and sustained field use.
+[Eco-Explorers Tanzania](sources/umich-eco-explorers-tanzania.md) reports abandoned first-round rocket stoves and a redesigned second round. The account records build durability and household uptake alongside unresolved warmth and light concerns. [Field projects](field-projects.md) compares these reports. [Testing](testing.md) describes the records needed for flow, combustion, useful output and sustained use.
 
 ## Open questions
-
-The collection has not resolved:
 
 - Comparative emissions and complete fuel-to-useful-heat energy balances, including the cooldown period.
 - How draft, heat exchange and combustion interact across a full firing cycle.
 - Long-term integrity, maintenance, thermal cycling and the behavior of specific earthen and refractory materials.
 - Trade-offs among immediate heating, stored heating and heat delivered through water.
-- Full access to the Elpel book and DVD, complete video transcripts and visual evidence, and unextracted experimental figures.
-- Full-text review of the four engineering textbooks, prototype-specific coefficients, and public design and measurement records for the Michigan stove projects.
+- Full access to the Elpel book and DVD, the SuburbanBiology time-lapse visual review, and complete audiovisual evidence for specific caption discrepancies.
+- Further review of the engineering textbooks, measured coefficients and heat paths for outdoor prototypes, and public design and measurement records for the Michigan stove projects.
 - Applicable installation requirements, appliance ratings, and safety validation, especially for altered stoves and solid-fuel water systems.
 
-The source notes distinguish measured results, author explanations, proposed designs, anecdotes and inaccessible material. This is a research collation, not a validated construction specification. See [safety](safety.md) and [fuels](fuels.md).
+The evidence supports comparative research and identifies measurements a proposed design would need. Site approval and physical validation remain open. See [safety](safety.md) and [testing](testing.md).
 
 ## Documents
 
 | Topic | Comparison |
 |---|---|
 | [Engineering references](engineering-references.md) | Textbook reading routes, open handbooks, and the questions each can address |
-| [Field projects](field-projects.md) | Michigan's Guatemala and India work, reported implementation, and missing measurements |
+| [Field projects](field-projects.md) | Michigan-affiliated projects in Guatemala, India and Tanzania, with a measured Guatemala comparator |
 | [Testing](testing.md) | Comparable conditions, uncertainty, observations and performance claims |
 | [Baffles](baffles.md) | Firebox residence time versus downstream heat exchange |
 | [Airflow](airflow.md) | Air supply, entrainment, buoyancy, chimney pressure and flow resistance |
@@ -114,6 +116,7 @@ The source notes distinguish measured results, author explanations, proposed des
 | [Cast iron](cast-iron.md) | Reclaimed cores, fabricated steel, repairs and thermal movement |
 | [Combustion](combustion.md) | Burning volatiles, air staging and insulation |
 | [Thermal mass](thermal-mass.md) | Heat capacity, charging and timing |
+| [Outdoor heat delivery](outdoor-heat-delivery.md) | Modeled charging, cooling and radiation to a winter work position |
 | [Heat recovery](heat-recovery.md) | Gas-to-room, gas-to-mass and gas-to-water exchange |
 | [Efficiency](efficiency.md) | Definitions, measurements, calculations and conflicting figures |
 | [Materials](materials.md) | Refractories, insulation, facing, metal and containment |
@@ -121,6 +124,6 @@ The source notes distinguish measured results, author explanations, proposed des
 | [Water](water.md) | Experimental exchangers, boilers and hydronic loads |
 | [Safety](safety.md) | Hazards and unresolved validation |
 
-[SOURCES.md](SOURCES.md) is the complete source register. [sources/index.tsv](sources/index.tsv) is the corresponding structured index. [Greenhill playlist inventory](playlists/greenhill-forge-woodstoves-etc.tsv) retains all 22 entries.
+[SOURCES.md](SOURCES.md) is the readable bibliography. [sources/index.tsv](sources/index.tsv) is the authoritative source register. The [Greenhill playlist inventory](playlists/greenhill-forge-woodstoves-etc.tsv) retains all 22 entries in playlist order.
 
 [AGENTS.md](AGENTS.md) establishes the repeatable process: add and review sources, write individual summaries, revise topic comparisons, check evidence and links, and only then revise this README. Future sources may change these conclusions; preserve disagreements and explain revisions.

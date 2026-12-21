@@ -15,6 +15,8 @@ A baffle can improve combustion, transfer heat downstream, or do both. These fun
 | [Greenhill boiler](sources/greenhill-hoZTJnfipiE.md) | Describes baffling as one possible modern combustion feature in a water-jacketed appliance. | Introductory explanation, not a complete design. |
 | [OMNI design-factor report](sources/omni-woodstove-design-factors.md) | Examines baffling, recirculation, gas routing and secondary combustion. | Historical review with a sparse database; explicitly lacks test data for its discussed multiple-baffle arrangement. |
 | [DOE fluid flow](sources/doe-fluid-flow.md), [ASHRAE chimneys](sources/ashrae-chimney-systems.md) | Relate passage resistance and buoyancy to resulting flow. | Engineering methods; no prototype-specific coefficients or result established. |
+| [Pundle et al.](sources/pundle-rocket-cookstove.md) | A riser baffle changes mixing and air distribution. A cone deck at the riser exit changes the flow under a pot. | Baffle simulations on a model calibrated and checked against a prototype. Three cone decks also tested. |
+| [Schumack](sources/schumack-rocket-mass-model.md) | The transition from a riser into a descending passage can dominate flow losses when sufficiently restricted. | Numerical sensitivity study of a rocket mass heater. |
 
 ## Compare mechanisms
 
@@ -24,7 +26,9 @@ The internal firebox baffle in Greenhill's first build concerns the conditions f
 
 Elpel explicitly recognizes the cold-start limitation of a long exhaust path. The radiator's adjustable route addresses a related problem in another way, but the recovered material does not establish operating limits. The stoveadvice proposal is especially important as a contrast: it removes a component that Greenhill and Penn State assign a combustion function. The new downstream chamber is not evidence that this function has been preserved.
 
-The engineering references make the unresolved trade-off more precise. A baffle changes resistance, temperature distribution and mixing together. A longer drawn route does not establish how long combustible gases remain in a sufficiently hot, oxygenated region. OMNI discusses extra resistance and possible startup/loading bypasses, while explicitly limiting the supporting evidence. No universal baffle improvement follows from that discussion. Compare actual flow and emissions as described in [testing](testing.md).
+A baffle changes resistance, temperature distribution and mixing together. A longer drawn route does not establish how long combustible gases remain in a sufficiently hot, oxygenated region. [OMNI](sources/omni-woodstove-design-factors.md) discusses extra resistance and possible startup/loading bypasses with limited supporting evidence.
+
+The [Pundle study](sources/pundle-rocket-cookstove.md) shows why the place of an obstruction matters. Both the riser baffle and the top cone deck reduced airflow in simulations. The modeled baffle with secondary air increased mixing and sent more heat into the stove walls, lowering pot efficiency. Three tested cone decks show that restricting flow at the pot end can increase pot efficiency in that appliance. This gives a concrete comparison of where the heat goes. The study did not measure baffle effects on emissions or test the same modifications on a space heater.
 
 ## Questions for comparison
 

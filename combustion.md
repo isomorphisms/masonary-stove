@@ -14,6 +14,7 @@ Wood heating involves moisture evaporation, thermal decomposition of fuel, combu
 - [Greenhill fire-starting test](sources/greenhill-9QdCqXs7Kng.md) compares ignition arrangements using comparable fuel masses. A cleaner-looking startup in the accessible excerpt is not an emissions measurement.
 - [Aprovecho design principles](sources/aprovecho-cookstove-principles.md) examines insulation, controlled feeding and air supply; [OMNI](sources/omni-woodstove-design-factors.md) explains why naming a chamber secondary does not establish that further oxidation occurs there.
 - [Turns and Haworth](sources/turns-haworth-combustion.md) provides a textbook reading route through chemical kinetics, reacting flows, solid fuels and emissions. Only publisher contents were examined; no numerical threshold is adopted from the unread text.
+- [Pundle et al.](sources/pundle-rocket-cookstove.md) model secondary air following the riser wall in one configuration. With a baffle it mixes farther into the gas stream. The models suggest a possible particulate benefit, which the reported baffle comparison did not measure.
 
 ## Mechanism and limits
 

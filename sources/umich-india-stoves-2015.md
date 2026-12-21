@@ -13,6 +13,8 @@ The team built successive earthen-stove prototypes with a stove builder in Dolat
 
 Page 15 reports cooking success and visually colorless chimney exhaust, then infers complete combustion and greater fuel efficiency. The passage supplies no emissions or fuel-consumption measurement establishing those conclusions. Page 19 explicitly says the team did not test the third prototype before departure; subsequent success was reported through conversations.
 
+Printed p. 24 proposes a comparative validation protocol that would use water-boiling and controlled cooking tests to assess the design against existing stoves. The report gives this as future work.
+
 ## Evidence and limits
 
 This is a fabrication and field-iteration record, not a controlled performance comparison. Reported observations, proposed mechanisms, and untested revisions must remain separate. Material choices and dimensions are historical prototype details, not transferable specifications.

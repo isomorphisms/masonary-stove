@@ -1,5 +1,8 @@
 SUBURBAN BIOLOGY
 
+Selective browsing list. The authoritative source catalogue is index.tsv.
+Evidence and review limits are recorded in each linked .md note.
+
 Rocket Mass Heater. 6 months in 6 minutes!!
 https://www.youtube.com/watch?v=hB_Opx-Z7yQ
 Summary: suburban-short-build.md

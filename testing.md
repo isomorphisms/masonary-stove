@@ -21,10 +21,21 @@ The eighteen-stove study used controlled cooking tasks and deliberately tended f
 
 [OMNI](sources/omni-woodstove-design-factors.md) warns that operating and measurement differences complicate geometric comparisons. [Michigan's India report](sources/umich-india-stoves-2015.md) changes several features together and leaves its last prototype untested by the visiting team. Neither justifies assigning an observed outcome to a single baffle, diameter, or outlet position.
 
+The [NBS instrumented room studies](sources/nbs-wood-appliance-fire-tests.md) measured the stove, flue, walls and floor at distinct locations. A test of internal temperature alone leaves nearby combustible exposure unanswered. [ASTM E2817](sources/astm-e2817.md) distinguishes particulate mass per dry fuel mass, per combustion hour and per full heating-cycle hour. Comparing an intermittent masonry heater against a continuously fired stove requires matching the denominator and accounting for firing intervals.
+
 ## Record for a future comparison
 
-Record the exact geometry and materials, inlet settings, fuel species and moisture basis, loaded and residual fuel, ignition method, ambient temperature and wind, and the receiving load. State sensor locations, calibration, timing, units, uncertainty, and missing samples. Distinguish cold start, steady burning, refueling, and cooldown; a steady-flow calculation does not establish startup behavior.
+Use one record per run or specimen and retain the underlying time series, photos and observations.
 
-When the aim is to identify one feature's effect, hold the other important conditions comparable and document departures. Repeat measurements sufficiently to show variation, and retain unfavorable outcomes. Separate direct observations from the proposed mechanism and from calculations using assumed inputs.
+| Group | Record |
+|---|---|
+| Identity and comparison | Run ID, configuration revision, drawing or photo references, comparison run and single intended change. Record geometry, material product or specimen IDs and any departures. |
+| Fuel and receiving load | Fuel species, batch, initial and residual masses, measured moisture with dry or wet basis, appliance controls and their positions, and the identity and initial condition of the heat receiver. |
+| Surroundings and phases | Ambient temperature, wind and relevant building pressures or exhaust conditions. Timestamp cold start, sustained burn, reload, low fire or burnout, and cooldown. |
+| Temperature and flow | Map every sensor to a location and measured quantity. Distinguish gas, metal, refractory, mass surface, adjacent combustible, and occupied-air readings. For pressure record both reference points and sign convention. |
+| Additional evidence | Distinguish flue CO, ambient CO and particulate results. Record inspection observations, including any leakage, soot, cracking, scaling, warping or blockage, with location and pre- and post-run condition. |
+| Data quality | Record method, units, calibration or checks, precision, timebase, missing readings, deviations and the reason for any aborted run. Keep raw data and calculations traceable to their inputs. |
 
-This document specifies evidence questions. No new physical test, emissions measurement, or prototype acceptance has been performed for this addition. The current numerical comparison remains the separately scoped [Greenhill water-heating analysis](efficiency.md).
+When the aim is to identify one feature's effect, keep other important conditions comparable and document departures. Report the number of repetitions and variability. Retain unfavorable outcomes and distinguish measurements from mechanisms and calculations. State whether a value is measured, estimated, below the detection limit, or missing.
+
+The [Greenhill water-heating analysis](efficiency.md) reconstructs a published experiment. The [outdoor workshop comparison](outdoor-heat-delivery.md) is a numerical example with proposed depth temperatures, wind, moisture and work-position radiation measurements. This record has no new physical test results. Site firing and occupied-space operation require the separate [installation review](safety.md).

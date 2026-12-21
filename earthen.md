@@ -19,7 +19,18 @@ For storage, relevant quantities include density, specific heat, conductivity, m
 
 Insulation is selected to limit heat escape from the combustion region or into nearby construction. A storage body is selected to absorb and later deliver heat. The same low-density mix cannot be assumed optimal for both functions. A mass body also cannot be assumed to form a durable, gas-tight, temperature-rated exhaust enclosure.
 
-[DOE's heat-transfer sections](sources/doe-heat-transfer.md) support analyzing conductivity, thickness and heat-transfer paths separately. [Lienhard](sources/lienhard-heat-transfer.md) adds a reading route for transient conduction and thermal resistance; its full text has not yet been reviewed here. No new material-property measurements are supplied by either source for the particular earthen mixtures in the videos.
+[DOE's heat-transfer sections](sources/doe-heat-transfer.md) support analyzing conductivity, thickness and heat-transfer paths separately. [Lienhard](sources/lienhard-heat-transfer.md) supplies the reviewed transient-conduction method. The [outdoor comparison](outdoor-heat-delivery.md) uses a measured rammed-earth example and a separate damp-earth sensitivity. The local mixture, compaction, moisture and freeze-thaw behavior still need characterization.
+
+## Moisture, weather and cycling
+
+| Mechanism | Evidence and limit |
+|---|---|
+| Drying shrinkage and later rewetting | Unfired adobe changes dimensions and loses strength when wet. Differential movement can damage interfaces with metal or stone. [NPS adobe preservation brief](sources/nps-adobe-preservation.md) |
+| Frost damage in damp mass | A laboratory study of one rammed-earth soil found more severe damage at higher moisture, especially among the denser specimens tested. It used 5 cm cubes and 80 cycles, with periodic rehydration. Its moisture groups describe that soil and laboratory regime. [Richards et al.](sources/richards-rammed-earth-frost.md) |
+| Steam pressure during dryout | Free pore water and chemically bound water can both leave a cured cement-bonded refractory during heating. Its permeability, thickness and layering govern how readily vapor can escape. The material and assembly determine the product-specific dryout. [HWI](sources/hwi-castable-dryout.md) |
+| Thermal movement after dryout | Different temperature histories and expansion among the hot core, supports and facing can open joints or create stress. Elpel's demonstration shows a distinct joint between the refractory core and stone exterior. Track temperature by location and compare joint or crack condition across cycles. [Elpel fireplace sample](sources/elpel-fireplace-sample.md), [measurement record](testing.md) |
+
+Record the provenance, mix components, particle characteristics, specimen dimensions, dry bulk density, moisture basis and starting condition for candidate earth. Keep sample identities through drying and any wet or freeze-thaw observations. Compare dimensions, mass and visible change against corresponding uncycled specimens. Evidence about storage or weathering alone leaves strength, support and gas containment open.
 
 ## Outdoor earthen seating (application hypothesis)
 

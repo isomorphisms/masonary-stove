@@ -17,4 +17,4 @@ The page identifies the project and its aims but gives no firebox geometry, chim
 
 This is the project organization's own account. It establishes reported implementation, not independently verified performance or sustained adoption. No specific ME450 capstone affiliation is established by this page. Guatemala remains distinct from the separate [BLUElab India stove project](umich-india-stoves-2015.md).
 
-The [current-projects page](umich-sanima-current-projects.md) supplies a reported construction count for this same project. The two pages are not independent stove trials. Dimensioned designs, fuel and emissions measurements, test conditions, and household follow-up remain unlocated.
+The [team history](umich-sanima-team-history.md) supplies counts by construction period, and the [current-projects page](umich-sanima-current-projects.md) reports twelve stoves built and in use. The three pages come from the same project. Dimensioned designs, fuel and emissions measurements, test conditions, and household follow-up remain unlocated.
