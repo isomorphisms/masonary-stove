@@ -17,4 +17,4 @@ The accompanying water-collection project is described as being in design after 
 
 The stove count and reported use come from the project team. They are not measurements of combustion completeness, thermal efficiency, emissions, or long-term reliability. The page supplies neither a controlled comparison nor data sufficient to infer a percentage improvement. It also does not establish a specific ME450 affiliation.
 
-Read this with the [official BLUElab overview](umich-sanima-guatemala.md), which identifies the Guatemala location and construction history. These are complementary descriptions of one project, not independent confirmation from two research groups. The reported household cost figure belongs to the described families and should not be generalized to Guatemala as a whole.
+The [official BLUElab overview](umich-sanima-guatemala.md) identifies the location and construction history. The [team history](umich-sanima-team-history.md) reports eight stoves implemented in 2023–2024 and four more built in summer 2025. These are complementary accounts from one project. The reported wood-cost share concerns the families described on the page.

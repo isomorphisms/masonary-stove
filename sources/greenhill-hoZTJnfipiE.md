@@ -13,7 +13,7 @@ A steel boiler is conceived as a hybrid: a water jacket on some surfaces for in-
 
 ## Evidence and limits (initial review)
 
-Opening transcript and [test-page text](greenhill-boiler-test.md) reviewed, not the complete design or its chart data. Not a verified hydronic installation design.
+The [test-page figures](greenhill-boiler-test.md) broadly corroborate the caption's water-heating numbers and distinguish hose, barrel and flue points. The complete audiovisual record and hydronic installation design remain outside this review.
 
 ## Expanded caption review
 

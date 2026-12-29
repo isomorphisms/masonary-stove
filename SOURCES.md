@@ -1,6 +1,6 @@
 # Sources considered
 
-The bibliography covers 102 sources. The scope column records which materials were examined. A playlist and condensed versions are not independent tests.
+The bibliography covers 156 sources. The scope column records which materials were examined. A playlist and condensed versions are not independent tests.
 
 This bibliography is the human-readable view of [sources/index.tsv](sources/index.tsv), the authoritative source registry. Each linked source note records the reviewed evidence and precise access limits.
 
@@ -92,12 +92,40 @@ These primary papers supply mathematical structure and numerical methods. The no
 | [The PeleLM low-Mach model](sources/pele-lm-low-mach-model.md) | PeleLM development team | selected-sections | Reacting-flow theory |
 | [Cantera mixture-diffusion conventions](sources/cantera-mixture-diffusion.md) | Cantera development team | selected-sections | Reacting-flow theory |
 
+## Storage material properties and outdoor losses
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Thermal Conductivity of Clay Brick Masonry Materials](sources/clay-brick-thermal-properties.md) | Clay Brick Association of South Africa | selected-sections | Material properties |
+| [Research on Heat and Moisture Transfer Performance and Annual Energy Consumption of Full-Size Rammed Earth Buildings](sources/jiang-rammed-earth.md) | Bin Jiang; Kejie Huang; Maqi Jiang; Li Wan | selected-sections | Material properties |
+| [Hygrothermal properties of rammed earth](sources/ruus-rammed-earth.md) | Aime Ruus; Liina Alaru; Kristo Kalbe; Lehar Leetsaar | excerpt | Material properties |
+| [Physics, section 11.3: Phase Change and Latent Heat](sources/openstax-phase-change.md) | Paul Peter Urone and Roger Hinrichs (OpenStax) | selected-sections | Engineering reference |
+| [Best Practice Guidelines for Structural Fire Resistance Design of Concrete and Steel Buildings](sources/nist-concrete-spalling.md) | Long T. Phan; Therese P. McAllister; John L. Gross; Morgan J. Hurley (eds.) | selected-sections | Fire exposure reference |
+
+## Firebox metals and appliance tests
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Nova C Certification Test Report, 0552WS003E](sources/mf-fire-nova-c-test.md) | OMNI-Test Laboratories, Inc. | selected-sections | Engineering reference |
+| [Englander Cub recreational stove, ESW0034](sources/englander-cub-spec.md) | Englander / Stove Builder International | excerpt | Engineering reference |
+| [Englander Cub, Blackbear and Grizzly installation and operation manual, 46330AF](sources/englander-cub-manual.md) | Englander / Stove Builder International | selected-sections | Engineering reference |
+| [The Drolet Wood Stove Manual, 45030](sources/drolet-wood-stove-manual.md) | Stove Builder International | selected-sections | Engineering reference |
+| [Fire Safety of Wood-Burning Appliances, Part 1, Volume I, NBSIR 80-2140](sources/nbs-wood-appliance-fire-tests.md) | Richard D. Peacock, Efrain Ruiz, Roberto Torres-Pereira / National Bureau of Standards | selected-sections | Engineering reference |
+| [Influence of Cr Content on the High-Temperature Oxidation Behavior and Mechanism of Low-Alloy Steels](sources/kwon-low-carbon-steel-oxidation.md) | Gi-Hoon Kwon, Hyunjun Park, Byoungho Choi, Young-Kook Lee, Kyoungil Moon | article | Engineering reference |
+| [Review of the High-Temperature Oxidation of Iron and Carbon Steels in Air or Oxygen](sources/chen-yeun-steel-oxidation-review.md) | R. Y. Chen, W. Y. D. Yeun | excerpt | Engineering reference |
+| [Microstructural evolution and thermal fatigue resistance of grey cast iron](sources/casati-grey-cast-iron-fatigue.md) | Riccardo Casati, R. Faccin, M. Vedani | excerpt | Engineering reference |
+| [Conventional Woodstove Emission Factor Study](sources/li-used-woodstoves-study.md) | Victor S. Li / Environment Canada | selected-sections | Engineering reference |
+| [Long-Term Performance of EPA-Certified Phase 2 Woodstoves, Klamath Falls and Portland, Oregon, 1998/1999](sources/epa-woodstove-field-durability.md) | Lawrence H. Fisher and colleagues / US EPA | selected-sections | Engineering reference |
+
 ## Stove design and measured comparisons
 
 | Source | Creator | Review scope | Origin |
 |---|---|---|---|
 | [Effects of Design Factors on Emissions from Non-Catalytic Residential Wood Combustion Appliances](sources/omni-woodstove-design-factors.md) | OMNI Environmental Services for Radian/US EPA | selected-sections | Engineering reference |
 | [Test Results of Cook Stove Performance](sources/aprovecho-cookstove-tests.md) | Dean Still and colleagues | selected-sections | Engineering reference |
+| [Predicting and analyzing the performance of biomass-burning natural draft rocket cookstoves using computational fluid dynamics](sources/pundle-rocket-cookstove.md) | Anamol Pundle; Benjamin Sullivan; Paul Means; Jonathan D. Posner; John C. Kramlich | selected-sections | Engineering reference |
+| [A computational model for a rocket mass heater](sources/schumack-rocket-mass-model.md) | Mark Schumack | selected-sections | Engineering reference |
+| [Emissions and efficiency of improved woodburning cookstoves in Highland Guatemala](sources/guatemala-plancha-emissions-1998.md) | John P. McCracken and Kirk R. Smith | selected-sections | Measured field comparison |
 
 The expanded [Aprovecho design handbook](sources/aprovecho-cookstove-principles.md) remains under its established source ID above; it is counted once.
 
@@ -110,8 +138,32 @@ The expanded [Aprovecho design handbook](sources/aprovecho-cookstove-principles.
 | [BLUElab India: May 2015 Feasibility Trip Report](sources/umich-india-stoves-2015.md) | Sai Bolla and colleagues | selected-sections | Field-project reference |
 | [Innovation of the Mundane: Better Stoves, Better Toilets, Better Lives](sources/umich-india-stoves-2016.md) | U-M Graham Sustainability Institute | article | Field-project reference |
 | [Woven Wind: Guatemala origins and later projects](sources/umich-woven-wind.md) | University of Michigan BLUElab | article | Related field-project reference |
+| [Sa' Nima' Collaborative team history](sources/umich-sanima-team-history.md) | Sa' Nima' Collaborative | article | Field-project reference |
+| [Eco-Explorers Tanzania: Subira Huvuta Heri](sources/umich-eco-explorers-tanzania.md) | Kelly Askew / University of Michigan African Studies Center | selected-sections | Field project |
 
-The two Sa' Nima' pages describe one project; the two India reports concern successive accounts of another project. They are not four independent stove trials. See [field projects](field-projects.md) for countries, reported implementation, and missing performance evidence.
+The three Sa' Nima' pages describe one project. The two India reports concern successive accounts of another project. See [field projects](field-projects.md) for reported deployments and the scope of the measured comparisons.
+
+## Site, exhaust and test references
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Mechanical Permit Information](sources/mi-mechanical-permits.md) | Michigan LARA | article | Supplementary reference |
+| [Currently Open Rules](sources/mi-open-rules.md) | Michigan LARA | excerpt | Supplementary reference |
+| [2015 International Residential Code, Chapter 10: Chimneys and Fireplaces](sources/icc-irc2015-ch10.md) | International Code Council | excerpt | Supplementary reference |
+| [Standards of Performance for New Residential Wood Heaters](sources/epa-wood-heater-subpart-aaa.md) | US EPA | excerpt | Supplementary reference |
+| [Protect Your Family from Carbon Monoxide Poisoning](sources/cpsc-co-alarms.md) | US Consumer Product Safety Commission | article | Supplementary reference |
+| [Flammable liquids, 29 CFR 1910.106](sources/osha-flammable-liquids.md) | US Occupational Safety and Health Administration | selected-sections | Supplementary reference |
+| [Pre-Retrofit Assessment of Combustion Appliances](sources/pnnl-combustion-assessment.md) | Pacific Northwest National Laboratory | excerpt | Supplementary reference |
+| [Level 2 Inspection of a Masonry Chimney](sources/csia-level2-masonry-chimney.md) | Chimney Safety Institute of America | excerpt | Supplementary reference |
+| [Standard Test Method for Test Fueling Masonry Heaters](sources/astm-e2817.md) | ASTM International | publisher-only | Supplementary reference |
+
+## Earthen and refractory durability
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Preservation Brief 5: The Preservation of Historic Adobe Buildings](sources/nps-adobe-preservation.md) | US National Park Service | excerpt | Supplementary reference |
+| [Moisture content and material density affects severity of frost damage in earthen heritage](sources/richards-rammed-earth-frost.md) | Jenny Richards et al. | excerpt | Supplementary reference |
+| [Curing and Dryout of Refractories](sources/hwi-castable-dryout.md) | HarbisonWalker International | article | Supplementary reference |
 
 ## Drawings and engineering literature
 
@@ -119,8 +171,6 @@ The guides to [firebox drawings](drawings/README.md) and [fluid flow and combust
 
 | Source | Creator | Material examined |
 |---|---|---|
-| [A computational model for a rocket mass heater](sources/schumack-rocket-mass-model.md) | Mark Schumack | selected-sections |
-| [Predicting and analyzing the performance of biomass-burning natural draft rocket cookstoves using computational fluid dynamics](sources/pundle-rocket-cookstove.md) | Anamol Pundle; Benjamin Sullivan; Paul Means; Jonathan D. Posner; John C. Kramlich | selected-sections |
 | [The Handbook of Biomass Combustion and Co-firing](sources/van-loo-koppejan-biomass-handbook.md) | Sjaak van Loo and Jaap Koppejan, editors | selected-sections |
 | [Biomass Stoves: Engineering Design, Development, and Dissemination](sources/baldwin-biomass-stoves.md) | Samuel F. Baldwin | selected-sections |
 | [Optimization of Secondary Air Injection in a Wood-Burning Cookstove: An Experimental Study](sources/caubel-secondary-air-experiment.md) | Julien J. Caubel; Vi H. Rapp; Sharon S. Chen; Ashok J. Gadgil | selected-sections |
@@ -150,6 +200,37 @@ The guides to [firebox drawings](drawings/README.md) and [fluid flow and combust
 | [Thermal Properties, Combustion, and Fire Retardancy of Wood](sources/rowell-dietenberger-wood-combustion.md) | Roger M. Rowell; Mark A. Dietenberger | selected-sections |
 | [Design of Low Emission Wood Stoves: Technical Guidelines](sources/iea-low-emission-wood-stoves.md) | Lars Schwarzer; Anne Mette Frey; Morten Gottlieb Warming-Jespersen | selected-sections |
 | [Control of Emissions from Residential Wood Burning by Combustion Modification](sources/allen-cooke-wood-burning.md) | John M. Allen; W. Marcus Cooke | selected-sections |
+
+## Firebox metallurgy, welding and cost evidence
+
+| Source | Creator | Review scope | Origin |
+|---|---|---|---|
+| [Code of Practice for the Structural Use of Steel 2011 (2023 Edition), section 12](sources/hk-steel-fire.md) | Hong Kong Buildings Department | selected-sections | Materials research |
+| [Elevated temperature low cycle fatigue of grey cast iron used for automotive brake discs](sources/pevec-gray-fatigue.md) | Miha Pevec; Grega Oder; Iztok Potrč; Matjaž Šraml | selected-sections | Materials research |
+| [J2515 High Temperature Materials for Exhaust Manifolds](sources/sae-j2515.md) | SAE International | excerpt | Materials research |
+| [65-45-12 Ferritic Ductile Cast Iron](sources/durabar-654512.md) | Dura-Bar Metal Services | selected-sections | Materials research |
+| [G2 Continuously Cast Gray Iron Bar Stock ASTM A48](sources/matweb-g2.md) | MatWeb / Dura-Bar | excerpt | Materials research |
+| [65-45-12 Continuously Cast Ductile Iron Bar Stock ASTM A536](sources/matweb-654512.md) | MatWeb / Dura-Bar | excerpt | Materials research |
+| [Flat Products Stainless Steel Grade Sheet: 310S (S31008)](sources/nas-310s.md) | North American Stainless | selected-sections | Materials research |
+| [Alleima 253 MA tube and pipe, seamless](sources/alleima-253ma.md) | Alleima | selected-sections | Materials research |
+| [Stainless steels for high service temperatures: Therma range datasheet](sources/outokumpu-therma.md) | Outokumpu | selected-sections | Materials research |
+| [Investigating the high-temperature oxidation mechanisms of carbon steel Q275](sources/q275-oxidation.md) | Rong Zou; Xiangtao Xiao; Yong Deng; Yuanyuan Shi | excerpt | Materials research |
+| [Specifications and Selection of Gray Irons](sources/asm-gray-selection.md) | ASM International | publisher-only | Materials research |
+| [K Insulating Firebrick Series product data sheet BR.02](sources/morgan-k-ifb.md) | Morgan Advanced Materials Thermal Ceramics | selected-sections | Materials research |
+| [Weldability of Materials – Cast Irons](sources/twi-cast-iron.md) | TWI | selected-sections | Materials research |
+| [How do I select a consumable for welding cast iron?](sources/twi-cast-consumables.md) | TWI | article | Materials research |
+| [8 Questions About Stick Welding Rods Answered](sources/miller-stick-electrodes.md) | Miller Electric | selected-sections | Materials research |
+| [1/4 inch Carbon Steel Plate A36 Hot Rolled, item 9610](sources/retail-a36.md) | Online Metals | excerpt | Materials research |
+| [0.06 inch Stainless Sheet 310, item 9770](sources/retail-310.md) | Online Metals | excerpt | Materials research |
+| [1-1/2 inch square Gray Cast Iron Class 40](sources/retail-gray-bar.md) | Speedy Metals | excerpt | Materials research |
+| [1 inch Cast Iron Sheet/Plate 65-45-12 Dura-Bar, item 29614](sources/retail-ductile.md) | Online Metals | excerpt | Materials research |
+| [Dura-Bar Continuous Cast Iron](sources/industrial-tube-cast-stock.md) | Industrial Tube and Steel | selected-sections | Materials research |
+| [K-23 Insulating Firebrick 9 × 4.5 × 2.5 inch](sources/retail-k23.md) | Legend Inc. | excerpt | Materials research |
+| [Welding Consumables](sources/retail-steel-rods.md) | Harbor Freight | excerpt | Materials research |
+| [Inweld Cast Iron Stick Electrodes ENI-CI](sources/retail-ni99.md) | Steel and Pipes Inc. | excerpt | Materials research |
+| [Ni-55 Nickel Stick Welding Rod ENiFe-CI, 1 lb pack](sources/retail-ni55.md) | Arc-Zone | excerpt | Materials research |
+
+Retail listings establish observed prices only, not material equivalence, local quotes or suitability for service.
 
 ## Review scope vocabulary
 
