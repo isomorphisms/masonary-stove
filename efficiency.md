@@ -32,11 +32,19 @@ Source: [Wood-Fired Water Heater Test Results](sources/greenhill-water-test-1.md
     recovery fraction = water heat / stated input energy
     mean water power = water heat / elapsed time
 
-The rocket result's published decimal ratio repeats the conventional ratio; the given numerator and denominator instead produce 0.30146 (30.15%). The rocket test delivered about 1.78 times the mean power to water, yet a smaller fraction of stated input. This is a comparison of two experimental water-heating setups, not of total space-heater efficiency.
+The rocket result's printed decimal repeats the conventional ratio. The unrounded printed inputs, 24,064.87 kJ and 79,827.69 kJ, give 0.30146 (30.15%). The rocket setup delivered about 1.78 times the mean water-side power, with a smaller water-side fraction of stated input. Both results pertain to the experimental water load.
 
 The denominator includes the author's estimate of gasoline used cutting fuel; some wood remained in the conventional test. Using a loaded-fuel denominator is not the same as using net consumed fuel. Neither room heat nor residual energy is included in the numerator.
 
-The later [coil experiment](sources/greenhill-eWg8jWfIEEU.md) and its [test page](sources/greenhill-water-test-4.md) disagree on loaded fuel mass, and the transcript is inconsistent about some temperatures. Its reported time and efficiency should be treated as provisional rather than silently repaired. The [external-coil test](sources/greenhill-water-test-3.md) and [boiler comparison](sources/greenhill-boiler-test.md) include image-only data still to extract.
+## Later water-heating figures
+
+| Evidence | What the figures support | Limits |
+|---|---|---|
+| [External coil tests](sources/greenhill-water-test-3.md) | Graphite reached 100°F in 64 minutes versus 83 for sand, 137 for the insulated coil and 152 for plain, using the reported endpoints. | Varying initial conditions and no replicate uncertainty. The figures' percentages describe water recovery. |
+| [Insulated stove with internal coil](sources/greenhill-water-test-4.md) | The written barrel table gives 106 L from 59°F to 100°F in 22 minutes, about 7.66 kW mean water-side output. | A caption gives a different endpoint. Conflicting loaded weights and unknown fuel consumed by the endpoint leave the reported 31%+ unresolved. |
+| [Mixed water-jacket boiler](sources/greenhill-boiler-test.md) | The table gives 106 L from 52°F to 100°F in 30 minutes, about 6.57 kW using the Fahrenheit readings. | The rounded Celsius readings produce about 6.66 kW. The boiler's water-side figure excludes direct room heat. |
+
+Some cross-test charts compare time to 100°F from different starting temperatures. A later chart instead labels its times with a 59–100°F window. Keep each stated interval with its own figure and check comparable energy, fuel and time boundaries before interpreting a ranking.
 
 ## What would make evidence stronger
 

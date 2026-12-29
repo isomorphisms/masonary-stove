@@ -13,7 +13,7 @@ The author combines the insulated woodstove with an internal water coil and comp
 
 ## Evidence and limits (initial review)
 
-Transcript excerpt and [test page](greenhill-water-test-4.md) reviewed. The transcript has conflicting endpoint temperatures and an implausible temperature transcription; the page gives 19 lb of loaded wood while the transcript says about 5 lb. Do not resolve those discrepancies by guessing or rank the efficiency quantitatively until the video/figures are checked.
+The [test-page figures](greenhill-water-test-4.md) give 59°F to 100°F in 22 minutes. The caption excerpt instead includes 110°F and gives about 5 lb of wood, versus the page's 19 lb loaded. The figure supports a conditional water-side power calculation. The amount of fuel consumed by the water endpoint and the source of the conflicting caption values remain unresolved.
 
 ## Expanded caption review
 
